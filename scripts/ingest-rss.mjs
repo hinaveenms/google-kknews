@@ -348,6 +348,8 @@ Rules:
   "quote": "A concise original editorial takeaway line summarizing the significance (1 sentence)",
   "body": ["Paragraph 1 (fresh lead)", "Paragraph 2", "Paragraph 3", "Paragraph 4", "Paragraph 5", "Paragraph 6+ (retain full depth across as many freshly written paragraphs as needed)"],
   "tags": ["Tag 1", "Tag 2", "Tag 3", "Tag 4"],
+  "wikimediaQuery": "2-4 word exact real-world subject, person name, or landmark for Wikimedia Commons photo search (e.g. 'Zac Brown', 'Artemis SLS launch pad', 'Federal Reserve building', 'New York Stock Exchange')",
+  "wikimediaFallbackQuery": "2 word broader real-world photo subject if the exact query has no photo (e.g. 'winter storm', 'rocket launch', 'stock exchange')",
   "imagePrompt": "Clean photorealistic editorial news photograph prompt matching this story, 16:9, no text, no watermarks"
 }
 
@@ -822,6 +824,105 @@ async function generateImageWithCloudflare(prompt, slug) {
   return null;
 }
 
+/**
+ * Search Wikimedia Commons for a real, verified free-to-use photograph (Public Domain / CC0 / CC-BY / CC-BY-SA)
+ * matching the article's exact person, place, or subject — zero API key required.
+ */
+async function searchWikimediaCommons(query) {
+  if (!query || !query.trim()) return null;
+  try {
+    await sleep(250);
+    const params = new URLSearchParams({
+      action: 'query',
+      generator: 'search',
+      gsrnamespace: '6',
+      gsrlimit: '12',
+      gsrsearch: `${query.trim()} filetype:bitmap`,
+      prop: 'imageinfo',
+      iiprop: 'url|size|mime|extmetadata',
+      iiurlwidth: '1200',
+      format: 'json'
+    });
+    const res = await fetchWithTimeout(
+      `https://commons.wikimedia.org/w/api.php?${params.toString()}`,
+      {
+        headers: {
+          'User-Agent': 'GoogleKKNewsBot/1.0 (https://github.com/hinaveenms/google-kknews; editorial RSS portal)'
+        }
+      },
+      12000
+    );
+    if (!res.ok) return null;
+    const data = await res.json();
+    const pages = Object.values(data?.query?.pages || {});
+    if (!pages.length) return null;
+
+    const badTitle = /logo|seal|coat of arms|flag of|map|diagram|chart|signature|icon|poster|cover|book|screenshot|stamp|coin|emblem|banner/i;
+    const openLicense = /^(pd|public domain|cc0|cc[- ]by)/i;
+
+    const scored = [];
+    for (const p of pages) {
+      const title = String(p.title || '');
+      const info = Array.isArray(p.imageinfo) ? p.imageinfo[0] : null;
+      if (!info) continue;
+      const mime = String(info.mime || '');
+      if (!/^image\/(jpeg|png)$/i.test(mime)) continue;
+      if (badTitle.test(title)) continue;
+      const w = Number(info.width || 0);
+      const h = Number(info.height || 0);
+      if (w < 600 || h < 360) continue;
+      const ratio = w / h;
+      if (ratio < 0.72 || ratio > 2.6) continue;
+
+      const meta = info.extmetadata || {};
+      const license = stripTags(meta.LicenseShortName?.value || '');
+      if (!license || !openLicense.test(license)) continue;
+
+      const artistRaw = stripTags(meta.Artist?.value || meta.Credit?.value || 'Wikimedia Commons');
+      const artist = artistRaw.replace(/\s+/g, ' ').trim().slice(0, 65) || 'Wikimedia Commons';
+      const url = info.thumburl || info.url;
+      if (!url || !/^https:\/\//i.test(url)) continue;
+
+      // Prefer crisp landscape photography (16:9 / 3:2) over tall portraits
+      const landscapeBonus = ratio >= 1.2 && ratio <= 2.1 ? 30 : ratio >= 1.0 ? 15 : 0;
+      const jpegBonus = mime === 'image/jpeg' ? 10 : 0;
+      const sizeBonus = w >= 1200 ? 10 : 0;
+      const score = landscapeBonus + jpegBonus + sizeBonus - Number(p.index || 0);
+
+      scored.push({
+        url,
+        artist,
+        license,
+        pageUrl: info.descriptionurl || '',
+        score
+      });
+    }
+
+    scored.sort((a, b) => b.score - a.score);
+    return scored[0] || null;
+  } catch (err) {
+    console.warn(`Wikimedia search (${query}) warning:`, err.message);
+    return null;
+  }
+}
+
+async function findOpenLicensePhoto(primaryQuery, fallbackQuery, category) {
+  const categoryDefaults = {
+    Tech: 'smartphone technology',
+    Finance: 'New York Stock Exchange',
+    World: 'United States Capitol',
+    Science: 'NASA rocket launch',
+    Health: 'medical laboratory research',
+    Culture: 'concert stage performance'
+  };
+  const queries = [primaryQuery, fallbackQuery, categoryDefaults[category]].filter(Boolean);
+  for (const q of queries) {
+    const found = await searchWikimediaCommons(q);
+    if (found) return found;
+  }
+  return null;
+}
+
 async function main() {
   await fs.mkdir(DATA_DIR, { recursive: true });
   await fs.mkdir(RSS_IMG_DIR, { recursive: true });
@@ -832,7 +933,7 @@ async function main() {
   const newlyAdded = [];
 
   console.log(
-    `Starting Google News US RSS sync (Gemini: ${GEMINI_API_KEY ? 'ON' : 'OFF'}, Cloudflare FLUX: ${CLOUDFLARE_ACCOUNT_ID && CLOUDFLARE_API_TOKEN ? 'ON' : 'OFF'})...`
+    `Starting Google News US RSS sync (Gemini: ${GEMINI_API_KEY ? 'ON' : 'OFF'}, Wikimedia Open Photos: ON, Cloudflare FLUX: ${CLOUDFLARE_ACCOUNT_ID && CLOUDFLARE_API_TOKEN ? 'ON' : 'OFF'})...`
   );
 
   for (const feed of US_FEEDS) {
@@ -872,24 +973,39 @@ async function main() {
 
         const editorial = aiResult || buildEditorialFallback(rewriteInput);
 
-        // Image priority: 1) Cloudflare FLUX.1-schnell -> 2) Gemini Image -> 3) Extracted og:image -> 4) Editorial fallback
+        // Image priority:
+        // 1) Real copyright-free Wikimedia Commons photo (Public Domain / CC0 / CC-BY)
+        // 2) Cloudflare FLUX.1-schnell (if valid token configured)
+        // 3) Extracted og:image preview
+        // 4) Clean local editorial fallback photo
         let imagePath = null;
         let imageSourceType = 'editorial-fallback';
+        let imageCaption = `Editorial file image · Reporting via ${item.source}`;
+
+        const wikiPrimary = (aiResult && aiResult.wikimediaQuery) || editorial.tags.slice(0, 2).join(' ') || item.title.split(/\s+/).slice(0, 4).join(' ');
+        const wikiFallback = (aiResult && aiResult.wikimediaFallbackQuery) || '';
+        const wikiPhoto = await findOpenLicensePhoto(wikiPrimary, wikiFallback, feed.category);
+        if (wikiPhoto) {
+          imagePath = wikiPhoto.url;
+          imageSourceType = 'wikimedia-open';
+          imageCaption = `Photo: ${wikiPhoto.artist} / Wikimedia Commons (${wikiPhoto.license})`;
+        }
+
         const imgPrompt =
           (aiResult && aiResult.imagePrompt) ||
           `${feed.category} news scene depicting: ${editorial.headline}`;
 
-        if (CLOUDFLARE_ACCOUNT_ID && CLOUDFLARE_API_TOKEN) {
+        if (!imagePath && CLOUDFLARE_ACCOUNT_ID && CLOUDFLARE_API_TOKEN) {
           imagePath = await generateImageWithCloudflare(imgPrompt, id);
-          if (imagePath) imageSourceType = 'cloudflare-flux';
-        }
-        if (!imagePath && aiResult && aiResult.imagePrompt) {
-          imagePath = await generateImageWithGemini(aiResult.imagePrompt, id);
-          if (imagePath) imageSourceType = 'gemini-imagen';
+          if (imagePath) {
+            imageSourceType = 'cloudflare-flux';
+            imageCaption = `AI-generated editorial photograph (FLUX.1) · Reporting via ${item.source}`;
+          }
         }
         if (!imagePath && extracted.ogImage) {
           imagePath = extracted.ogImage;
           imageSourceType = 'og-preview';
+          imageCaption = `Preview image via ${item.source}`;
         }
         if (!imagePath) {
           imagePath = feed.fallbackImage;
@@ -918,14 +1034,7 @@ async function main() {
           imageSourceType,
           layout: 'standard',
           image: imagePath,
-          caption:
-            imageSourceType === 'cloudflare-flux'
-              ? `AI-generated editorial photograph (FLUX.1) · Reporting via ${item.source}`
-              : imageSourceType === 'gemini-imagen'
-                ? `AI-generated editorial illustration for KK News Daily`
-                : imageSourceType === 'og-preview'
-                  ? `Preview image via ${item.source}`
-                  : `Editorial file image · Reporting via ${item.source}`,
+          caption: imageCaption,
           tags: editorial.tags,
           takeaways: editorial.takeaways,
           quote: editorial.quote,
