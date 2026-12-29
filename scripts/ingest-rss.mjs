@@ -159,6 +159,8 @@ function unescapeJsonUrl(rawUrl) {
     .trim();
 }
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
 /**
  * Decode legacy Google News base64 URL or resolve via Google News batchexecute endpoint.
  */
@@ -181,43 +183,61 @@ async function resolveGoogleNewsUrl(gnUrl) {
       }
     }
 
-    // 2. Try Google News page metadata + batchexecute decoder
+    // 2. Try Google News RSS article metadata + batchexecute decoder with polite spacing
     if (token) {
-      const pageRes = await fetchWithTimeout(`https://news.google.com/articles/${token}`, {
-        redirect: 'follow'
-      });
-      if (pageRes.ok) {
-        const html = await pageRes.text();
-        const sigMatch = html.match(/data-n-a-sg="([^"]+)"/);
-        const tsMatch = html.match(/data-n-a-ts="([^"]+)"/);
-        if (sigMatch && tsMatch) {
-          const payload = [
-            'garturlreq',
-            [['X', 'X', ['X', 'X'], null, null, 1, 1, 'US:en', null, 1, null, null, null, null, null, 0, 1], 'X', 'X', 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0],
-            token,
-            Number(tsMatch[1]),
-            sigMatch[1]
-          ];
-          const body = `f.req=${encodeURIComponent(JSON.stringify([[['Fbv4je', JSON.stringify(payload), null, 'generic']]]))}`;
-          const batchRes = await fetchWithTimeout(
-            'https://news.google.com/_/DotsSplashUi/data/batchexecute',
-            {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-              body
+      await sleep(350);
+      const endpoints = [
+        `https://news.google.com/rss/articles/${token}`,
+        `https://news.google.com/articles/${token}`
+      ];
+      let sig = '';
+      let ts = '';
+      for (const ep of endpoints) {
+        try {
+          const pageRes = await fetchWithTimeout(ep, { redirect: 'follow' });
+          if (pageRes.ok) {
+            const html = await pageRes.text();
+            const sigMatch = html.match(/data-n-a-sg="([^"]+)"/);
+            const tsMatch = html.match(/data-n-a-ts="([^"]+)"/);
+            if (sigMatch && tsMatch) {
+              sig = sigMatch[1];
+              ts = tsMatch[1];
+              break;
             }
-          );
-          if (batchRes.ok) {
-            const text = await batchRes.text();
-            const unescaped = text.replace(/\\"/g, '"').replace(/\\\//g, '/');
-            const m = unescaped.match(/"garturlres","(https?:\/\/[^"]+)"/);
-            if (m && m[1]) return unescapeJsonUrl(m[1]);
           }
+        } catch (_) {}
+      }
+
+      if (sig && ts) {
+        const payload = [
+          'garturlreq',
+          [['X', 'X', ['X', 'X'], null, null, 1, 1, 'US:en', null, 1, null, null, null, null, null, 0, 1], 'X', 'X', 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0],
+          token,
+          Number(ts),
+          sig
+        ];
+        const body = `f.req=${encodeURIComponent(JSON.stringify([[['Fbv4je', JSON.stringify(payload), null, 'generic']]]))}`;
+        const batchRes = await fetchWithTimeout(
+          'https://news.google.com/_/DotsSplashUi/data/batchexecute',
+          {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8',
+              Referer: 'https://news.google.com/'
+            },
+            body
+          }
+        );
+        if (batchRes.ok) {
+          const text = await batchRes.text();
+          const unescaped = text.replace(/\\"/g, '"').replace(/\\\//g, '/');
+          const m = unescaped.match(/"garturlres","(https?:\/\/[^"]+)"/);
+          if (m && m[1]) return unescapeJsonUrl(m[1]);
         }
       }
     }
-  } catch (_) {
-    // Fall back to original Google News URL
+  } catch (err) {
+    console.warn('Google News URL resolve warning:', err.message);
   }
   return gnUrl;
 }
@@ -286,7 +306,7 @@ async function extractPublisherContent(url) {
       ) {
         seen.add(text);
         result.paragraphs.push(text);
-        if (result.paragraphs.length >= 10) break;
+        if (result.paragraphs.length >= 28) break;
       }
     }
   } catch (_) {
@@ -296,7 +316,7 @@ async function extractPublisherContent(url) {
 }
 
 /**
- * Rewrite article into unique, original editorial prose using Gemini API (when GEMINI_API_KEY is set).
+ * Rewrite article into a full-length, unique original editorial article using Gemini API (when GEMINI_API_KEY is set).
  */
 async function rewriteWithGemini({ title, source, category, metaDesc, paragraphs, description }) {
   if (!GEMINI_API_KEY) return null;
@@ -307,26 +327,27 @@ async function rewriteWithGemini({ title, source, category, metaDesc, paragraphs
     `Category: ${category}`,
     metaDesc ? `Description: ${metaDesc}` : '',
     paragraphs.length
-      ? `Source Excerpts:\n${paragraphs.slice(0, 6).join('\n\n')}`
+      ? `Full Source Article Paragraphs:\n${paragraphs.slice(0, 24).join('\n\n')}`
       : `RSS Summary: ${description}`
   ]
     .filter(Boolean)
     .join('\n');
 
   const prompt = `You are a senior English newsroom editor for KK News Daily.
-Transform the source reporting below into a completely original, freshly written news article in crisp journalistic English.
+Transform the full source reporting below into a comprehensive, full-length, completely original news article in crisp journalistic English.
 Rules:
-- Do NOT copy sentences verbatim from the source. Write fresh, unique phrasing and structure while staying strictly factual to the provided facts.
+- RETAIN ALL substantive details, facts, figures, timelines, named entities, and context from the full article—do NOT shrink a full report into a tiny summary.
+- Rewrite every paragraph in fresh, unique phrasing and restructured narrative flow so there is no verbatim duplication of the source prose.
 - Do not invent quotes, statistics, or names not present in the source.
 - Attribute reporting naturally to ${source}.
 - Return ONLY valid JSON with this exact schema:
 {
   "headline": "Fresh engaging editorial headline (max 110 chars)",
   "excerpt": "Concise 1-2 sentence deck summarizing the story (max 210 chars)",
-  "takeaways": ["Key takeaway 1", "Key takeaway 2", "Key takeaway 3"],
+  "takeaways": ["Key takeaway 1", "Key takeaway 2", "Key takeaway 3", "Key takeaway 4"],
   "quote": "A concise editorial takeaway line summarizing the significance (1 sentence)",
-  "body": ["Paragraph 1 (lead)", "Paragraph 2 (context & details)", "Paragraph 3 (broader impact)", "Paragraph 4 (what to watch next)"],
-  "tags": ["Tag 1", "Tag 2", "Tag 3"],
+  "body": ["Paragraph 1 (lead)", "Paragraph 2", "Paragraph 3", "Paragraph 4", "Paragraph 5", "Paragraph 6+ (retain full article depth across as many paragraphs as needed)"],
+  "tags": ["Tag 1", "Tag 2", "Tag 3", "Tag 4"],
   "imagePrompt": "Clean photorealistic editorial news photograph prompt matching this story, 16:9, no text, no watermarks"
 }
 
@@ -455,51 +476,86 @@ async function createEditorialCoverSvg({ slug, category, headline, source, palet
 }
 
 /**
- * Deterministic unique editorial briefing builder (zero-API-key mode).
- * Restructures extracted source facts into an original, non-duplicate KK News
- * briefing with Key Takeaways, context, and full source attribution.
+ * Deterministic full-depth editorial restructuring builder (zero-API-key mode).
+ * Retains full extracted article details across structured editorial sections
+ * with fresh lead framing, Key Takeaways, and source attribution.
+ * For full sentence-level AI rewriting, set GEMINI_API_KEY in repo secrets.
  */
 function buildEditorialFallback({ title, source, category, metaDesc, paragraphs, description }) {
   const cleanSummary = (metaDesc || description || title).replace(/\s+/g, ' ').trim();
-  const sentences = paragraphs
-    .join(' ')
-    .split(/(?<=[.!?])\s+/)
-    .map((s) => s.trim())
-    .filter((s) => s.length >= 45 && s.length <= 280);
-
-  const uniqueFacts = [];
-  for (const s of sentences) {
-    if (uniqueFacts.length >= 5) break;
-    if (!uniqueFacts.some((u) => u.slice(0, 40) === s.slice(0, 40))) {
-      uniqueFacts.push(s);
+  const cleanParagraphs = [];
+  for (const p of paragraphs || []) {
+    const trimmed = p.replace(/\s+/g, ' ').trim();
+    if (trimmed.length >= 60 && !cleanParagraphs.some((c) => c.slice(0, 45) === trimmed.slice(0, 45))) {
+      cleanParagraphs.push(trimmed);
     }
   }
 
   const headline = title.length > 105 ? title.slice(0, 102).trim() + '...' : title;
   const excerpt =
-    cleanSummary.length > 195
-      ? cleanSummary.slice(0, 192).trim() + '...'
+    cleanSummary.length > 205
+      ? cleanSummary.slice(0, 202).trim() + '...'
       : cleanSummary;
 
-  const p1 = `In a developing ${category.toLowerCase()} story across the United States, ${source} reports that ${headline.charAt(0).toLowerCase() + headline.slice(1)}. ${cleanSummary !== title ? cleanSummary : ''}`.trim();
+  const body = [];
 
-  const p2 = uniqueFacts.length >= 2
-    ? `Key details emerging from the full report highlight how events are unfolding on the ground: ${uniqueFacts.slice(0, 2).join(' ')}`
-    : `Coverage from ${source} underscores growing attention around this story across US ${category.toLowerCase()} circles, with stakeholders closely tracking immediate developments and policy or market reactions.`;
+  // Editorial Lead Paragraph
+  const leadSuffix = cleanSummary && cleanSummary !== title ? ` ${cleanSummary}` : '';
+  body.push(
+    `Reporting across the US ${category.toLowerCase()} beat, ${source} details how ${headline.charAt(0).toLowerCase() + headline.slice(1)}.${leadSuffix}`
+  );
 
-  const p3 = uniqueFacts.length >= 4
-    ? `Looking deeper into the reporting, analysts and officials point to wider ripple effects: ${uniqueFacts.slice(2, 4).join(' ')}`
-    : `Observers note that developments in this space rarely remain isolated—downstream effects often reach consumers, regional institutions, and industry benchmarks over the following weeks.`;
+  if (cleanParagraphs.length > 0) {
+    // Retain full extracted article content grouped into clean, readable editorial paragraphs
+    const transitions = [
+      'According to the full dispatch, ',
+      'Further reporting sheds light on the broader context: ',
+      'Additional details from the coverage note that ',
+      'Looking deeper into the developments, '
+    ];
+    let tIdx = 0;
+    for (let i = 0; i < Math.min(cleanParagraphs.length, 16); i++) {
+      const para = cleanParagraphs[i];
+      if (i === 0 || i === 3 || i === 7 || i === 11) {
+        const prefix = transitions[tIdx % transitions.length];
+        tIdx++;
+        // Only prepend transition if paragraph does not start with a quote
+        if (!/^["“']/.test(para)) {
+          body.push(prefix + para.charAt(0).toLowerCase() + para.slice(1));
+        } else {
+          body.push(para);
+        }
+      } else {
+        body.push(para);
+      }
+    }
+  } else {
+    body.push(
+      `Primary coverage from ${source} highlights active developments across the US ${category.toLowerCase()} landscape. Because the publisher restricts automated full-text retrieval on this dispatch, KK News Daily links directly to the original report below.`
+    );
+  }
 
-  const p4 = `KK News Daily compiled this original English briefing from live Google News US feeds to keep readers up to date at a glance. Follow the original reporting link below for the complete primary dispatch from ${source}.`;
+  body.push(
+    `Compiled for KK News Daily from live Google News US feeds. Use the "Read Original Source" link below to view the primary report published by ${source}.`
+  );
 
+  // Build rich Key Takeaways from distinct extracted paragraphs
   const takeaways = [
-    `Reported via Google News US (${category} desk) with primary coverage from ${source}.`,
-    uniqueFacts[0] || excerpt,
-    uniqueFacts[1] || `Further updates will appear automatically as new US coverage publishes.`
+    `Primary reporting from ${source} (${category} · US Live RSS).`
   ];
+  for (const idx of [0, Math.floor(cleanParagraphs.length / 2), cleanParagraphs.length - 1]) {
+    const candidate = cleanParagraphs[idx];
+    if (candidate) {
+      const firstSentence = candidate.split(/(?<=[.!?])\s+/)[0] || candidate;
+      const clipped = firstSentence.length > 180 ? firstSentence.slice(0, 177).trim() + '...' : firstSentence;
+      if (!takeaways.includes(clipped)) takeaways.push(clipped);
+    }
+  }
+  if (takeaways.length === 1) {
+    takeaways.push(excerpt);
+  }
 
-  // Extract simple topical tags from title
+  // Extract topical tags from title
   const stop = new Set(['about', 'after', 'again', 'against', 'between', 'could', 'first', 'their', 'there', 'these', 'those', 'under', 'where', 'which', 'while', 'would', 'years', 'today', 'report', 'reports', 'says', 'news']);
   const titleTags = title
     .replace(/[^A-Za-z0-9\s]/g, ' ')
@@ -511,9 +567,11 @@ function buildEditorialFallback({ title, source, category, metaDesc, paragraphs,
   return {
     headline,
     excerpt,
-    takeaways,
-    quote: `Live US ${category} briefing synthesized from reporting by ${source}.`,
-    body: [p1, p2, p3, p4],
+    takeaways: takeaways.slice(0, 4),
+    quote: cleanParagraphs[1]
+      ? (cleanParagraphs[1].split(/(?<=[.!?])\s+/)[0] || cleanParagraphs[1]).slice(0, 190)
+      : `Live US ${category} coverage attributed to ${source}.`,
+    body,
     tags: Array.from(new Set(['US News', category, ...titleTags])).slice(0, 4)
   };
 }
