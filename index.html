@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KK News Daily — English News, Tech, Markets &amp; Culture</title>
+  <meta name="description" content="KK News Daily is a fast, modern English news portal covering technology, global markets, science, health, travel, food, culture, and mobility." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Breaking & Utility Strip -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="breaking-wrap">
+        <span class="breaking-label">BREAKING</span>
+        <button id="tickerLink" class="ticker-text" type="button" aria-live="polite">
+          Loading latest headlines...
+        </button>
+      </div>
+      <div class="utility-actions">
+        <span id="liveDate" class="utility-date"></span>
+        <button id="savedNavBtn" class="utility-btn" type="button" aria-label="View saved articles">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>Saved</span>
+          <span id="savedCountBadge" class="count-pill">0</span>
+        </button>
+        <button id="themeToggle" class="utility-btn" type="button" aria-label="Toggle dark mode">
+          <span id="themeIcon" aria-hidden="true">☾</span>
+          <span id="themeLabel">Dark</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Masthead -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="#home" id="brandHome" class="brand" aria-label="KK News Daily Home">
+        <span class="brand-mark">KK</span>
+        <span class="brand-text">
+          <span class="brand-title">KK News</span>
+          <span class="brand-sub">DAILY ENGLISH EDITION</span>
+        </span>
+      </a>
+
+      <form id="searchForm" class="search-box" role="search">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="searchInput" type="search" placeholder="Search headlines, topics, authors..." autocomplete="off" aria-label="Search articles" />
+        <button id="searchClear" class="search-clear hidden" type="button" aria-label="Clear search">&times;</button>
+      </form>
+
+      <div class="masthead-meta">
+        <button id="hotJumpBtn" class="hot-btn" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          <span>Trending 24h</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Sticky Category Navigation -->
+    <nav class="category-bar" aria-label="News categories">
+      <div class="container">
+        <ul id="categoryList" class="category-list"></ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="container main-layout">
+    <!-- Left Column: Feed View OR Article Reader View -->
+    <section class="primary-col" aria-live="polite">
+      <!-- FEED VIEW -->
+      <div id="feedView">
+        <!-- Lead Hero Banner (shown on All/Headlines with no search) -->
+        <div id="heroContainer"></div>
+
+        <!-- Active Filter + Sort Bar -->
+        <div class="feed-controls">
+          <div id="feedHeadingWrap" class="feed-heading-wrap">
+            <h1 id="feedHeading" class="feed-heading">Latest Headlines</h1>
+            <span id="activeFilterChip" class="filter-chip hidden">
+              <span id="activeFilterText"></span>
+              <button id="clearFilterBtn" type="button" aria-label="Clear filter">&times;</button>
+            </span>
+          </div>
+          <div class="sort-tabs" role="tablist" aria-label="Sort articles">
+            <button class="sort-tab active" data-sort="latest" role="tab" aria-selected="true" type="button">Latest</button>
+            <button class="sort-tab" data-sort="views" role="tab" aria-selected="false" type="button">Most Read</button>
+            <button class="sort-tab" data-sort="comments" role="tab" aria-selected="false" type="button">Discussed</button>
+          </div>
+        </div>
+
+        <!-- Article Feed Stream -->
+        <div id="articleFeed" class="article-feed"></div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="empty-state hidden">
+          <p class="empty-title">No matching articles found</p>
+          <p class="empty-sub">Try clearing your search or switching back to all headlines.</p>
+          <button id="resetAllBtn" class="btn-primary" type="button">Show All Headlines</button>
+        </div>
+
+        <!-- Load More -->
+        <div id="loadMoreWrap" class="load-more-wrap hidden">
+          <button id="loadMoreBtn" class="btn-outline" type="button">Load More Stories</button>
+        </div>
+      </div>
+
+      <!-- ARTICLE READER VIEW -->
+      <article id="articleView" class="article-reader hidden"></article>
+    </section>
+
+    <!-- Right Sidebar -->
+    <aside class="sidebar-col" aria-label="Trending and topics">
+      <!-- Top 10 Trending Ranking -->
+      <div id="trendingPanel" class="sidebar-panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Hot Headlines</h2>
+          <span class="panel-meta">Top 10</span>
+        </div>
+        <ol id="trendingList" class="trending-list"></ol>
+      </div>
+
+      <!-- Editor's Visual Picks -->
+      <div class="sidebar-panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Editor's Picks</h2>
+          <span class="panel-meta">Featured</span>
+        </div>
+        <div id="editorsGrid" class="editors-grid"></div>
+      </div>
+
+      <!-- Trending Topics Tag Cloud -->
+      <div class="sidebar-panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Popular Topics</h2>
+        </div>
+        <div id="topicCloud" class="topic-cloud"></div>
+      </div>
+
+      <!-- Daily Briefing Newsletter -->
+      <div class="sidebar-panel newsletter-panel">
+        <h2 class="panel-title">Morning Briefing</h2>
+        <p class="newsletter-copy">Get the top 7 global stories in tech, finance, and culture delivered at 7:00 AM.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input id="newsletterEmail" type="email" required placeholder="you@example.com" aria-label="Email address" />
+          <button type="submit" class="btn-primary">Subscribe</button>
+        </form>
+        <p id="newsletterStatus" class="newsletter-status hidden" role="status"></p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark small">KK</span>
+        <div>
+          <strong class="footer-name">KK News Daily</strong>
+          <p class="footer-desc">Independent English news publication inspired by classic fast-reading Chinese &amp; Asian portal journalism. Built for speed on GitHub Pages.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Channels</h3>
+          <a href="#category/Tech">Technology</a>
+          <a href="#category/Finance">Finance</a>
+          <a href="#category/World">World</a>
+          <a href="#category/Science">Science</a>
+        </div>
+        <div class="footer-col">
+          <h3>Lifestyle</h3>
+          <a href="#category/Health">Health</a>
+          <a href="#category/Travel">Travel</a>
+          <a href="#category/Food">Food</a>
+          <a href="#category/Culture">Culture</a>
+        </div>
+        <div class="footer-col">
+          <h3>Edition</h3>
+          <a href="#home">Headlines</a>
+          <a href="#saved">Saved Stories</a>
+          <a href="https://github.com/hinaveenms/google-kknews" target="_blank" rel="noopener">GitHub Repo</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 KK News Daily &middot; English Edition</span>
+      <span>Static Editorial Portal &middot; Fast, Open &amp; Ad-Free</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="articles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
