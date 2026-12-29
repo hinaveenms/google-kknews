@@ -1,9 +1,47 @@
 {
-  "updatedAt": "2026-12-29T02:16:34.732Z",
+  "updatedAt": "2026-12-29T02:19:25.314Z",
   "feedRegion": "US (en-US)",
   "aiMode": "synthesis",
-  "totalLiveArticles": 18,
+  "totalLiveArticles": 19,
   "articles": [
+    {
+      "id": "finance-lawyers-for-elizabeth-holmes-head-to-court-over-late-c973a8",
+      "title": "Lawyers for Elizabeth Holmes head to court over latest attempt to throw out conviction - ABC News",
+      "excerpt": "Lawyers for Elizabeth Holmes head to court over latest attempt to throw out conviction ABC News - Breaking News, Latest News and Videos Elizabeth Holmes’ New Legal Team Includes Former Trump A...",
+      "category": "Finance",
+      "author": "KK News Finance Desk",
+      "source": "ABC News - Breaking News, Latest News and Videos · US Live RSS",
+      "sourceUrl": "https://abcnews.com/US/lawyers-elizabeth-holmes-head-court-latest-attempt-throw/story?id\\\\u003d139223932",
+      "publishedAt": "2026-12-29T00:48:05.000Z",
+      "readTime": "2 min read",
+      "views": 1834,
+      "likes": 44,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "layout": "standard",
+      "image": "assets/images/rss/finance-lawyers-for-elizabeth-holmes-head-to-court-over-late-c973a8.svg",
+      "caption": "Visual cover generated for KK News Daily · Source reporting: ABC News - Breaking News, Latest News and Videos",
+      "tags": [
+        "US News",
+        "Finance",
+        "Lawyers",
+        "Elizabeth"
+      ],
+      "takeaways": [
+        "Reported via Google News US (Finance desk) with primary coverage from ABC News - Breaking News, Latest News and Videos.",
+        "Lawyers for Elizabeth Holmes head to court over latest attempt to throw out conviction ABC News - Breaking News, Latest News and Videos Elizabeth Holmes’ New Legal Team Includes Former Trump A...",
+        "Further updates will appear automatically as new US coverage publishes."
+      ],
+      "quote": "Live US Finance briefing synthesized from reporting by ABC News - Breaking News, Latest News and Videos.",
+      "body": [
+        "In a developing finance story across the United States, ABC News - Breaking News, Latest News and Videos reports that lawyers for Elizabeth Holmes head to court over latest attempt to throw out conviction - ABC News. Lawyers for Elizabeth Holmes head to court over latest attempt to throw out conviction ABC News - Breaking News, Latest News and Videos Elizabeth Holmes’ New Legal Team Includes Former Trump Attorney as She Seeks to Overturn Conviction People.com Elizabeth Holmes dropped by longtime lawyers ahead of bid to leave prison KRON4 After Last-Minute Legal Switch, Elizabeth Holmes Is Heading Back to Court Inc.com Elizabeth Holmes has a new legal team TechCrunch",
+        "Coverage from ABC News - Breaking News, Latest News and Videos underscores growing attention around this story across US finance circles, with stakeholders closely tracking immediate developments and policy or market reactions.",
+        "Observers note that developments in this space rarely remain isolated—downstream effects often reach consumers, regional institutions, and industry benchmarks over the following weeks.",
+        "KK News Daily compiled this original English briefing from live Google News US feeds to keep readers up to date at a glance. Follow the original reporting link below for the complete primary dispatch from ABC News - Breaking News, Latest News and Videos."
+      ],
+      "comments": []
+    },
     {
       "id": "world-multiple-dead-as-bomb-cyclone-nor-easter-hammers-east--3ad287",
       "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
