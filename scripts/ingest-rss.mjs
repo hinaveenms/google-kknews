@@ -22,6 +22,9 @@ const DATA_FILE = path.join(DATA_DIR, 'articles.json');
 const RSS_IMG_DIR = path.join(ROOT_DIR, 'assets', 'images', 'rss');
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
+const CLOUDFLARE_ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '';
+const CLOUDFLARE_API_TOKEN = process.env.CLOUDFLARE_API_TOKEN || '';
+const CLOUDFLARE_IMAGE_MODEL = process.env.CLOUDFLARE_IMAGE_MODEL || '@cf/black-forest-labs/flux-1-schnell';
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || '';
 const GITHUB_MODEL = process.env.GITHUB_MODEL || 'openai/gpt-4o-mini';
 const MAX_PER_FEED = Number(process.env.MAX_PER_FEED || 2);
@@ -760,6 +763,65 @@ async function loadExistingData() {
   }
 }
 
+/**
+ * Generate a unique 16:9 editorial image via Cloudflare Workers AI (FLUX.1-schnell).
+ * Free tier includes 10,000 Neurons/day across Workers AI models.
+ */
+async function generateImageWithCloudflare(prompt, slug) {
+  if (!CLOUDFLARE_ACCOUNT_ID || !CLOUDFLARE_API_TOKEN || !prompt) return null;
+  try {
+    await sleep(400);
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 35000);
+    let res;
+    try {
+      res = await fetch(
+        `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(CLOUDFLARE_ACCOUNT_ID)}/ai/run/${CLOUDFLARE_IMAGE_MODEL}`,
+        {
+          method: 'POST',
+          signal: controller.signal,
+          headers: {
+            Authorization: `Bearer ${CLOUDFLARE_API_TOKEN}`,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            prompt: `Photorealistic editorial news photograph, 16:9 widescreen composition, crisp photojournalism lighting, no text, no watermarks: ${prompt}`,
+            steps: 4
+          })
+        }
+      );
+    } finally {
+      clearTimeout(timer);
+    }
+
+    if (!res.ok) {
+      const errSnippet = (await res.text().catch(() => '')).slice(0, 180);
+      console.warn(`Cloudflare Workers AI HTTP ${res.status}:`, errSnippet);
+      return null;
+    }
+
+    const contentType = res.headers.get('content-type') || '';
+    if (contentType.includes('image/')) {
+      const buf = Buffer.from(await res.arrayBuffer());
+      const ext = contentType.includes('png') ? 'png' : 'jpg';
+      const filename = `${slug}.${ext}`;
+      await fs.writeFile(path.join(RSS_IMG_DIR, filename), buf);
+      return `assets/images/rss/${filename}`;
+    }
+
+    const data = await res.json();
+    const b64 = data?.result?.image;
+    if (b64) {
+      const filename = `${slug}.jpg`;
+      await fs.writeFile(path.join(RSS_IMG_DIR, filename), Buffer.from(b64, 'base64'));
+      return `assets/images/rss/${filename}`;
+    }
+  } catch (err) {
+    console.warn('Cloudflare Workers AI image warning:', err.message);
+  }
+  return null;
+}
+
 async function main() {
   await fs.mkdir(DATA_DIR, { recursive: true });
   await fs.mkdir(RSS_IMG_DIR, { recursive: true });
@@ -769,7 +831,9 @@ async function main() {
   const existingSourceUrls = new Set(existing.map((a) => a.sourceUrl).filter(Boolean));
   const newlyAdded = [];
 
-  console.log(`Starting Google News US RSS sync (Gemini AI mode: ${GEMINI_API_KEY ? 'ENABLED' : 'FALLBACK SYNTHESIS'})...`);
+  console.log(
+    `Starting Google News US RSS sync (Gemini: ${GEMINI_API_KEY ? 'ON' : 'OFF'}, Cloudflare FLUX: ${CLOUDFLARE_ACCOUNT_ID && CLOUDFLARE_API_TOKEN ? 'ON' : 'OFF'})...`
+  );
 
   for (const feed of US_FEEDS) {
     try {
@@ -793,7 +857,7 @@ async function main() {
 
         const extracted = await extractPublisherContent(resolvedUrl);
 
-        // Rewrite priority: 1) Gemini 2.5 Flash (if GEMINI_API_KEY set) -> 2) GitHub Models (built-in GITHUB_TOKEN) -> 3) Structured fallback
+        // Rewrite priority: 1) Gemini (if GEMINI_API_KEY set) -> 2) GitHub Models -> 3) Structured fallback
         const rewriteInput = {
           title: item.title,
           source: item.source,
@@ -808,10 +872,18 @@ async function main() {
 
         const editorial = aiResult || buildEditorialFallback(rewriteInput);
 
-        // Image priority: 1) Gemini Imagen (if key set) -> 2) Extracted article og:image preview -> 3) Clean local editorial photo
+        // Image priority: 1) Cloudflare FLUX.1-schnell -> 2) Gemini Image -> 3) Extracted og:image -> 4) Editorial fallback
         let imagePath = null;
         let imageSourceType = 'editorial-fallback';
-        if (aiResult && aiResult.imagePrompt) {
+        const imgPrompt =
+          (aiResult && aiResult.imagePrompt) ||
+          `${feed.category} news scene depicting: ${editorial.headline}`;
+
+        if (CLOUDFLARE_ACCOUNT_ID && CLOUDFLARE_API_TOKEN) {
+          imagePath = await generateImageWithCloudflare(imgPrompt, id);
+          if (imagePath) imageSourceType = 'cloudflare-flux';
+        }
+        if (!imagePath && aiResult && aiResult.imagePrompt) {
           imagePath = await generateImageWithGemini(aiResult.imagePrompt, id);
           if (imagePath) imageSourceType = 'gemini-imagen';
         }
@@ -847,11 +919,13 @@ async function main() {
           layout: 'standard',
           image: imagePath,
           caption:
-            imageSourceType === 'og-preview'
-              ? `Preview image via ${item.source}`
+            imageSourceType === 'cloudflare-flux'
+              ? `AI-generated editorial photograph (FLUX.1) · Reporting via ${item.source}`
               : imageSourceType === 'gemini-imagen'
                 ? `AI-generated editorial illustration for KK News Daily`
-                : `Editorial file image · Reporting via ${item.source}`,
+                : imageSourceType === 'og-preview'
+                  ? `Preview image via ${item.source}`
+                  : `Editorial file image · Reporting via ${item.source}`,
           tags: editorial.tags,
           takeaways: editorial.takeaways,
           quote: editorial.quote,
