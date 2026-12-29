@@ -1,7 +1,509 @@
 {
-  "updatedAt": null,
+  "updatedAt": "2026-12-29T02:40:54.191Z",
   "feedRegion": "US (en-US)",
-  "aiMode": "pending-github-models",
-  "totalLiveArticles": 0,
-  "articles": []
+  "aiMode": "synthesis",
+  "totalLiveArticles": 12,
+  "articles": [
+    {
+      "id": "finance-wall-street-ends-lower-as-cuba-attack-dampens-risk-a-e4c4c0",
+      "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+      "excerpt": "Wall Street ends lower as Cuba attack dampens risk appetite",
+      "category": "Finance",
+      "author": "KK News Finance Desk",
+      "source": "Reuters · US Live RSS",
+      "sourceUrl": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "publishedAt": "2026-12-29T01:46:09.000Z",
+      "readTime": "2 min read",
+      "views": 6420,
+      "likes": 152,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "editorial-fallback",
+      "layout": "standard",
+      "image": "assets/images/finance-city.jpg",
+      "caption": "Editorial file image · Reporting via Reuters",
+      "tags": [
+        "US News",
+        "Finance",
+        "Street",
+        "Lower"
+      ],
+      "takeaways": [
+        "Primary reporting from Reuters (Finance · US Live RSS).",
+        "Wall Street ends lower as Cuba attack dampens risk appetite"
+      ],
+      "quote": "Live US Finance coverage attributed to Reuters.",
+      "body": [
+        "Reporting across the US finance beat, Reuters details how wall Street ends lower as Cuba attack dampens risk appetite.",
+        "Primary coverage from Reuters highlights active developments across the US finance landscape. Because the publisher restricts automated full-text retrieval on this dispatch, KK News Daily links directly to the original report below.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by Reuters."
+      ],
+      "comments": []
+    },
+    {
+      "id": "world-live-updates-as-nor-easter-brings-flooding-strong-wind-032390",
+      "title": "Live updates as nor'easter brings flooding, strong winds to NJ, Philly",
+      "excerpt": "A Nor'easter brought heavy rain, wind and coastal flooding to the Philadelphia region. Get live updates below:",
+      "category": "World",
+      "author": "KK News World Desk",
+      "source": "NBC10 Philadelphia · US Live RSS",
+      "sourceUrl": "https://www.nbcphiladelphia.com/weather/live-updates-as-noreaster-brings-heavy-rain-and-strong-wind-for-morning-commute/4517973/",
+      "publishedAt": "2026-12-29T01:34:52.000Z",
+      "readTime": "2 min read",
+      "views": 7647,
+      "likes": 201,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "og-preview",
+      "layout": "standard",
+      "image": "https://media.nbcphiladelphia.com/2026/12/split-2-diagonal-1200x675-47-4.jpg?quality=85&strip=all&resize=1200%2C675",
+      "caption": "Preview image via NBC10 Philadelphia",
+      "tags": [
+        "US News",
+        "World",
+        "Updates",
+        "Easter"
+      ],
+      "takeaways": [
+        "Primary reporting from NBC10 Philadelphia (World · US Live RSS).",
+        "View this post on Instagram Rain begins to taper down Looking ahead to a bright and breezy Tuesday The coastal storm that brought heavy rain, street/coastal flooding and strong..."
+      ],
+      "quote": "Live US World coverage attributed to NBC10 Philadelphia.",
+      "body": [
+        "Reporting across the US world beat, NBC10 Philadelphia details how live updates as nor'easter brings flooding, strong winds to NJ, Philly. A Nor'easter brought heavy rain, wind and coastal flooding to the Philadelphia region. Get live updates below:",
+        "According to the full dispatch, view this post on Instagram Rain begins to taper down Looking ahead to a bright and breezy Tuesday The coastal storm that brought heavy rain, street/coastal flooding and strong wind gusts will depart overnight. Winds will diminish and the rain will dissipate late tonight. We'll keep a cool breeze tomorrow from 20-30mph, so there will be a wind chill in the 20s and 30s in the morning before the breeze backs off a bit during the afternoon. A weak area of low pressure will bring rain and snow showers Tuesday night into early Wednesday morning. A dusty of snow is possible on grassy and elevated surfaces by Wednesday morning for areas north of the PA turnpike. Otherwise, expect seasonably cool conditions as we leave 2026 and enter 2027.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by NBC10 Philadelphia."
+      ],
+      "comments": []
+    },
+    {
+      "id": "finance-trump-says-federal-reserve-is-the-biggest-and-most-d-221a5f",
+      "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+      "excerpt": "Trump called on the Fed to lower interest rates, just weeks after a rate hike.",
+      "category": "Finance",
+      "author": "KK News Finance Desk",
+      "source": "ABC News · US Live RSS",
+      "sourceUrl": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725",
+      "publishedAt": "2026-12-28T23:37:49.000Z",
+      "readTime": "3 min read",
+      "views": 4141,
+      "likes": 51,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "og-preview",
+      "layout": "standard",
+      "image": "https://i.abcnewsfe.com/a/8bcd6730-d682-49cd-9c59-d59182609ea2/trump-presser-10-gty-jef-261226_1798471818418_hpMain_16x9.jpg?w=1600",
+      "caption": "Preview image via ABC News",
+      "tags": [
+        "US News",
+        "Finance",
+        "Trump",
+        "Federal"
+      ],
+      "takeaways": [
+        "Primary reporting from ABC News (Finance · US Live RSS).",
+        "Trump called on the Fed to lower interest rates, just weeks after a rate hike.",
+        "The remarks came weeks after Trump sent an email to members of the Federal Reserve's Board of Governors directly, telling them to cut interest rates, sources familiar with the m...",
+        "The Federal Open Market Committee, a policymaking body at the Fed, earlier this month signaled at least two additional rate increases in 2027."
+      ],
+      "quote": "President Donald Trump called the Federal Reserve the \"most dangerous enemy\" of the United States, describing the central bank as a larger threat than countries often considered U.S.",
+      "body": [
+        "Reporting across the US finance beat, ABC News details how trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US. Trump called on the Fed to lower interest rates, just weeks after a rate hike.",
+        "According to the full dispatch, trump called on the Fed to lower interest rates, just weeks after a rate hike.",
+        "President Donald Trump called the Federal Reserve the \"most dangerous enemy\" of the United States, describing the central bank as a larger threat than countries often considered U.S. adversaries, such as China or Russia.",
+        "The public comments marked heated criticism of the Fed, even by Trump's standards, as he has frequently criticized the central bank in direct terms for keeping interest rates higher than he would prefer.",
+        "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy,\" Trump said in a social media post on Sunday.",
+        "Trump faulted the central bank for elevated borrowing costs that, in his view, unnecessarily hike interest payments on U.S. debt and hinder economic growth.",
+        "\"When they destroy our Wealth, and refuse to allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended, very bad things happen, and happen FAST. The United States of America should have THE LOWEST INTEREST RATE IN THE WORLD!\" Trump said.",
+        "The remarks came weeks after Trump sent an email to members of the Federal Reserve's Board of Governors directly, telling them to cut interest rates, sources familiar with the matter told ABC News.",
+        "Additional details from the coverage note that trump's attempt to press specific central bankers to cut interest rates was a highly unusual move for the executive branch -- which historically has respected the Fed's independence -- and reflected an apparent escalation of the president's pressure campaign on the Fed.",
+        "Speaking in Washington, D.C., earlier this month, Warsh said he had not received an email from the president urging a rate cut. Warsh, however, said he holds regular discussions with Trump.",
+        "Warsh said he had spoken with members of the board of governors about the email sent by Trump.",
+        "\"Most of what I heard from them is [that] what the emails said is what the president has said repeatedly publicly. So none of them took it as that consequential of news,\" Warsh said.",
+        "Looking deeper into the developments, despite Trump's pressure campaign, the Fed hiked interest rates twice in the past three months, after it had gone three years without raising rates.",
+        "The Federal Open Market Committee, a policymaking body at the Fed, earlier this month signaled at least two additional rate increases in 2027.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by ABC News."
+      ],
+      "comments": []
+    },
+    {
+      "id": "culture-zac-brown-s-ex-wife-of-4-months-reacts-to-news-his-7-e1b888",
+      "title": "Zac Brown’s ex-wife of 4 months reacts to news his 7-month marriage is over",
+      "excerpt": "Zac Brown’s ex-wife of 4 months reacts to news his 7-month marriage is over",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "AL.com · US Live RSS",
+      "sourceUrl": "https://www.al.com/life/2026/12/zac-browns-ex-wife-reacts-to-news-his-7-month-marriage-is-over-karma-comes-back-around.html",
+      "publishedAt": "2026-12-28T22:44:00.000Z",
+      "readTime": "2 min read",
+      "views": 4736,
+      "likes": 36,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "editorial-fallback",
+      "layout": "standard",
+      "image": "assets/images/culture-arch.jpg",
+      "caption": "Editorial file image · Reporting via AL.com",
+      "tags": [
+        "US News",
+        "Culture",
+        "Brown",
+        "Months"
+      ],
+      "takeaways": [
+        "Primary reporting from AL.com (Culture · US Live RSS).",
+        "Zac Brown’s ex-wife of 4 months reacts to news his 7-month marriage is over"
+      ],
+      "quote": "Live US Culture coverage attributed to AL.com.",
+      "body": [
+        "Reporting across the US culture beat, AL.com details how zac Brown’s ex-wife of 4 months reacts to news his 7-month marriage is over.",
+        "Primary coverage from AL.com highlights active developments across the US culture landscape. Because the publisher restricts automated full-text retrieval on this dispatch, KK News Daily links directly to the original report below.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by AL.com."
+      ],
+      "comments": []
+    },
+    {
+      "id": "world-visual-analysis-undercuts-trump-s-claim-that-cuban-dro-618c0e",
+      "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+      "excerpt": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+      "category": "World",
+      "author": "KK News World Desk",
+      "source": "The New York Times · US Live RSS",
+      "sourceUrl": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+      "publishedAt": "2026-12-28T22:30:18.000Z",
+      "readTime": "2 min read",
+      "views": 5326,
+      "likes": 53,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "editorial-fallback",
+      "layout": "standard",
+      "image": "assets/images/finance-city.jpg",
+      "caption": "Editorial file image · Reporting via The New York Times",
+      "tags": [
+        "US News",
+        "World",
+        "Visual",
+        "Analysis"
+      ],
+      "takeaways": [
+        "Primary reporting from The New York Times (World · US Live RSS).",
+        "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat"
+      ],
+      "quote": "Live US World coverage attributed to The New York Times.",
+      "body": [
+        "Reporting across the US world beat, The New York Times details how visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat.",
+        "Primary coverage from The New York Times highlights active developments across the US world landscape. Because the publisher restricts automated full-text retrieval on this dispatch, KK News Daily links directly to the original report below.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by The New York Times."
+      ],
+      "comments": []
+    },
+    {
+      "id": "tech-your-airpods-pro-3-might-be-eating-your-iphone-s-storag-b81310",
+      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+      "excerpt": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.",
+      "category": "Tech",
+      "author": "KK News Tech Desk",
+      "source": "MacRumors · US Live RSS",
+      "sourceUrl": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+      "publishedAt": "2026-12-28T21:43:44.000Z",
+      "readTime": "3 min read",
+      "views": 6130,
+      "likes": 176,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "og-preview",
+      "layout": "standard",
+      "image": "https://images.macrumors.com/t/qcS9rkxkyqvCGkAS5iofwfyIluo=/2500x/article-new/2026/11/airpods-pro-3-green-.jpeg",
+      "caption": "Preview image via MacRumors",
+      "tags": [
+        "US News",
+        "Tech",
+        "Airpods",
+        "Might"
+      ],
+      "takeaways": [
+        "Primary reporting from MacRumors (Tech · US Live RSS).",
+        "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.",
+        "Some users have seen the firmware problem cause System Data to climb to over 130GB.",
+        "iPhone users can see if they're affected by this bug by checking their storage and watching the System Data total when connecting the &zwnj;AirPods Pro 3&zwnj;."
+      ],
+      "quote": "Apple's firmware catalog has a malformed entry for the AirPods Pro 3 , causing iPhones to think a new firmware update is continually available.",
+      "body": [
+        "Reporting across the US tech beat, MacRumors details how your AirPods Pro 3 Might Be Eating Your iPhone's Storage. There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.",
+        "According to the full dispatch, there is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.",
+        "Apple's firmware catalog has a malformed entry for the AirPods Pro 3 , causing iPhones to think a new firmware update is continually available. When the &zwnj;AirPods Pro 3&zwnj; are connected to an iPhone, the iPhone checks for firmware updates. Apple's firmware checker is telling the iPhone yes, new firmware is available, so the iPhone downloads the firmware and unpacks it. Once it's unpacked, the file inside is the already-installed 9B47 firmware, so the AirPods reject it. Later, when the iPhone asks again, the process repeats.",
+        "I erased the iPhone again and restored it to the latest public release, iOS 27.3.1 (24C101), without restoring a backup. The problem came back right away. 23 minutes after the restore finished, the phone downloaded the A3064 catalog, and three seconds later uarpd logged the first \"Asset DENIED due to firmware version\". Within 45 minutes iOS generated a uarpd disk-writes report (1,073 MB in 2,659 seconds). Three hours later there were already 42 copies in uarpd/assets.",
+        "Further reporting sheds light on the broader context: one correction to my original post: the copies are not \"never deleted\". They are deleted, but very slowly. The pruner pauses whenever AirPods are connected, and even when it runs, most attempts fail. On iOS 27.4 beta 1, with Bluetooth off, I watched it for about 25 minutes: each pass handled about 100 entries, and about 93 of every 100 logged \"Could not remove expired file\" (169 removed, 2,221 failed). Comparing two storage logs taken 37 hours apart on the same beta, 116 copies were removed and 468 were added, and some copies stayed for more than three and a half days. For someone who wears AirPods for much of the day, there is very little time left for cleanup, so the folder keeps growing.",
+        "Some users have seen the firmware problem cause System Data to climb to over 130GB. A user on Reddit said the AirPods used 3.44GB in 11 minutes in one test, and 2.79GB in an hour in another test. Storage space used seems to vary, and for some, the firmware takes up much less space. Some &zwnj;AirPods Pro 3&zwnj; users aren't affected at all.",
+        "We tested on the iOS 27.4 beta and were able to see the repeated firmware installation attempts and a 300MB decrease in storage space after one reconnect.",
+        "Until Apple fixes the problem, &zwnj;AirPods Pro 3&zwnj; owners can forget the device in Settings > Bluetooth, which will stop the problem from getting worse and could free up storage space. Reconnecting the &zwnj;AirPods Pro 3&zwnj; will cause affected iPhones to start unpacking firmware copies again.",
+        "Additional details from the coverage note that iPhone users can see if they're affected by this bug by checking their storage and watching the System Data total when connecting the &zwnj;AirPods Pro 3&zwnj;. To check, go to Settings > General > iPhone Storage > System Data.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by MacRumors."
+      ],
+      "comments": []
+    },
+    {
+      "id": "culture-harry-potter-tv-series-debuts-to-record-46-8-million-6767a5",
+      "title": "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days",
+      "excerpt": "The series premiere of 'Harry Potter' summoned 46.8 cross-platform viewers globally in the first three days of availability across HBO and HBO Max",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "Deadline · US Live RSS",
+      "sourceUrl": "https://deadline.com/2026/12/harry-potter-tv-series-premiere-viewership-hbo-1237259303/",
+      "publishedAt": "2026-12-28T20:13:00.000Z",
+      "readTime": "2 min read",
+      "views": 7350,
+      "likes": 43,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "og-preview",
+      "layout": "standard",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/dominic-mclaughlin.jpg?w=1024",
+      "caption": "Preview image via Deadline",
+      "tags": [
+        "US News",
+        "Culture",
+        "Harry",
+        "Potter"
+      ],
+      "takeaways": [
+        "Primary reporting from Deadline (Culture · US Live RSS).",
+        "The series premiere of Harry Potter and the Philosopher’s Stone summoned 46.8 cross-platform viewers globally in the first three days of availability across HBO and HBO Max, Sky..."
+      ],
+      "quote": "Live US Culture coverage attributed to Deadline.",
+      "body": [
+        "Reporting across the US culture beat, Deadline details how ‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days. The series premiere of 'Harry Potter' summoned 46.8 cross-platform viewers globally in the first three days of availability across HBO and HBO Max",
+        "According to the full dispatch, the series premiere of Harry Potter and the Philosopher’s Stone summoned 46.8 cross-platform viewers globally in the first three days of availability across HBO and HBO Max, Skydance revealed Monday using a combination of Nielsen metrics and internal data. Impressively, per Skydance, the second episode retained 43.1 million global viewers in L+3.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by Deadline."
+      ],
+      "comments": []
+    },
+    {
+      "id": "tech-codex-cloud-lets-you-preview-iphone-apps-without-a-mac-746b2f",
+      "title": "Codex Cloud lets you preview iPhone apps without a Mac",
+      "excerpt": "Codex Cloud lets you try out an iPhone or iPad app idea in ChatGPT without setting up Xcode. Here’s when you’ll still need a Mac.",
+      "category": "Tech",
+      "author": "KK News Tech Desk",
+      "source": "9to5Mac · US Live RSS",
+      "sourceUrl": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "publishedAt": "2026-12-28T18:52:00.000Z",
+      "readTime": "2 min read",
+      "views": 2418,
+      "likes": 204,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "og-preview",
+      "layout": "standard",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&resize=1200,628",
+      "caption": "Preview image via 9to5Mac",
+      "tags": [
+        "US News",
+        "Tech",
+        "Codex",
+        "Cloud"
+      ],
+      "takeaways": [
+        "Primary reporting from 9to5Mac (Tech · US Live RSS).",
+        "Codex Cloud lets you try out an iPhone or iPad app idea in ChatGPT without setting up Xcode. Here’s when you’ll still need a Mac."
+      ],
+      "quote": "Live US Tech coverage attributed to 9to5Mac.",
+      "body": [
+        "Reporting across the US tech beat, 9to5Mac details how codex Cloud lets you preview iPhone apps without a Mac. Codex Cloud lets you try out an iPhone or iPad app idea in ChatGPT without setting up Xcode. Here’s when you’ll still need a Mac.",
+        "Primary coverage from 9to5Mac highlights active developments across the US tech landscape. Because the publisher restricts automated full-text retrieval on this dispatch, KK News Daily links directly to the original report below.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by 9to5Mac."
+      ],
+      "comments": []
+    },
+    {
+      "id": "science-the-moon-and-sun-team-up-for-another-banner-year-of--231813",
+      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+      "excerpt": "The moon and sun team up for another banner year of space spectaculars in 2027 AP News See more headlines & perspectives on Google News",
+      "category": "Science",
+      "author": "KK News Science Desk",
+      "source": "AP News · US Live RSS",
+      "sourceUrl": "https://apnews.com/article/nasa-sun-moon-eclipse-space-2027-8b8dc3f9c3b0275e4399c22c73a3310b",
+      "publishedAt": "2026-12-28T18:28:00.000Z",
+      "readTime": "2 min read",
+      "views": 1950,
+      "likes": 116,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "editorial-fallback",
+      "layout": "standard",
+      "image": "assets/images/science-space.jpg",
+      "caption": "Editorial file image · Reporting via AP News",
+      "tags": [
+        "US News",
+        "Science",
+        "Another",
+        "Banner"
+      ],
+      "takeaways": [
+        "Primary reporting from AP News (Science · US Live RSS).",
+        "The moon and sun team up for another banner year of space spectaculars in 2027 AP News See more headlines & perspectives on Google News"
+      ],
+      "quote": "Live US Science coverage attributed to AP News.",
+      "body": [
+        "Reporting across the US science beat, AP News details how the moon and sun team up for another banner year of space spectaculars in 2027. The moon and sun team up for another banner year of space spectaculars in 2027 AP News See more headlines & perspectives on Google News",
+        "Primary coverage from AP News highlights active developments across the US science landscape. Because the publisher restricts automated full-text retrieval on this dispatch, KK News Daily links directly to the original report below.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by AP News."
+      ],
+      "comments": []
+    },
+    {
+      "id": "health-cancer-survival-hits-70-as-expert-spotlights-5-shifts-871a42",
+      "title": "Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027",
+      "excerpt": "Cancer survival has reached 70% in the U.S., and City of Hope experts spotlight six 2027 shifts, from immunotherapy to cancer vaccines and gene editing.",
+      "category": "Health",
+      "author": "KK News Health Desk",
+      "source": "Fox News · US Live RSS",
+      "sourceUrl": "https://www.foxnews.com/health/cancer-survival-hits-70-experts-spotlight-5-shifts-coming-2027",
+      "publishedAt": "2026-12-28T12:00:19.000Z",
+      "readTime": "3 min read",
+      "views": 4592,
+      "likes": 34,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "og-preview",
+      "layout": "standard",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/cancer-patient-at-doctor.jpg",
+      "caption": "Preview image via Fox News",
+      "tags": [
+        "US News",
+        "Health",
+        "Cancer",
+        "Survival"
+      ],
+      "takeaways": [
+        "Primary reporting from Fox News (Health · US Live RSS).",
+        "Video Oncologist spotlights medical breakthroughs that could soon reshape cancer outcomes Dr.",
+        "Surgeons worldwide published clinical guidelines for remote robotic surgery in 2025, Fong noted, and are now working with leading robotics companies to finalize compliance and s...",
+        "Artificial intelligence will continue to help researchers ask new questions and uncover connections previously hidden in vast amounts of data, according to Fong."
+      ],
+      "quote": "Driven by breakthroughs in immunotherapy and targeted drugs, overall five-year cancer survival in the U.S.",
+      "body": [
+        "Reporting across the US health beat, Fox News details how cancer survival hits 70% as expert spotlights 5 shifts coming in 2027. Cancer survival has reached 70% in the U.S., and City of Hope experts spotlight six 2027 shifts, from immunotherapy to cancer vaccines and gene editing.",
+        "According to the full dispatch, video Oncologist spotlights medical breakthroughs that could soon reshape cancer outcomes Dr. Yuman Fong, a surgical oncologist at City of Hope in California, shares six shifts that he believes could redefine cancer care in 2027.",
+        "Driven by breakthroughs in immunotherapy and targeted drugs, overall five-year cancer survival in the U.S. has climbed to 70%, according to the American Cancer Society.",
+        "Heading into 2027, researchers at City of Hope – a federally designated comprehensive cancer center with locations across the U.S. – are spotlighting six key shifts in detection and treatment.",
+        "\"It’s really exciting — all the new things that are happening in cancer, and happening so fast to improve patient care,\" Dr. Yuman Fong, a surgical oncologist at City of Hope in California, told Fox News Digital.",
+        "Fong, who operates on liver cancers and leads a large cancer research group, shared the breakthroughs he expects in the year ahead.",
+        "Exercise helps patients stay functional, maintain better protein balance and immune function, as well as recover faster from surgery, according to Fong.",
+        "Rather than waiting until after treatment, his team prescribes \"prehabilitation\" before surgery to build baseline fitness — even for family caregivers, who are often older than the patients.",
+        "\"We've actually come to realize that by doing prehabilitation, not just for the patient but for the caretakers, we actually improve the outcomes of both people,\" Fong told Fox News Digital. \"It's quite a nice bonding exercise for the patient and caretaker, but it's also a huge step to recovery.\"",
+        "Patients and caregivers are sent home with step trackers and a goal of 2,000-3,000 daily steps. Most programs focus on aerobic exercise – primarily walking – because steps are easier to track, though resistance training is also important for muscle maintenance, according to the oncologist.",
+        "\"Maintaining muscle function is so important for patients... tailoring the exercise regimen and intensity for the patient as a motivation factor is also really important,\" Fong added.",
+        "Robotic surgery is already common for nearly every cancer type. In Fong’s specialty of liver surgery, he said it has dramatically shortened hospital stays.",
+        "\"It used to be that patients would be in the hospital after a big incision and a big operation for seven to 10 days... Now it's very common when I do robotic surgery that the patients will go home the same day, or the very next day,\" he shared.",
+        "Because surgeons performing robotic surgery already sit at a computer console a few feet from the patient, operating over fiber optics from cities or states away is the next logical step, Fong said. This could help patients stay close to home, keep rural hospitals operating and equalize quality of care.",
+        "\"We think that 2027 is when it's going to come to America in a routine fashion... A patient living in a rural area wouldn't have to pack up and go a far distance and bring the whole family with them to get the best care.\"",
+        "Surgeons worldwide published clinical guidelines for remote robotic surgery in 2025, Fong noted, and are now working with leading robotics companies to finalize compliance and security standards for early 2027.",
+        "Unlike traditional vaccines given before you get sick, cancer vaccines teach the immune system to recognize subtle differences between normal cells and mutated cancer cells.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by Fox News."
+      ],
+      "comments": []
+    },
+    {
+      "id": "science-astronauts-install-spare-pump-third-spacewalk-on-tap-953e1c",
+      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+      "excerpt": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+      "category": "Science",
+      "author": "KK News Science Desk",
+      "source": "Spaceflight Now · US Live RSS",
+      "sourceUrl": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+      "publishedAt": "2026-12-27T21:16:14.000Z",
+      "readTime": "2 min read",
+      "views": 2462,
+      "likes": 175,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "editorial-fallback",
+      "layout": "standard",
+      "image": "assets/images/science-space.jpg",
+      "caption": "Editorial file image · Reporting via Spaceflight Now",
+      "tags": [
+        "US News",
+        "Science",
+        "Astronauts",
+        "Install"
+      ],
+      "takeaways": [
+        "Primary reporting from Spaceflight Now (Science · US Live RSS).",
+        "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair"
+      ],
+      "quote": "Live US Science coverage attributed to Spaceflight Now.",
+      "body": [
+        "Reporting across the US science beat, Spaceflight Now details how astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair.",
+        "Primary coverage from Spaceflight Now highlights active developments across the US science landscape. Because the publisher restricts automated full-text retrieval on this dispatch, KK News Daily links directly to the original report below.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by Spaceflight Now."
+      ],
+      "comments": []
+    },
+    {
+      "id": "health-common-medications-could-quietly-trigger-a-stroke-cau-4aa1a1",
+      "title": "Common medications could quietly trigger a stroke-causing heart condition, experts warn",
+      "excerpt": "A new study out of Taiwan of 10.5 million adults links long-term anticholinergic drugs used for allergies and asthma to a 65% higher risk of atrial fibrillation. More research is needed.",
+      "category": "Health",
+      "author": "KK News Health Desk",
+      "source": "Yahoo Health · US Live RSS",
+      "sourceUrl": "https://health.yahoo.com/conditions/cardiovascular/atrial-fibrillation/articles/common-medications-could-quietly-trigger-171010574.html",
+      "publishedAt": "2026-12-27T17:10:10.000Z",
+      "readTime": "3 min read",
+      "views": 5909,
+      "likes": 72,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "og-preview",
+      "layout": "standard",
+      "image": "https://s.yimg.com/lo/mysterio/api/62e59248159af295ed0f50c64bcc25a0e5aa9a05495726a35ebcf55d4ccde41a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2Ffc8c2fcad33c991468b72a1bf312c9dc.jpg",
+      "caption": "Preview image via Yahoo Health",
+      "tags": [
+        "US News",
+        "Health",
+        "Common",
+        "Medications"
+      ],
+      "takeaways": [
+        "Primary reporting from Yahoo Health (Health · US Live RSS).",
+        "Long-term, heavy use of several common medications may be linked to a higher risk of an irregular heartbeat , a new study suggests.",
+        "\"But the biology is not settled: Vagal activity can itself trigger AF, so blocking it could cut both ways.",
+        "Fox News Digital reached out to the researchers for comment and more information."
+      ],
+      "quote": "Researchers tracked more than 10.5 million adults age 40 and older for an average of about eight years, according to a study published in the Canadian Medical Association Journal.",
+      "body": [
+        "Reporting across the US health beat, Yahoo Health details how common medications could quietly trigger a stroke-causing heart condition, experts warn. A new study out of Taiwan of 10.5 million adults links long-term anticholinergic drugs used for allergies and asthma to a 65% higher risk of atrial fibrillation. More research is needed.",
+        "According to the full dispatch, long-term, heavy use of several common medications may be linked to a higher risk of an irregular heartbeat , a new study suggests.",
+        "Researchers tracked more than 10.5 million adults age 40 and older for an average of about eight years, according to a study published in the Canadian Medical Association Journal.",
+        "The study focused on drugs with anticholinergic effects — which are commonly used to treat allergies, motion sickness, overactive bladder, asthma, depression and Parkinson's disease.",
+        "Further reporting sheds light on the broader context: compared with people who had the lowest exposure, those with medium, high and very high long-term use had a 6%, 23% and 65% higher risk of developing atrial fibrillation , the study found.",
+        "The researchers in Taiwan said the 6% increase was too small to be a major concern — unlike the sharper increases seen in people with higher long-term use.",
+        "Women in the highest-use group also saw a slightly greater risk than men, though researchers said further study is needed to understand why.",
+        "Left untreated, the heart condition can lead to serious complications.",
+        "\"Atrial fibrillation is more than an irregular heartbeat ,\" study co-author Dr. Sheng-Feng Sung said in a news release.",
+        "\"It can allow blood to pool in the heart and form a clot. If a clot travels to the brain, it can cause a stroke , which may lead to disability or death,\" he added.",
+        "Dr. Antony Chu, a cardiac electrophysiologist and clinical assistant professor at Brown University (not involved in the study), told Fox News Digital the research raises a reasonable concern but stressed that it does not prove these medications cause atrial fibrillation.",
+        "\"These drugs block acetylcholine, the chemical the vagus nerve uses to slow the heart,\" Chu said. \"That can raise the heart rate and upset the balance between the body's 'brake' and 'accelerator,' which might make AF more likely.\"",
+        "\"But the biology is not settled: Vagal activity can itself trigger AF, so blocking it could cut both ways. The illnesses being treated may also explain part of the link,\" he added.",
+        "Both Sung and Chu advised patients not to panic or quit their prescriptions suddenly.",
+        "\"Don't panic, and don't stop a prescribed medicine on your own, because stopping some of them suddenly can cause harm,\" Chu said.",
+        "\"The concern is mainly heavy, cumulative use, not an occasional allergy pill,\" he added.",
+        "Chu suggested bringing a full list of medications, including over-the-counter allergy and sleep aids, to a doctor or pharmacist. The professionals can check if any doses can be lowered or swapped for safer options.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by Yahoo Health."
+      ],
+      "comments": []
+    }
+  ]
 }
