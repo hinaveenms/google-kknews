@@ -132,17 +132,31 @@ function parseRssItems(xml) {
       return found ? decodeHtmlEntities(found[1]) : '';
     };
     const rawTitle = getTag('title');
-    const source = getTag('source') || 'US News Wire';
+    const rawSource = getTag('source') || 'US News Wire';
+    const source = rawSource.split(/\s+[-|–—]\s+/)[0].trim() || rawSource;
     // Strip trailing " - Source Name" from Google News titles
-    const cleanTitle = rawTitle.replace(/\s+-\s+[^-]+$/, '').trim() || rawTitle;
+    const cleanTitle = rawTitle
+      .replace(new RegExp(`\\s+[-–—]\\s+${rawSource.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`, 'i'), '')
+      .replace(new RegExp(`\\s+[-–—]\\s+${source.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`, 'i'), '')
+      .replace(/\s+-\s+[^-]+$/, '')
+      .trim() || rawTitle;
     const link = getTag('link');
     const pubDate = getTag('pubDate');
-    const description = stripTags(getTag('description'));
+    const rawDesc = getTag('description');
+    // Google News RSS descriptions often wrap an <ol> list of unrelated cluster headlines; keep only clean summary prose
+    const description = /<ol|<li/i.test(rawDesc) ? '' : stripTags(rawDesc);
     if (cleanTitle && link) {
       items.push({ title: cleanTitle, rawTitle, source, link, pubDate, description });
     }
   }
   return items;
+}
+
+function unescapeJsonUrl(rawUrl) {
+  return rawUrl
+    .replace(/\\+u([0-9a-fA-F]{4})/g, (_, hex) => String.fromCharCode(parseInt(hex, 16)))
+    .replace(/\\\//g, '/')
+    .trim();
 }
 
 /**
@@ -197,7 +211,7 @@ async function resolveGoogleNewsUrl(gnUrl) {
             const text = await batchRes.text();
             const unescaped = text.replace(/\\"/g, '"').replace(/\\\//g, '/');
             const m = unescaped.match(/"garturlres","(https?:\/\/[^"]+)"/);
-            if (m && m[1]) return m[1];
+            if (m && m[1]) return unescapeJsonUrl(m[1]);
           }
         }
       }
@@ -378,14 +392,14 @@ async function createEditorialCoverSvg({ slug, category, headline, source, palet
   const lines = [];
   let line = '';
   for (const w of words) {
-    if ((line + ' ' + w).trim().length > 34 && lines.length < 2) {
+    if ((line + ' ' + w).trim().length > 30 && lines.length < 2) {
       lines.push(line.trim());
       line = w;
     } else {
       line = (line + ' ' + w).trim();
     }
   }
-  if (line) lines.push(line.slice(0, 42));
+  if (line) lines.push(line.length > 34 ? line.slice(0, 31).trim() + '...' : line);
 
   const hashNum = parseInt(crypto.createHash('md5').update(slug).digest('hex').slice(0, 4), 16);
   const cx1 = 560 + (hashNum % 220);
@@ -401,17 +415,17 @@ async function createEditorialCoverSvg({ slug, category, headline, source, palet
   <rect width="960" height="540" fill="url(#bg)"/>
   <circle cx="${cx1}" cy="${cy1}" r="210" fill="${c3}" fill-opacity="0.09"/>
   <circle cx="${cx1 - 140}" cy="${cy1 + 190}" r="140" fill="#ffffff" fill-opacity="0.06"/>
-  <rect x="64" y="64" width="136" height="34" rx="6" fill="#dc2626"/>
-  <text x="132" y="87" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">${esc(category.toUpperCase())}</text>
+  <rect x="64" y="64" width="144" height="34" rx="6" fill="#dc2626"/>
+  <text x="136" y="87" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">${esc(category.toUpperCase())}</text>
   <text x="64" y="148" fill="${c3}" fill-opacity="0.72" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600">KK NEWS DAILY · US LIVE EDITION</text>
   ${lines
     .map(
       (ln, idx) =>
-        `<text x="64" y="${235 + idx * 62}" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700">${esc(ln)}</text>`
+        `<text x="64" y="${230 + idx * 58}" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700">${esc(ln)}</text>`
     )
     .join('\n  ')}
   <line x1="64" y1="448" x2="896" y2="448" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
-  <text x="64" y="486" fill="${c3}" fill-opacity="0.82" font-family="Inter, Arial, sans-serif" font-size="18">Synthesized from US coverage · Source: ${esc(source)}</text>
+  <text x="64" y="486" fill="${c3}" fill-opacity="0.82" font-family="Inter, Arial, sans-serif" font-size="18">Original briefing · Primary reporting: ${esc(source)}</text>
 </svg>`;
 
   const filename = `${slug}.svg`;
