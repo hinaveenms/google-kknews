@@ -1517,3 +1517,9 @@ html[data-theme="dark"] .rss-badge {
   filter: contrast(1.07) saturate(1.04) brightness(1.01) hue-rotate(3deg);
   object-position: center 38%;
 }
+
+/* ---------- Rendering Performance ---------- */
+.feed-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 175px;
+}

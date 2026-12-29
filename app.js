@@ -45,25 +45,36 @@
     return new Date(ts).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   }
 
+  const STORAGE_RSS_CACHE = 'kknews_rss_cache_v1';
+
+  function applyLivePayload(payload) {
+    if (!payload || !Array.isArray(payload.articles) || !payload.articles.length) return false;
+    state.rssUpdatedAt = payload.updatedAt || null;
+    const liveItems = payload.articles.map((a) => ({
+      ...a,
+      timeAgo: formatRelativeTime(a.publishedAt, a.timeAgo)
+    }));
+    const seen = new Set(liveItems.map((a) => a.id));
+    const curated = (window.KK_ARTICLES || []).filter((a) => !seen.has(a.id));
+    articles = [...liveItems, ...curated];
+    return true;
+  }
+
+  function hydrateCachedRssArticles() {
+    const cached = loadJSON(STORAGE_RSS_CACHE, null);
+    if (cached) applyLivePayload(cached);
+  }
+
   async function loadLiveRssArticles() {
     try {
-      const res = await fetch(`data/articles.json?t=${Date.now()}`, { cache: 'no-store' });
+      const res = await fetch('data/articles.json', { cache: 'no-cache' });
       if (!res.ok) return;
       const payload = await res.json();
-      if (!payload || !Array.isArray(payload.articles) || !payload.articles.length) return;
-      state.rssUpdatedAt = payload.updatedAt || null;
-
-      const liveItems = payload.articles.map((a) => ({
-        ...a,
-        timeAgo: formatRelativeTime(a.publishedAt, a.timeAgo)
-      }));
-
-      const seen = new Set(liveItems.map((a) => a.id));
-      const curated = (window.KK_ARTICLES || []).filter((a) => !seen.has(a.id));
-      articles = [...liveItems, ...curated];
+      if (!applyLivePayload(payload)) return;
+      saveJSON(STORAGE_RSS_CACHE, payload);
       renderAll();
     } catch (_) {
-      // Static curated articles remain available offline
+      // Cached or static curated articles remain available offline
     }
   }
 
@@ -169,7 +180,8 @@
     const key = String(alt || '');
     for (let i = 0; i < key.length; i++) hash = (hash * 31 + key.charCodeAt(i)) >>> 0;
     const gradeCls = `ed-grade-${hash % 4}`;
-    return `<img src="${escapeHTML(src || fallback)}" alt="${escapeHTML(alt)}" class="${gradeCls}" referrerpolicy="no-referrer" ${lazy ? 'loading="lazy"' : ''} onerror="this.onerror=null;this.src='${fallback}'" />`;
+    const priorityAttrs = lazy ? 'loading="lazy" decoding="async"' : 'fetchpriority="high" decoding="sync"';
+    return `<img src="${escapeHTML(src || fallback)}" alt="${escapeHTML(alt)}" width="640" height="400" class="${gradeCls}" referrerpolicy="no-referrer" ${priorityAttrs} onerror="this.onerror=null;this.src='${fallback}'" />`;
   }
 
   let toastTimer = null;
@@ -923,8 +935,15 @@
 
   // ---------- Boot ----------
   initTheme();
+  hydrateCachedRssArticles();
   initDateAndTicker();
   wireEvents();
   syncFromHash();
   loadLiveRssArticles();
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch(() => {});
+    });
+  }
 })();

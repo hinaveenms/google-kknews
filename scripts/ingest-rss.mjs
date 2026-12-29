@@ -929,7 +929,7 @@ async function searchWikipediaLeadPhoto(query) {
       titles: `File:${fileName}`,
       prop: 'imageinfo',
       iiprop: 'url|size|mime|extmetadata',
-      iiurlwidth: '1200',
+      iiurlwidth: '800',
       format: 'json'
     });
     const infoRes = await fetchWithTimeout(
@@ -974,7 +974,7 @@ async function searchWikimediaCommons(query) {
       gsrsearch: `${query.trim()} filetype:bitmap`,
       prop: 'imageinfo',
       iiprop: 'url|size|mime|extmetadata',
-      iiurlwidth: '1200',
+      iiurlwidth: '800',
       format: 'json'
     });
     const res = await fetchWithTimeout(
