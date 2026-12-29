@@ -1,9 +1,93 @@
 {
-  "updatedAt": "2026-12-29T03:31:39.910Z",
+  "updatedAt": "2026-12-29T09:42:19.446Z",
   "feedRegion": "US (en-US)",
   "aiMode": "gemini",
-  "totalLiveArticles": 12,
+  "totalLiveArticles": 20,
   "articles": [
+    {
+      "id": "world-trump-faces-mounting-questions-over-cuba-strikes-as-us-ae3e8b",
+      "title": "Trump Administration Faces Scrutiny Over Potential Cuba Strikes as Policy Strategy Evolves",
+      "excerpt": "Washington is navigating a surge of questions regarding the President-elect's aggressive stance toward Havana, with officials weighing the implications of military or economic escalation.",
+      "category": "World",
+      "author": "KK News World Desk",
+      "source": "Reuters · US Live RSS",
+      "sourceUrl": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/",
+      "publishedAt": "2026-12-29T09:12:36.000Z",
+      "readTime": "2 min read",
+      "views": 5482,
+      "likes": 112,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/5810/21134663472_c11bc28666_b.jpg",
+      "caption": "Photo: Michael Vadon via flickr (BY-SA 2.0)",
+      "tags": [
+        "Donald Trump",
+        "Cuba Policy",
+        "Foreign Affairs",
+        "US-Cuba Relations"
+      ],
+      "takeaways": [
+        "Donald Trump's recent rhetoric has signaled a potential shift toward kinetic or severe economic strikes against Cuba.",
+        "The administration is under pressure to clarify whether these measures target migration routes or drug trafficking hubs.",
+        "Cuban officials and international observers have warned that aggressive US intervention could destabilize the Caribbean region.",
+        "Reuters reporting indicates that the transition team is currently evaluating the legal and geopolitical feasibility of these next steps."
+      ],
+      "quote": "The move toward a more confrontational posture marks a definitive break from traditional diplomacy, placing the future of US-Cuba relations on a volatile trajectory.",
+      "body": [
+        "The incoming administration led by Donald Trump is currently navigating a complex web of inquiries regarding its proposed strategy toward Cuba, as reported by Reuters. Following a series of assertive statements, the President-elect has sparked a global debate over the possibility of the United States employing direct strikes or heightened economic warfare to address long-standing grievances with the island nation.",
+        "Central to the current discourse is the lack of clarity surrounding the nature of these potential 'strikes.' While some advisors suggest the term refers to surgical military operations aimed at disrupting narcotics trafficking, others within the transition circle indicate that the focus remains on 'economic strikes' designed to cripple the Cuban government’s financial infrastructure until migration flows are halted.",
+        "According to Reuters, the prospect of such an escalation has prompted immediate concern from regional allies and domestic lawmakers alike. Critics argue that any move toward military intervention would require a robust legal framework and likely face significant challenges in international courts, while also risking a total collapse of the fragile diplomatic channels established in previous years.",
+        "In Havana, the Cuban leadership has responded with a mixture of defiance and warning. Government spokespeople have characterized the threats as a violation of sovereignty, asserting that aggressive US maneuvers would only serve to worsen the humanitarian conditions that drive the very migration the Trump administration seeks to curb.",
+        "As the US government weighs its next steps, the State Department and defense officials are reportedly analyzing the potential for a ripple effect across Latin America. There is a growing fear that a direct confrontation with Cuba could embolden other adversarial regimes or alienate key partners in the Western Hemisphere who favor a policy of engagement over aggression.",
+        "For now, the transition team remains tight-lipped about the specific timeline for these policy shifts. However, the mounting pressure from both supporters demanding action and skeptics demanding restraint ensures that the Cuba file will be among the most scrutinized priorities of the early Trump term, as noted by Reuters."
+      ],
+      "comments": []
+    },
+    {
+      "id": "finance-asia-shares-rise-as-cuba-refrains-from-retaliation-1ca8c0",
+      "title": "Asian Equities Rally as Geopolitical Tensions Subside Following Cuba’s Decision to Forego Retaliation",
+      "excerpt": "Markets across the Asia-Pacific region surged on Tuesday as investors reacted to reports that Cuba would not pursue retaliatory measures, easing fears of a broader international conflict.",
+      "category": "Finance",
+      "author": "KK News Finance Desk",
+      "source": "Reuters · US Live RSS",
+      "sourceUrl": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+      "publishedAt": "2026-12-29T05:03:17.000Z",
+      "readTime": "2 min read",
+      "views": 6237,
+      "likes": 187,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/7022/6646813363_e2923573e3_b.jpg",
+      "caption": "Photo: Dick Thomas Johnson via flickr (BY 2.0)",
+      "tags": [
+        "Asia Markets",
+        "Geopolitics",
+        "Stock Exchange",
+        "Global Finance"
+      ],
+      "takeaways": [
+        "Asian stock indices saw a broad recovery led by the Nikkei and MSCI Asia-Pacific index.",
+        "Investor sentiment improved significantly after reports that Cuba would refrain from a military or economic counter-strike.",
+        "Safe-haven assets like gold and the US dollar saw a slight decline as risk appetite returned to the markets.",
+        "Reuters reporting indicates that the de-escalation has lowered the immediate geopolitical risk premium for global traders."
+      ],
+      "quote": "The decision to avoid further escalation has provided a critical stabilizing force for regional markets that were previously on edge.",
+      "body": [
+        "Financial hubs across Asia witnessed a notable rebound during Tuesday’s trading session, as deep-seated investor anxiety began to dissipate. The positive shift in market sentiment follows signals that a potential geopolitical flashpoint would not escalate into a larger confrontation, providing a much-needed reprieve for global equity markets.",
+        "The primary catalyst for the rally was the news that Cuba has chosen to refrain from pursuing retaliatory actions in response to recent international frictions. According to reporting from Reuters, this decision to avoid a counter-strike has effectively lowered the 'geopolitical risk premium' that had been weighing heavily on investor confidence over the preceding days.",
+        "In Japan, the Nikkei 225 led the regional charge, gaining significant ground as the threat of immediate instability receded. Market participants who had previously sought safety in the yen or other defensive positions began rotating back into riskier assets, particularly within the technology and export sectors, which are highly sensitive to global trade stability.",
+        "Similar upward trends were observed across other major indices, including the MSCI’s broadest index of Asia-Pacific shares outside Japan. In Hong Kong and mainland China, the Hang Seng and Shanghai Composite both traded in positive territory, as the lack of an aggressive response from Havana allowed traders to refocus on domestic economic indicators and upcoming corporate earnings reports.",
+        "The cooling of tensions also had a measurable impact on the commodities and currency markets. Safe-haven assets, such as gold and the U.S. dollar, saw their recent gains trimmed as the immediate demand for protection against volatility softened. Analysts noted that while the situation remains under close observation, the restraint shown has prevented a spike in energy prices that many feared would follow a retaliatory move.",
+        "As the trading day progressed, the initial relief rally appeared to hold its ground, suggesting that the market had been heavily positioned for a much worse outcome. While long-term uncertainties remain, the current absence of a military or economic escalation has provided a window of stability for the Asia-Pacific region, according to Reuters' assessment of the day's market dynamics."
+      ],
+      "comments": []
+    },
     {
       "id": "world-multiple-dead-as-bomb-cyclone-nor-easter-hammers-east--3ad287",
       "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
@@ -304,6 +388,92 @@
       "comments": []
     },
     {
+      "id": "health-fifth-child-diagnosed-with-measles-in-king-county-in--389650",
+      "title": "King County Confirms Fifth Measles Case in Two-Week Surge as Health Officials Urge Vaccinations",
+      "excerpt": "Public health authorities in Seattle have identified a fifth measles infection in a child under 13, marking a rapid increase in local cases within a fourteen-day window.",
+      "category": "Health",
+      "author": "KK News Health Desk",
+      "source": "KOMO · US Live RSS",
+      "sourceUrl": "https://komonews.com/news/local/fifth-child-diagnosed-with-measles-in-king-county-in-the-last-two-weeks-public-health-mmr-vaccine-communicable-disease-washington",
+      "publishedAt": "2026-12-28T22:22:50.000Z",
+      "readTime": "2 min read",
+      "views": 5708,
+      "likes": 151,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Auburn%2C_WA_-_former_post_office_01A.jpg",
+      "caption": "Photo: Joe Mabel via wikimedia (BY-SA 3.0)",
+      "tags": [
+        "Public Health",
+        "King County",
+        "Measles Outbreak",
+        "MMR Vaccine"
+      ],
+      "takeaways": [
+        "A fifth measles case has been diagnosed in a King County child under the age of 13.",
+        "The patient is a household contact of a previously known case and was not in public while contagious.",
+        "Washington state has recorded 62 total measles cases among residents so far in 2026.",
+        "Health officials emphasize that the MMR vaccine remains the most effective defense against the virus."
+      ],
+      "quote": "The cluster of five cases in such a short period highlights the extreme transmissibility of measles and the vital importance of staying current with immunizations.",
+      "body": [
+        "Public health authorities in Seattle and King County revealed on Monday that a fifth measles diagnosis has been recorded within a span of just two weeks. The latest patient is a child under the age of 13, according to reporting from KOMO.",
+        "The child is identified as a household member and relative of a previously confirmed case from the prior week. Fortunately, investigators from Public Health – Seattle & King County determined that the minor did not visit any public locations while they were in the contagious stage of the illness, limiting the risk of broader community exposure from this specific instance.",
+        "Dr. Eric Chow, who serves as the Chief of Communicable Disease Epidemiology for the county, highlighted the extreme transmissibility of the virus. He noted that the cluster of five cases occurring so quickly, combined with ongoing outbreaks in other parts of the United States, makes it vital for residents to verify their immunization status immediately.",
+        "According to Dr. Chow, the measles, mumps, and rubella (MMR) vaccine remains the most powerful tool for stopping the spread of the virus and preventing community-wide outbreaks. He advised anyone uncertain about their medical history or immunity levels to consult with a healthcare professional regarding potential vaccination needs.",
+        "This recent diagnosis adds to a growing tally in the Pacific Northwest. So far in 2026, Washington state has documented a total of 62 measles cases among its residents, reflecting a significant public health challenge for the year.",
+        "Measles is a serious respiratory disease that moves through the air with ease, primarily through coughing or sneezing. Symptoms generally manifest between seven and 21 days following exposure. Individuals carrying the virus are capable of spreading it to others starting four days before the characteristic rash appears and continuing for four days after its onset.",
+        "While some may view it as a common childhood ailment, the complications can be life-altering. Health experts warn that the virus can lead to pneumonia, ear infections, severe diarrhea, and encephalitis, or brain inflammation. In the most tragic instances, the disease can be fatal."
+      ],
+      "comments": []
+    },
+    {
+      "id": "culture-the-wire-cast-speaks-out-after-woman-calls-police-ov-e6d206",
+      "title": "Reality Mirrors Art as 'The Wire' Cast Faces Police Call During Anniversary Photoshoot",
+      "excerpt": "A commemorative photoshoot for the stars of HBO's 'The Wire' took an ironic turn in Baltimore when a resident summoned law enforcement on the actors, echoing the series' core themes.",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "Variety · US Live RSS",
+      "sourceUrl": "https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169/",
+      "publishedAt": "2026-12-28T21:56:00.000Z",
+      "readTime": "2 min read",
+      "views": 3048,
+      "likes": 69,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/3050/2795480302_413b48a68a_b.jpg",
+      "caption": "Photo: watchwithkristin via flickr (BY-SA 2.0)",
+      "tags": [
+        "The Wire",
+        "HBO",
+        "Baltimore",
+        "Tristan Wilds",
+        "Television"
+      ],
+      "takeaways": [
+        "Tristan Wilds, Julito McCullum, Maestro Harrell, and Jermaine Crawford reunited in Baltimore for a 20th-anniversary shoot.",
+        "A local woman reportedly called the police on the group while they were posing for professional photographs.",
+        "Cast members pointed out the deep irony of the incident, given the show's focus on systemic policing and race.",
+        "The actors portrayed the iconic quartet of students—Michael, Namond, Randy, and Dukie—in the show's fourth season."
+      ],
+      "quote": "The incident served as a jarring reminder that the societal tensions 'The Wire' explored two decades ago remain vividly present in the streets of Baltimore.",
+      "body": [
+        "In a sequence that felt like a deleted scene from the very show they helped make famous, the lead actors of 'The Wire' found themselves at the center of a real-world police encounter during a recent reunion. Tristan Wilds, Julito McCullum, Maestro Harrell, and Jermaine Crawford had gathered in Baltimore to commemorate the 20th anniversary of the series, but the nostalgic event was interrupted when a local resident called the authorities on them.",
+        "The quartet, who rose to fame portraying the four central adolescents of the show’s critically acclaimed fourth season, were in the middle of a professional photoshoot when the police arrived. According to reporting from Variety, the cast members were posing in the city that served as the gritty backdrop for the HBO drama when a woman reportedly felt the need to report their presence to law enforcement.",
+        "Tristan Wilds, who played the stoic Michael Lee, took to social media to document the encounter and the absurdity of the situation. He noted that the irony of having the police called on them while they celebrated a show that meticulously deconstructed the failures of the American policing system was not lost on any of the men present.",
+        "Joining Wilds were his former co-stars Julito McCullum (who played Namond Brice), Maestro Harrell (Randy Wagstaff), and Jermaine Crawford (Duquan 'Dukie' Weems). The four actors were the emotional core of Season 4, which premiered in 2006 and is widely regarded as one of the greatest seasons in television history for its unflinching look at how the drug trade and school system impact Baltimore's youth.",
+        "Variety reports that the actors were largely unfazed but pointedly aware of the optics. McCullum also shared footage of the police interaction, highlighting the contrast between their intent to celebrate the show’s legacy and the immediate suspicion they faced from a bystander. The cast used the moment to reflect on how little has changed in the social landscape they once depicted as child actors.",
+        "The incident has sparked widespread discussion online, with fans of the series noting that the 'Karen' encounter perfectly illustrated the themes of surveillance and racial profiling that creator David Simon and his writing team explored throughout the show's five-season run. Despite the interruption, the cast proceeded with their tribute to the show that remains a cultural touchstone for its realism and social commentary."
+      ],
+      "comments": []
+    },
+    {
       "id": "tech-your-airpods-pro-3-might-be-eating-your-iphone-s-storag-b81310",
       "title": "AirPods Pro 3 Firmware Bug Is Silently Eating Up iPhone Storage Space",
       "excerpt": "A persistent firmware loop tied to the AirPods Pro 3 is quietly downloading repeated update files onto iPhones, swelling System Data to staggering levels according to MacRumors reporting.",
@@ -343,6 +513,49 @@
         "The severity of the storage drain varies widely among users, with some unaffected entirely while others watch their System Data soar past 130GB. A Reddit user documented instances where the rogue AirPods consumed 3.44GB in just 11 minutes during one test, and 2.79GB over an hour in another. Direct testing on the iOS 27.4 beta further corroborated the loop, confirming a 300MB storage recovery immediately following a single reconnection event.",
         "Until Apple rolls out an official patch to resolve the catalog error, affected AirPods Pro 3 owners can halt the accumulation by forgetting the device through the Bluetooth settings menu, a step that may also help recover reclaimed space. Re-pairing the earbuds will, however, trigger the firmware unpacking loop once again.",
         "Users wishing to check if their devices are vulnerable can monitor their storage behavior by observing the System Data total while plugging in or connecting their AirPods Pro 3, a metric accessible by navigating to Settings, General, iPhone Storage, and selecting System Data."
+      ],
+      "comments": []
+    },
+    {
+      "id": "culture-zac-brown-and-kendra-scott-announce-split-7-months-a-ed2061",
+      "title": "Zac Brown and Kendra Scott Part Ways Seven Months After Greek Wedding",
+      "excerpt": "Country music star Zac Brown and jewelry mogul Kendra Scott have announced their separation, citing the challenges of long-distance living and demanding professional schedules.",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "Rolling Stone · US Live RSS",
+      "sourceUrl": "https://www.rollingstone.com/music/music-country/zac-brown-kendra-scott-break-up-1235684238/",
+      "publishedAt": "2026-12-28T21:39:45.000Z",
+      "readTime": "2 min read",
+      "views": 5661,
+      "likes": 124,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/4115/4929922713_cab6150fbb_b.jpg",
+      "caption": "Photo: 1035 WEZL via flickr (BY 2.0)",
+      "tags": [
+        "Zac Brown",
+        "Kendra Scott",
+        "Celebrity Split",
+        "Country Music",
+        "Jewelry Design"
+      ],
+      "takeaways": [
+        "Zac Brown and Kendra Scott have decided to separate just seven months into their marriage.",
+        "The couple held their wedding ceremony in Greece earlier this year.",
+        "Logistics proved difficult as the pair resided in different states while managing high-profile careers.",
+        "A representative confirmed the split to People magazine, as reported by Rolling Stone."
+      ],
+      "quote": "The separation highlights the immense logistical hurdles high-profile couples face when balancing separate residences and demanding global careers.",
+      "body": [
+        "Country music icon Zac Brown and jewelry entrepreneur Kendra Scott have officially ended their marriage, a mere seven months after the pair exchanged vows during a picturesque ceremony in Greece.",
+        "The announcement of the split was confirmed via a spokesperson for the couple, who shared the news with People magazine. According to reports from Rolling Stone, the decision to part ways was mutual but difficult, stemming from the logistical complexities of their individual lives.",
+        "Central to the dissolution of the marriage were the geographical and professional pressures facing both individuals. The representative noted that maintaining a healthy relationship became increasingly unsustainable given that Brown and Scott resided in two different states.",
+        "Beyond their living arrangements, the sheer volume of their professional commitments reportedly took a toll. The spokesperson emphasized that the \"demands of their lives\" ultimately made it impossible to nurture the kind of partnership they both envisioned for their future.",
+        "While the union was brief, it brought together two of the most successful figures in their respective industries. Brown remains a titan in the country music scene, while Scott has built a multi-billion dollar jewelry empire.",
+        "The news marks a sudden turn for the couple, whose international wedding earlier this year had signaled a high-profile merger of the music and fashion worlds."
       ],
       "comments": []
     },
@@ -470,6 +683,48 @@
       "comments": []
     },
     {
+      "id": "tech-galaxy-s27-ultra-leak-names-five-colors-and-hints-at-a--935e3e",
+      "title": "Samsung Galaxy S27 Ultra Leak Points to February Debut with Five Distinct Color Options",
+      "excerpt": "New reporting indicates that Samsung's upcoming Galaxy S27 Ultra will arrive in early 2027, featuring a diverse five-color palette and a dedicated Unpacked event.",
+      "category": "Tech",
+      "author": "KK News Tech Desk",
+      "source": "Android Authority · US Live RSS",
+      "sourceUrl": "https://www.androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015/",
+      "publishedAt": "2026-12-28T04:41:00.000Z",
+      "readTime": "2 min read",
+      "views": 5032,
+      "likes": 58,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/1453/25985767896_dc461b9f8d_b.jpg",
+      "caption": "Photo: Andri Koolme via flickr (BY 2.0)",
+      "tags": [
+        "Samsung",
+        "Galaxy S27 Ultra",
+        "Smartphone Leaks",
+        "Android Authority"
+      ],
+      "takeaways": [
+        "The Galaxy S27 Ultra is rumored to be available in five different color finishes at launch.",
+        "Samsung is reportedly planning to host its next major Unpacked event in February.",
+        "The early details regarding the flagship's aesthetic and timing were first highlighted by Android Authority.",
+        "This leak suggests a consistent release cycle for Samsung’s premier non-folding smartphone line."
+      ],
+      "quote": "The early emergence of Galaxy S27 Ultra details suggests Samsung is prioritizing a diverse aesthetic to maintain its lead in the premium smartphone market.",
+      "body": [
+        "Samsung’s strategic roadmap for its premier mobile hardware is beginning to take shape, with new leaks offering a preliminary look at the anticipated Galaxy S27 Ultra. According to a report by Android Authority, the technology giant is preparing to introduce its next-generation powerhouse in five unique color options, signaling a commitment to providing broad aesthetic variety for its most demanding users.",
+        "In addition to the visual details, the leak provides a specific timeline for the device’s official introduction. Samsung is reportedly targeting a February window for its signature Unpacked event. This timing aligns with the company's established tradition of launching its S-series flagships early in the year to capture market momentum.",
+        "While the specific marketing names for the five finishes have yet to be confirmed, the move to offer a wider palette suggests that Samsung is looking to differentiate the Ultra model through both hardware capability and personal style. These finishes are expected to complement the high-end materials that have become a hallmark of the Ultra brand.",
+        "The February launch schedule indicates that Samsung intends to remain on its standard development cycle, ensuring that the S27 Ultra arrives as a direct competitor to other early-year flagship releases. By securing a February date, the company continues to dominate the tech conversation during the first quarter of the year.",
+        "As the S27 Ultra represents the pinnacle of Samsung's traditional smartphone technology, these early insights into color and timing are vital for consumers planning their next upgrade. The report from Android Authority underscores a strategy that blends cutting-edge performance with a sophisticated design language intended to stand out in a saturated market.",
+        "With the Unpacked event likely just months away, further details regarding the S27 Ultra’s internal specifications and camera technology are expected to surface, though the current focus remains on the device's external identity and its imminent arrival on the global stage."
+      ],
+      "comments": []
+    },
+    {
       "id": "health-common-medications-could-quietly-trigger-a-stroke-cau-4aa1a1",
       "title": "Common Meds Linked to Stroke-Causing Heart Condition in Major Study",
       "excerpt": "A vast new study from Taiwan involving over 10.5 million adults links long-term use of widespread anticholinergic drugs to an elevated risk of atrial fibrillation, according to Yahoo Health.",
@@ -521,6 +776,91 @@
         "Study authors repeatedly emphasized that the observed outcomes reflect correlations rather than direct proof of pharmaceutical induction.",
         "Chu further highlighted that heavy users tended to be older and presented with poorer baseline health alongside undergoing nearly five times as many cardiac evaluations, increasing opportunities for diagnostic detection.",
         "Additionally, researchers cautioned that patterns derived from Taiwan's healthcare infrastructure might not directly translate to international populations governed by distinct prescribing protocols."
+      ],
+      "comments": []
+    },
+    {
+      "id": "science-ai-helps-discover-possible-dwarf-planet-ushering-in--10ed21",
+      "title": "AI-Driven Breakthrough: Doctoral Student Discovers New Dwarf Planet Candidate Using Claude",
+      "excerpt": "Astrophysics researcher Nolan Koblischke leveraged Anthropic's AI to uncover a celestial body beyond Neptune, marking a pivotal shift in how scientists scour the cosmos for hidden worlds.",
+      "category": "Science",
+      "author": "KK News Science Desk",
+      "source": "CNN · US Live RSS",
+      "sourceUrl": "https://www.cnn.com/2026/12/24/science/ai-astronomy-dwarf-planet-discovery",
+      "publishedAt": "2026-12-24T15:00:20.000Z",
+      "readTime": "3 min read",
+      "views": 2998,
+      "likes": 190,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/4699/26415521908_f8fe8a8f8b_b.jpg",
+      "caption": "Photo: NASAKennedy via nasa (BY-SA 2.0)",
+      "tags": [
+        "Astronomy",
+        "Artificial Intelligence",
+        "Space Exploration",
+        "Dwarf Planets"
+      ],
+      "takeaways": [
+        "University of Toronto student Nolan Koblischke discovered dwarf planet candidate 2010 WD81 while using the Claude AI model.",
+        "The newly identified object is estimated to be approximately one-third the size of Pluto and resides in the outer solar system.",
+        "Renowned astronomer Mike Brown suggests that AI-assisted methods will become the standard for all future planetary discoveries.",
+        "Parallel research from MIT independently confirmed the object's existence using different AI-integrated analytical techniques."
+      ],
+      "quote": "The transition to AI-assisted astronomy represents a liberation for researchers, moving the focus from tedious data processing to high-level scientific interpretation.",
+      "body": [
+        "When Nolan Koblischke, an astrophysics doctoral student at the University of Toronto, prompted Anthropic’s Claude AI to search for the elusive 'Planet Nine,' he wasn't expecting an immediate breakthrough. As reported by CNN, the experiment yielded results within hours. While the AI did not locate the hypothetical ninth planet, it successfully identified a previously overlooked dwarf planet candidate after five hours of autonomous computation and self-generated coding.",
+        "Koblischke, who typically focuses on galaxy research, expressed initial disbelief when the AI highlighted a significantly bright object in astronomical archives. Upon closer inspection, he realized the model had pinpointed a body roughly one-third the size of Pluto. The discovery, made in November, has since been submitted to the International Astronomical Union’s Minor Planet Center, receiving the provisional designation 2010 WD81.",
+        "The AI model, Claude Fable 5.2, achieved this by scanning publicly available data from NASA’s Transiting Exoplanet Survey Satellite (TESS). Although TESS is primarily designed to hunt for planets orbiting other stars, the AI successfully sifted through the noise to find a solar system object. Researchers later confirmed the find by tracing the object back through telescope imagery dating as far back as 2010, proving it had been hiding in plain sight for over a decade.",
+        "This discovery highlights a growing trend in the field where AI agents are capable of wading through massive data archives at speeds impossible for human researchers or traditional software. According to CNN, the find is likely the 21st largest among the solar system’s known dwarf planet candidates. Currently, only five dwarf planets—Ceres, Pluto, Haumea, Makemake, and Eris—are officially recognized, with no new additions to that list since 2008.",
+        "Caltech professor Mike Brown, famously known as the 'Pluto killer' for his role in reclassifying the solar system, told CNN that AI is fundamentally changing his workflow. Brown maintains a list of 1,517 potential dwarf planet candidates, ranging from Pluto’s 2,375-kilometer diameter down to objects just 200 kilometers wide. He noted that tasks which previously took years to refine can now be executed with a few keystrokes, allowing astronomers to spend more time understanding the universe rather than writing search code.",
+        "The validity of Koblischke’s find was bolstered by a separate team at the Massachusetts Institute of Technology. Led by postdoctoral researcher Te Han, the MIT group independently identified 2010 WD81 among 11 new objects orbiting beyond Neptune. While the MIT team used AI as a tool to assist their analysis rather than letting the model lead the search, Han emphasized that AI has drastically reduced the time required for literature reviews and data processing.",
+        "As AI tools continue to evolve, the scientific community anticipates a surge in discoveries within the Kuiper Belt and beyond. The ability of models to synthesize vast amounts of information—turning months of reading and coding into an hour of computation—suggests that the next era of astronomy will be defined by the partnership between human curiosity and machine efficiency."
+      ],
+      "comments": []
+    },
+    {
+      "id": "health-the-cdc-says-it-will-reverse-the-spread-of-measles-he-4d8700",
+      "title": "CDC Unveils Strategic Roadmap to Eradicate Resurgent Measles Outbreaks Across the U.S.",
+      "excerpt": "Federal health officials are launching a multi-pronged initiative to bolster vaccination rates and modernize public health responses as measles cases reach concerning levels.",
+      "category": "Health",
+      "author": "KK News Health Desk",
+      "source": "The Washington Post · US Live RSS",
+      "sourceUrl": "https://www.washingtonpost.com/health/2026/12/22/cdc-outlines-strategic-plan-reverse-spread-measles/",
+      "publishedAt": "2026-12-22T16:19:24.000Z",
+      "readTime": "2 min read",
+      "views": 7458,
+      "likes": 137,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/CDC_HDR_I.jpg",
+      "caption": "Photo: Nrbelex at nl.en.wikipedia via wikimedia (BY-SA 2.5)",
+      "tags": [
+        "CDC",
+        "Measles",
+        "Public Health",
+        "Vaccination"
+      ],
+      "takeaways": [
+        "The CDC's new strategy focuses on reversing the recent uptick in domestic measles transmissions.",
+        "Public health officials aim to restore the 95% vaccination threshold necessary for community immunity.",
+        "The plan involves localized interventions in high-risk communities and improved data tracking.",
+        "Measles remains a significant threat despite being declared eliminated in the United States over two decades ago."
+      ],
+      "quote": "This proactive federal pivot represents a critical attempt to safeguard public health against a preventable disease that has found new life in pockets of low immunization.",
+      "body": [
+        "In a decisive move to reclaim the nation’s status as a leader in preventable disease control, the Centers for Disease Control and Prevention (CDC) has detailed a comprehensive new framework designed to halt the domestic spread of measles. This initiative, as reported by The Washington Post, comes as the agency grapples with a series of outbreaks that threaten to undermine decades of progress in pediatric health.",
+        "The strategy is primarily focused on reinforcing the 'herd immunity' firewall, which requires at least a 95% vaccination rate among school-aged children. According to the reporting, recent years have seen a dip in these figures, creating vulnerable clusters where the highly contagious virus can easily take root. The CDC’s plan seeks to bridge these gaps through targeted outreach and by simplifying access to the MMR (measles, mumps, and rubella) vaccine.",
+        "A significant pillar of the CDC’s approach involves modernizing the way public health data is collected and shared. By enhancing real-time surveillance, officials hope to identify emerging hotspots before they evolve into full-scale crises. The Washington Post notes that this technological upgrade is intended to provide local health departments with the tools needed for rapid-response contact tracing and containment.",
+        "Beyond logistics, the agency is tackling the complex issue of vaccine hesitancy. The new roadmap emphasizes the importance of culturally sensitive communication, partnering with trusted local leaders and healthcare providers to address parental concerns. This shift acknowledges that top-down mandates often face resistance and that building community trust is essential for long-term success.",
+        "The urgency of this federal response is underscored by the history of the disease in America. While measles was officially declared eliminated in the U.S. in 2000, international travel and declining local immunization rates have led to a resurgence. The CDC’s current objective is not just to manage individual cases but to restore the robust immunity levels that once made domestic transmission a rarity.",
+        "As part of the broader rollout, federal health experts are also looking to strengthen the infrastructure of the Vaccines for Children program. By ensuring that financial barriers do not prevent families from accessing preventative care, the CDC aims to protect the most at-risk populations. The success of this ambitious plan will ultimately depend on the coordination between federal oversight and local execution."
       ],
       "comments": []
     }
