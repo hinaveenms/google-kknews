@@ -397,51 +397,70 @@ async function rewriteWithGitHubModels(input) {
   if (!GITHUB_TOKEN) return null;
   const prompt = buildRewritePrompt(input);
 
-  try {
-    await sleep(1100);
-    const res = await fetchWithTimeout(
-      'https://models.github.ai/inference/chat/completions',
-      {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/vnd.github+json',
-          Authorization: `Bearer ${GITHUB_TOKEN}`,
-          'X-GitHub-Api-Version': '2022-11-28'
-        },
-        body: JSON.stringify({
-          model: GITHUB_MODEL,
-          temperature: 0.65,
-          max_tokens: 2400,
-          response_format: { type: 'json_object' },
-          messages: [
-            {
-              role: 'system',
-              content: 'You are a senior English newsroom editor who rewrites reported facts into completely original, non-duplicate, full-length journalistic articles. Always return valid JSON only.'
-            },
-            { role: 'user', content: prompt }
-          ]
-        })
-      },
-      35000
-    );
+  const endpoints = [
+    { url: 'https://models.github.ai/inference/chat/completions', model: GITHUB_MODEL },
+    { url: 'https://models.inference.ai.azure.com/chat/completions', model: GITHUB_MODEL.replace(/^openai\//, '') }
+  ];
 
-    if (!res.ok) {
-      const errText = await res.text().catch(() => '');
-      console.warn(`GitHub Models HTTP ${res.status}:`, errText.slice(0, 180));
-      return null;
-    }
+  for (const ep of endpoints) {
+    try {
+      await sleep(1100);
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 35000);
+      let res;
+      try {
+        res = await fetch(ep.url, {
+          method: 'POST',
+          signal: controller.signal,
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+            Authorization: `Bearer ${GITHUB_TOKEN}`,
+            'User-Agent': 'google-kknews-rss-ingester/1.0'
+          },
+          body: JSON.stringify({
+            model: ep.model,
+            temperature: 0.65,
+            max_tokens: 2400,
+            response_format: { type: 'json_object' },
+            messages: [
+              {
+                role: 'system',
+                content:
+                  'You are a senior English newsroom editor who rewrites reported facts into completely original, non-duplicate, full-length journalistic articles. Always return valid JSON only.'
+              },
+              { role: 'user', content: prompt }
+            ]
+          })
+        });
+      } finally {
+        clearTimeout(timer);
+      }
 
-    const data = await res.json();
-    const raw = data?.choices?.[0]?.message?.content;
-    if (!raw) return null;
-    const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
-    const parsed = JSON.parse(cleaned);
-    if (parsed && parsed.headline && Array.isArray(parsed.body) && parsed.body.length >= 2) {
-      return { ...parsed, provider: `GitHub Models (${GITHUB_MODEL})` };
+      const rawText = await res.text();
+      if (!res.ok) {
+        console.warn(`GitHub Models (${ep.url}) HTTP ${res.status}:`, rawText.slice(0, 180));
+        continue;
+      }
+
+      let data;
+      try {
+        data = JSON.parse(rawText);
+      } catch (_) {
+        console.warn(`GitHub Models (${ep.url}) non-JSON HTTP ${res.status}:`, rawText.slice(0, 160));
+        continue;
+      }
+
+      const raw = data?.choices?.[0]?.message?.content;
+      if (!raw) continue;
+      const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+      const parsed = JSON.parse(cleaned);
+      if (parsed && parsed.headline && Array.isArray(parsed.body) && parsed.body.length >= 2) {
+        return { ...parsed, provider: `GitHub Models (${ep.model})` };
+      }
+    } catch (err) {
+      console.warn(`GitHub Models (${ep.url}) error:`, err.message);
     }
-  } catch (err) {
-    console.warn('GitHub Models rewrite warning:', err.message);
   }
   return null;
 }
