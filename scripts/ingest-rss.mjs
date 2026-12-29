@@ -244,23 +244,44 @@ async function extractPublisherContent(url) {
     if (metaMatch) result.metaDesc = decodeHtmlEntities(metaMatch[1]);
 
     const ogImgMatch =
-      html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) ||
-      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i);
-    if (ogImgMatch) result.ogImage = decodeHtmlEntities(ogImgMatch[1]);
+      html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|og:image:secure_url|twitter:image|twitter:image:src)["'][^>]+content=["']([^"']+)["']/i) ||
+      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["'](?:og:image|og:image:secure_url|twitter:image|twitter:image:src)["']/i) ||
+      html.match(/"image"\s*:\s*\{\s*"@type"\s*:\s*"ImageObject"[^}]*"url"\s*:\s*"(https?:\/\/[^"]+)"/i) ||
+      html.match(/"image"\s*:\s*\[\s*"(https?:\/\/[^"]+)"/i);
+    if (ogImgMatch) {
+      try {
+        const resolvedImg = new URL(decodeHtmlEntities(ogImgMatch[1]), result.finalUrl).href;
+        if (/^https?:\/\//i.test(resolvedImg) && !/logo|favicon|sprite|placeholder|1x1/i.test(resolvedImg)) {
+          result.ogImage = resolvedImg;
+        }
+      } catch (_) {}
+    }
 
-    // Prefer <article> or <main> block if present
-    const articleBlock =
+    // Prefer <article> or <main> block if present, and strip navigation/chrome before scanning paragraphs
+    let articleBlock =
       (html.match(/<article[\s\S]*?<\/article>/i) || [])[0] ||
       (html.match(/<main[\s\S]*?<\/main>/i) || [])[0] ||
       html;
+
+    articleBlock = articleBlock
+      .replace(/<nav[\s\S]*?<\/nav>/gi, ' ')
+      .replace(/<header[\s\S]*?<\/header>/gi, ' ')
+      .replace(/<footer[\s\S]*?<\/footer>/gi, ' ')
+      .replace(/<aside[\s\S]*?<\/aside>/gi, ' ')
+      .replace(/<form[\s\S]*?<\/form>/gi, ' ')
+      .replace(/<button[\s\S]*?<\/button>/gi, ' ')
+      .replace(/<figcaption[\s\S]*?<\/figcaption>/gi, ' ');
+
+    const noisePattern = /cookie|subscribe|sign up|sign in|newsletter|all rights reserved|advertisement|privacy policy|good morning america|shopgma|interest successfully|track the storm|live radar|download the .* app|watch live|follow us on|terms of use|get breaking news|most popular/i;
 
     const pMatches = articleBlock.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi);
     const seen = new Set();
     for (const pm of pMatches) {
       const text = stripTags(pm[1]);
       if (
-        text.length >= 65 &&
-        !/cookie|subscribe|sign up|newsletter|all rights reserved|advertisement|privacy policy/i.test(text) &&
+        text.length >= 70 &&
+        /[.!?]["'”’]?$/.test(text) &&
+        !noisePattern.test(text) &&
         !seen.has(text)
       ) {
         seen.add(text);
@@ -567,19 +588,20 @@ async function main() {
             description: item.description
           });
 
-        // Generate unique artwork (Gemini Imagen when key is set, else bespoke editorial SVG)
+        // Image priority: 1) Gemini Imagen (if key set) -> 2) Extracted article og:image preview -> 3) Clean local editorial photo
         let imagePath = null;
+        let imageSourceType = 'editorial-fallback';
         if (aiResult && aiResult.imagePrompt) {
           imagePath = await generateImageWithGemini(aiResult.imagePrompt, id);
+          if (imagePath) imageSourceType = 'gemini-imagen';
+        }
+        if (!imagePath && extracted.ogImage) {
+          imagePath = extracted.ogImage;
+          imageSourceType = 'og-preview';
         }
         if (!imagePath) {
-          imagePath = await createEditorialCoverSvg({
-            slug: id,
-            category: feed.category,
-            headline: editorial.headline,
-            source: item.source,
-            palette: feed.palette
-          });
+          imagePath = feed.fallbackImage;
+          imageSourceType = 'editorial-fallback';
         }
 
         const pubIso = item.pubDate && !Number.isNaN(Date.parse(item.pubDate))
@@ -601,9 +623,15 @@ async function main() {
           featured: false,
           isLiveRss: true,
           rewrittenBy: aiResult ? 'Gemini AI' : 'KK News Synthesis',
+          imageSourceType,
           layout: 'standard',
           image: imagePath,
-          caption: `Visual cover generated for KK News Daily · Source reporting: ${item.source}`,
+          caption:
+            imageSourceType === 'og-preview'
+              ? `Preview image via ${item.source}`
+              : imageSourceType === 'gemini-imagen'
+                ? `AI-generated editorial illustration for KK News Daily`
+                : `Editorial file image · Reporting via ${item.source}`,
           tags: editorial.tags,
           takeaways: editorial.takeaways,
           quote: editorial.quote,

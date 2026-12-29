@@ -148,6 +148,26 @@
       .join('');
   }
 
+  function categoryFallbackImage(category) {
+    const map = {
+      Tech: 'assets/images/tech-ai.jpg',
+      Finance: 'assets/images/finance-city.jpg',
+      World: 'assets/images/finance-city.jpg',
+      Science: 'assets/images/science-space.jpg',
+      Health: 'assets/images/health-run.jpg',
+      Travel: 'assets/images/travel-train.jpg',
+      Food: 'assets/images/food-culinary.jpg',
+      Culture: 'assets/images/culture-arch.jpg',
+      Auto: 'assets/images/auto-ev.jpg'
+    };
+    return map[category] || 'assets/images/tech-ai.jpg';
+  }
+
+  function imgTag(src, alt, category, lazy = true) {
+    const fallback = categoryFallbackImage(category);
+    return `<img src="${escapeHTML(src || fallback)}" alt="${escapeHTML(alt)}" referrerpolicy="no-referrer" ${lazy ? 'loading="lazy"' : ''} onerror="this.onerror=null;this.src='${fallback}'" />`;
+  }
+
   let toastTimer = null;
   function showToast(msg) {
     el.toast.textContent = msg;
@@ -308,7 +328,7 @@
       heroCard.className = 'hero-card';
       heroCard.innerHTML = `
         <div class="hero-media">
-          <img src="${escapeHTML(hero.image)}" alt="${escapeHTML(hero.title)}" />
+          ${imgTag(hero.image, hero.title, hero.category, false)}
         </div>
         <div class="hero-body">
           <div class="kicker-row">
@@ -413,7 +433,7 @@
       } else {
         card.innerHTML = `
           <div class="feed-thumb">
-            <img src="${escapeHTML(article.image)}" alt="${escapeHTML(article.title)}" loading="lazy" />
+            ${imgTag(article.image, article.title, article.category, true)}
           </div>
           <div class="feed-body">
             <div class="kicker-row">
@@ -524,7 +544,7 @@
       </div>
 
       <figure class="reader-figure">
-        <img src="${escapeHTML(article.image)}" alt="${escapeHTML(article.title)}" />
+        ${imgTag(article.image, article.title, article.category, false)}
         <figcaption>${escapeHTML(article.caption || '')}</figcaption>
       </figure>
 
@@ -606,7 +626,7 @@
             .map(
               (r) => `
               <div class="related-card" data-related-id="${r.id}">
-                <img src="${escapeHTML(r.image)}" alt="${escapeHTML(r.title)}" loading="lazy" />
+                ${imgTag(r.image, r.title, r.category, true)}
                 <div class="related-card-body">
                   <span class="cat-badge">${escapeHTML(r.category)}</span>
                   <h4 class="related-card-title">${escapeHTML(r.title)}</h4>
