@@ -11,7 +11,7 @@
   const STORAGE_THEME = 'kknews_theme_v1';
   const PAGE_SIZE = 7;
 
-  const articles = window.KK_ARTICLES || [];
+  let articles = [...(window.KK_ARTICLES || [])];
   const categories = window.KK_CATEGORIES || ['All'];
 
   const state = {
@@ -26,8 +26,46 @@
     savedIds: loadJSON(STORAGE_SAVED, []),
     likedIds: loadJSON(STORAGE_LIKES, []),
     customComments: loadJSON(STORAGE_COMMENTS, {}),
-    tickerIndex: 0
+    tickerIndex: 0,
+    rssUpdatedAt: null
   };
+
+  function formatRelativeTime(isoString, fallback) {
+    if (!isoString) return fallback || 'Recently';
+    const ts = Date.parse(isoString);
+    if (Number.isNaN(ts)) return fallback || 'Recently';
+    const diffSec = Math.max(0, Math.floor((Date.now() - ts) / 1000));
+    if (diffSec < 60) return 'Just now';
+    const diffMin = Math.floor(diffSec / 60);
+    if (diffMin < 60) return `${diffMin} min${diffMin === 1 ? '' : 's'} ago`;
+    const diffHr = Math.floor(diffMin / 60);
+    if (diffHr < 24) return `${diffHr} hour${diffHr === 1 ? '' : 's'} ago`;
+    const diffDay = Math.floor(diffHr / 24);
+    if (diffDay < 7) return `${diffDay} day${diffDay === 1 ? '' : 's'} ago`;
+    return new Date(ts).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  }
+
+  async function loadLiveRssArticles() {
+    try {
+      const res = await fetch(`data/articles.json?t=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) return;
+      const payload = await res.json();
+      if (!payload || !Array.isArray(payload.articles) || !payload.articles.length) return;
+      state.rssUpdatedAt = payload.updatedAt || null;
+
+      const liveItems = payload.articles.map((a) => ({
+        ...a,
+        timeAgo: formatRelativeTime(a.publishedAt, a.timeAgo)
+      }));
+
+      const seen = new Set(liveItems.map((a) => a.id));
+      const curated = (window.KK_ARTICLES || []).filter((a) => !seen.has(a.id));
+      articles = [...liveItems, ...curated];
+      renderAll();
+    } catch (_) {
+      // Static curated articles remain available offline
+    }
+  }
 
   // DOM References
   const el = {
@@ -380,6 +418,7 @@
           <div class="feed-body">
             <div class="kicker-row">
               <span class="cat-badge">${escapeHTML(article.category)}</span>
+              ${article.isLiveRss ? '<span class="rss-badge">LIVE US RSS</span>' : ''}
               <span style="color: var(--text-muted); font-weight: 500;">${escapeHTML(article.readTime)}</span>
             </div>
             <h2 class="feed-title">${escapeHTML(article.title)}</h2>
@@ -466,6 +505,7 @@
 
       <div class="kicker-row">
         <span class="cat-badge">${escapeHTML(article.category)}</span>
+        ${article.isLiveRss ? '<span class="rss-badge">LIVE US RSS</span>' : ''}
         <span style="color: var(--text-muted);">${escapeHTML(article.source)}</span>
       </div>
 
@@ -525,6 +565,11 @@
         <button id="readerBookmarkBarBtn" type="button" class="tool-btn ${isSaved ? 'active' : ''}">
           ${isSaved ? '★ In Reading List' : '☆ Save for Later'}
         </button>
+        ${
+          article.sourceUrl
+            ? `<a href="${escapeHTML(article.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="source-link-btn">Read Original Source &nearr;</a>`
+            : ''
+        }
       </div>
 
       <section class="comments-section">
@@ -857,4 +902,5 @@
   initDateAndTicker();
   wireEvents();
   syncFromHash();
+  loadLiveRssArticles();
 })();
