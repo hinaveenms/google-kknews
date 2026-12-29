@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T02:40:54.191Z",
+  "updatedAt": "2026-12-29T02:46:29.425Z",
   "feedRegion": "US (en-US)",
   "aiMode": "synthesis",
-  "totalLiveArticles": 12,
+  "totalLiveArticles": 16,
   "articles": [
     {
       "id": "finance-wall-street-ends-lower-as-cuba-attack-dampens-risk-a-e4c4c0",
@@ -79,6 +79,55 @@
       "comments": []
     },
     {
+      "id": "science-nasa-s-artemis-iii-sls-short-stack-rocket-arrives-at-644e31",
+      "title": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test",
+      "excerpt": "NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.",
+      "category": "Science",
+      "author": "KK News Science Desk",
+      "source": "Space · US Live RSS",
+      "sourceUrl": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "publishedAt": "2026-12-29T00:01:32.000Z",
+      "readTime": "4 min read",
+      "views": 5828,
+      "likes": 177,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "og-preview",
+      "layout": "standard",
+      "image": "https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg",
+      "caption": "Preview image via Space",
+      "tags": [
+        "US News",
+        "Science",
+        "Artemis",
+        "Short"
+      ],
+      "takeaways": [
+        "Primary reporting from Space (Science · US Live RSS).",
+        "The Space Launch System (SLS) that will launch four astronauts on an Earth orbit trial of Blue Origin and SpaceX moon landers will be checked for hydrogen leaks during a tanking...",
+        "Rubio and back up crew member Bob Hines were at Kennedy to witness their rocket on the move.",
+        "Please logout and then login again, you will then be prompted to enter your display name."
+      ],
+      "quote": "The \"short stack\" SLS — comprised of its core stage and solid rocket boosters, but absent its upper stage — exited the Vehicle Assembly Building (VAB) at NASA's Kennedy Space Center in Flori",
+      "body": [
+        "Reporting across the US science beat, Space details how nASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test. NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.",
+        "According to the full dispatch, the Space Launch System (SLS) that will launch four astronauts on an Earth orbit trial of Blue Origin and SpaceX moon landers will be checked for hydrogen leaks during a tanking test scheduled for Jan. 6.",
+        "The \"short stack\" SLS — comprised of its core stage and solid rocket boosters, but absent its upper stage — exited the Vehicle Assembly Building (VAB) at NASA's Kennedy Space Center in Florida at just past 6:00 a.m. EST (1100 GMT) on Monday and arrived on Pad 39B at approximately 4:00 p.m. EST (2100 GMT).",
+        "Watch full video here: The 4.2-mile (6.4 km) journey atop an Apollo-era crawler transporter and massive mobile launch platform took about 10 hours to complete. The crawler with its tank like treads lived up to its name, traveling at about 1 mile per hour (1.6 kph).",
+        "Further reporting sheds light on the broader context: work on a spacer and launch vehicle stage adapter, which is taking the place of the upper stage on the Artemis III mission, is continuing at Marshall Space Flight Center in Huntsville, Alabama. The mission's Orion spacecraft is also still undergoing preparation and tests at the Kennedy Space Center.",
+        "Targeted for launch in 2027, the Artemis III mission will see a four-person crew test rendezvous and docking techniques with either or both of Blue Origin's Blue Moon and SpaceX's Starship human landing systems (HLS), pending availability of the vehicles. The astronauts assigned to the mission are: commander Randy Bresnik of NASA , pilot Luca Parmitano with ESA (European Space Agency) and NASA astronauts Frank Rubio and Andre Douglas, both mission specialists.",
+        "Rubio and back up crew member Bob Hines were at Kennedy to witness their rocket on the move.",
+        "The tanking test will involve loading the short stack SLS with 733,000 gallons of liquid oxygen and liquid hydrogen, just as will be done on launch day. A mock countdown will be run through the final 10 minutes, or the terminal count, and will be halted just after T-30 seconds. During the test the Artemis launch team will be looking to see if improvements to the quick disconnect fuel lines has ceased hydrogen leaks seen during the Artemis I and Artemis II countdowns.",
+        "Additional details from the coverage note that in addition to the full countdown, the clock will also be run down from the terminal count for a second time for a quick disconnect pressurization test of the ground support cryogenic lines, which will avoid contaminants from entering the system.",
+        "After the tanking test is complete, the SLS will be rolled back to the VAB where it will be further prepared for launch.",
+        "Robert Z. Pearlman collectSPACE.com Editor, Space.com Contributor Robert Pearlman is a space historian, journalist and the founder and editor of collectSPACE.com , a daily news publication and community devoted to space history with a particular focus on how and where space exploration intersects with pop culture. Pearlman is also a contributing writer for Space.com and co-author of \"Space Stations: The Art, Science, and Reality of Working in Space” published by Smithsonian Books in 2018. In 2009, he was inducted into the U.S. Space Camp Hall of Fame in Huntsville, Alabama. In 2021, he was honored by the American Astronautical Society with the Ordway Award for Sustained Excellence in Spaceflight History. In 2023, the National Space Club Florida Committee recognized Pearlman with the Kolcum News and Communications Award for excellence in telling the space story along the Space Coast and throughout the world.",
+        "Please logout and then login again, you will then be prompted to enter your display name.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by Space."
+      ],
+      "comments": []
+    },
+    {
       "id": "finance-trump-says-federal-reserve-is-the-biggest-and-most-d-221a5f",
       "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
       "excerpt": "Trump called on the Fed to lower interest rates, just weeks after a rate hike.",
@@ -126,6 +175,43 @@
         "Looking deeper into the developments, despite Trump's pressure campaign, the Fed hiked interest rates twice in the past three months, after it had gone three years without raising rates.",
         "The Federal Open Market Committee, a policymaking body at the Fed, earlier this month signaled at least two additional rate increases in 2027.",
         "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by ABC News."
+      ],
+      "comments": []
+    },
+    {
+      "id": "world-u-s-strikes-on-cuba-divide-potential-2028-presidential-0b9a09",
+      "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+      "excerpt": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+      "category": "World",
+      "author": "KK News World Desk",
+      "source": "The New York Times · US Live RSS",
+      "sourceUrl": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
+      "publishedAt": "2026-12-28T23:22:33.000Z",
+      "readTime": "2 min read",
+      "views": 3398,
+      "likes": 27,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "editorial-fallback",
+      "layout": "standard",
+      "image": "assets/images/finance-city.jpg",
+      "caption": "Editorial file image · Reporting via The New York Times",
+      "tags": [
+        "US News",
+        "World",
+        "Strikes",
+        "Divide"
+      ],
+      "takeaways": [
+        "Primary reporting from The New York Times (World · US Live RSS).",
+        "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates"
+      ],
+      "quote": "Live US World coverage attributed to The New York Times.",
+      "body": [
+        "Reporting across the US world beat, The New York Times details how u.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates.",
+        "Primary coverage from The New York Times highlights active developments across the US world landscape. Because the publisher restricts automated full-text retrieval on this dispatch, KK News Daily links directly to the original report below.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by The New York Times."
       ],
       "comments": []
     },
@@ -250,6 +336,43 @@
       "comments": []
     },
     {
+      "id": "science-a-solar-eclipse-a-giant-asteroid-and-rover-moon-land-8eda07",
+      "title": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
+      "excerpt": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space PBS See more headlines & perspectives on Google News",
+      "category": "Science",
+      "author": "KK News Science Desk",
+      "source": "PBS · US Live RSS",
+      "sourceUrl": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
+      "publishedAt": "2026-12-28T20:59:03.000Z",
+      "readTime": "2 min read",
+      "views": 5419,
+      "likes": 157,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "editorial-fallback",
+      "layout": "standard",
+      "image": "assets/images/science-space.jpg",
+      "caption": "Editorial file image · Reporting via PBS",
+      "tags": [
+        "US News",
+        "Science",
+        "Solar",
+        "Eclipse"
+      ],
+      "takeaways": [
+        "Primary reporting from PBS (Science · US Live RSS).",
+        "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space PBS See more headlines & perspectives on Google News"
+      ],
+      "quote": "Live US Science coverage attributed to PBS.",
+      "body": [
+        "Reporting across the US science beat, PBS details how a solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space. A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space PBS See more headlines & perspectives on Google News",
+        "Primary coverage from PBS highlights active developments across the US science landscape. Because the publisher restricts automated full-text retrieval on this dispatch, KK News Daily links directly to the original report below.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by PBS."
+      ],
+      "comments": []
+    },
+    {
       "id": "culture-harry-potter-tv-series-debuts-to-record-46-8-million-6767a5",
       "title": "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days",
       "excerpt": "The series premiere of 'Harry Potter' summoned 46.8 cross-platform viewers globally in the first three days of availability across HBO and HBO Max",
@@ -283,6 +406,60 @@
         "Reporting across the US culture beat, Deadline details how ‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days. The series premiere of 'Harry Potter' summoned 46.8 cross-platform viewers globally in the first three days of availability across HBO and HBO Max",
         "According to the full dispatch, the series premiere of Harry Potter and the Philosopher’s Stone summoned 46.8 cross-platform viewers globally in the first three days of availability across HBO and HBO Max, Skydance revealed Monday using a combination of Nielsen metrics and internal data. Impressively, per Skydance, the second episode retained 43.1 million global viewers in L+3.",
         "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by Deadline."
+      ],
+      "comments": []
+    },
+    {
+      "id": "tech-talk-softly-and-carry-a-smart-ring-six-dictation-gadget-9e0057",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "excerpt": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "category": "Tech",
+      "author": "KK News Tech Desk",
+      "source": "TechCrunch · US Live RSS",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "publishedAt": "2026-12-28T19:41:10.000Z",
+      "readTime": "5 min read",
+      "views": 4772,
+      "likes": 33,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "KK News Synthesis",
+      "imageSourceType": "og-preview",
+      "layout": "standard",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/11/Sandbar_stream_ring-feat.jpg?resize=1200,675",
+      "caption": "Preview image via TechCrunch",
+      "tags": [
+        "US News",
+        "Tech",
+        "Softly",
+        "Carry"
+      ],
+      "takeaways": [
+        "Primary reporting from TechCrunch (Tech · US Live RSS).",
+        "Dictation apps have multiplied since the second half of 2025 as more people talk to their AI assistants or reply to emails and messages by voice.",
+        "The Oasis is yet another ring, backed by Tanay Kothari, co-founder of the dictation app Wispr Flow.",
+        "You can contact or verify outreach from Ivan by emailing [email protected] or via encrypted message at ivan.42 on Signal."
+      ],
+      "quote": "Some of these users are also turning to dedicated dictation hardware that lets them speak softly and privately while using their laptops or phones.",
+      "body": [
+        "Reporting across the US tech beat, TechCrunch details how talk softly and carry a smart ring? Six dictation gadgets for the new year. Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+        "According to the full dispatch, dictation apps have multiplied since the second half of 2025 as more people talk to their AI assistants or reply to emails and messages by voice.",
+        "Some of these users are also turning to dedicated dictation hardware that lets them speak softly and privately while using their laptops or phones. Their built-in microphones can also pick up quiet speech better than those in a phone or laptop.",
+        "Here are six devices that handle dictation and more, and they come in several shapes and sizes: earbuds, rings, a handheld mic, and a desktop keypad. Some are shipping now; others can be preordered, with delivery expected early in the new year.",
+        "Further reporting sheds light on the broader context: these earbuds, from Subtle Computing , a startup backed by Entrada Ventures, use the company’s own AI model to filter out background noise and turn speech into text. The company says they can capture even a whisper, making them suited to both noisy cafes and quiet offices.",
+        "The Voicebuds cost $249 and are shipping in the U.S. Users can dictate on an iPhone or Mac, take voice notes, and chat with Subtle’s AI assistant. They can also switch between devices and turn on privacy mode, which automatically deletes audio and transcripts after processing. The price includes a year of the Subtle app; after that, the Pro plan costs $17 a month, and there is also a free tier.",
+        "For people who’d rather not replace their earbuds or buy another pair, there’s the Sandbar Stream ring. It starts at $249 in silver ($299 in gold) and can last up to six days on a charge, depending on usage. New orders are due to ship in the U.S. in January.",
+        "Stream lets users take notes, dictate in any app on their phone or Mac, talk with AI agents or assistants, and control media. The free plan covers notes, lists, and reminders, plus 2,000 words of dictation a week. A $14.99-a-month plan adds unlimited dictation, custom connections to AI tools such as ChatGPT and Claude, memory features, and web results.",
+        "Additional details from the coverage note that rings are a popular choice for dictation gadgets, but the Aina Ring stands out with a built-in screen, joystick, and speaker. It costs $399 during the early-bird period, after which the price rises to $499. Shipping is expected to begin in January.",
+        "Beyond dictation, the ring can control home devices, send messages, show notifications, call an Uber, and turn off your mic or camera during a meeting.",
+        "The Oasis is yet another ring, backed by Tanay Kothari, co-founder of the dictation app Wispr Flow. The $289 device uses Wispr Flow for speech-to-text. The first batch sold out, says the company, and the next is expected to ship early in the new year.",
+        "Like Stream, it can capture voice notes, take dictation, and control music. Oasis says its trackpad and motion gestures let users navigate apps and switch between them. The startup also claims its ring has 16 hours of battery life.",
+        "Looking deeper into the developments, for anyone who likes talking into a real microphone, roving-reporter style, Relay , a London startup founded by former employees of phone maker Nothing, has built a small handheld mic for dictation. The Relay Q with a dock costs $99. For $150, buyers can preorder a bundle with the Relay Q, dock, a phone attachment, and 12 months of the paid service, which costs $15 a month after that. Shipping is slated for January.",
+        "As with some of these other products, this device can pick up whispered speech. It has two mics and a detachable head that clips to a shirt collar for hands-free use. The company says users can easily switch between two devices and combine dictation and AI prompts in one go. It also offers voice shortcuts for apps on the Mac, including Apple and Google Calendar, Notes, Reminders, Slack, and WhatsApp.",
+        "Genspark , which makes AI productivity software, has introduced a desktop keypad with customizable keys and two mics for dictation. Early-bird pricing starts at $119, with a list price of $169. The device weighs 85 grams (about 3 ounces), light enough to hold while speaking. The company says it lasts about 20 hours on a charge.",
+        "Users can program its five keys for tasks such as dictation, sending voice notes to different apps, or starting a meeting notetaker. They can also assign a key to Genspark’s own AI agent and speak commands to start tasks.",
+        "When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.",
+        "Compiled for KK News Daily from live Google News US feeds. Use the \"Read Original Source\" link below to view the primary report published by TechCrunch."
       ],
       "comments": []
     },
