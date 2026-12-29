@@ -1,9 +1,51 @@
 {
-  "updatedAt": "2026-12-29T09:42:19.446Z",
+  "updatedAt": "2026-12-29T17:32:06.848Z",
   "feedRegion": "US (en-US)",
   "aiMode": "gemini",
-  "totalLiveArticles": 20,
+  "totalLiveArticles": 25,
   "articles": [
+    {
+      "id": "culture-zac-brown-s-ex-wife-kelly-yazdi-posts-about-karma-af-b8f8b9",
+      "title": "Kelly Yazdi Breaks Silence with Cryptic 'Karma' Post Following Zac Brown and Kendra Scott Split",
+      "excerpt": "Shortly after country star Zac Brown and jewelry mogul Kendra Scott announced their separation, Brown's former wife Kelly Yazdi shared pointed messages regarding truth and consequences.",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "USA Today · US Live RSS",
+      "sourceUrl": "https://www.usatoday.com/story/entertainment/music/2026/12/29/zac-brown-ex-wife-kelly-yazdi-kendra-scott-split/93408085007/",
+      "publishedAt": "2026-12-29T14:49:00.000Z",
+      "readTime": "2 min read",
+      "views": 6129,
+      "likes": 72,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/4115/4929922713_cab6150fbb_b.jpg",
+      "caption": "Photo: 1035 WEZL via flickr (BY 2.0)",
+      "tags": [
+        "Zac Brown",
+        "Kelly Yazdi",
+        "Kendra Scott",
+        "Celebrity Divorce"
+      ],
+      "takeaways": [
+        "Kelly Yazdi posted a series of messages about 'karma' and 'truth' following the news of Zac Brown's latest divorce.",
+        "Zac Brown and Kendra Scott are ending their marriage less than a year after their August 2023 wedding.",
+        "Yazdi and Brown were previously married for only four months before a contentious legal battle ensued in late 2023.",
+        "The legal history between Yazdi and Brown includes a lawsuit over an alleged breach of a non-disclosure agreement."
+      ],
+      "quote": "The public intersection of Zac Brown’s past and present relationships highlights a lingering pattern of legal and personal friction following his brief marriages.",
+      "body": [
+        "In the wake of the news that country music veteran Zac Brown and jewelry entrepreneur Kendra Scott have decided to part ways, Brown’s first wife, Kelly Yazdi, has surfaced on social media with a series of provocative statements. According to reporting from USA Today, Yazdi’s recent Instagram activity appears to take aim at the concept of accountability, featuring a message that many have interpreted as a reaction to her ex-husband's current marital status.",
+        "The split between Brown and Scott comes as a sudden development for fans, as the couple only exchanged vows in August 2023. Their short-lived union reached its conclusion recently, with the pair confirming their separation and sparking a wave of media coverage regarding the Grammy winner's personal life.",
+        "Yazdi, whose own marriage to the Zac Brown Band frontman was famously brief, shared a quote on her social media platform emphasizing that an individual's true nature cannot be concealed indefinitely. The post suggested that 'karma' eventually exposes the reality behind a person's public image, a sentiment she paired with themes of personal healing and the eventual emergence of the truth.",
+        "The history between Yazdi and Brown is fraught with legal complexity. USA Today notes that the former couple's marriage lasted a mere four months, spanning from November 2023 to December 2023. Their separation was immediately followed by a high-profile legal dispute, in which Brown filed a lawsuit seeking to enforce a non-disclosure agreement (NDA) he claimed Yazdi had violated through her online presence.",
+        "During those legal proceedings, Brown’s team pursued a temporary restraining order against Yazdi, asserting that her social media posts were calculated attempts to tarnish his professional reputation. Yazdi has consistently pushed back against these characterizations, framing her digital content as part of a personal journey toward recovery and a refusal to be silenced by restrictive legal contracts.",
+        "As the news of the Brown-Scott divorce continues to circulate, Yazdi’s pointed remarks serve as a reminder of the unresolved tensions from Brown’s previous relationship. While the singer has not offered a public rebuttal to Yazdi’s latest comments, the timing of her 'karma' post has ensured that his past and present relationship struggles remain inextricably linked in the public eye."
+      ],
+      "comments": []
+    },
     {
       "id": "world-trump-faces-mounting-questions-over-cuba-strikes-as-us-ae3e8b",
       "title": "Trump Administration Faces Scrutiny Over Potential Cuba Strikes as Policy Strategy Evolves",
@@ -89,6 +131,49 @@
       "comments": []
     },
     {
+      "id": "health-fifth-king-county-child-diagnosed-with-measles-in-2-w-f4cfc9",
+      "title": "King County Measles Outbreak Grows as Fifth Pediatric Case Confirmed in Two-Week Span",
+      "excerpt": "Health officials are on high alert after a fifth child in King County tested positive for measles, marking a significant cluster of cases within just fourteen days.",
+      "category": "Health",
+      "author": "KK News Health Desk",
+      "source": "KING5.com · US Live RSS",
+      "sourceUrl": "https://www.king5.com/article/news/health/fifth-king-county-child-diagnosed-with-measles-in-2-weeks-im-definitely-concerned-doctor-says/281-420e4a0e-8515-45e5-a7f5-bc8e77604b84",
+      "publishedAt": "2026-12-29T02:45:00.000Z",
+      "readTime": "2 min read",
+      "views": 6063,
+      "likes": 170,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/632/20617719646_99c17f8dbd_b.jpg",
+      "caption": "Photo: Bob Dass via flickr (BY 2.0)",
+      "tags": [
+        "King County Health",
+        "Measles Outbreak",
+        "Pediatric Health",
+        "Public Health Seattle"
+      ],
+      "takeaways": [
+        "Five pediatric measles cases have been identified in King County since mid-May.",
+        "Health officials are monitoring several high-traffic exposure sites, including Sea-Tac Airport.",
+        "The latest patient is believed to have contracted the virus from a previously known case.",
+        "Medical experts emphasize that the virus can remain airborne for two hours after an infected person leaves."
+      ],
+      "quote": "The rapid succession of these cases underscores the critical importance of community immunity in preventing the resurgence of highly preventable childhood diseases.",
+      "body": [
+        "Health authorities in King County are sounding the alarm after confirming a fifth pediatric measles diagnosis in just two weeks, signaling a worrying trend for local medical professionals. As reported by KING5.com, this latest case adds to a growing cluster that began surfacing in the middle of May, putting the region's public health infrastructure on high alert.",
+        "According to Public Health — Seattle & King County, the most recent patient is a child who likely contracted the virus through contact with one of the four previously identified cases. While the child is reportedly recovering at home, the frequency of new diagnoses has prompted experts to urge residents to verify their vaccination status immediately.",
+        "Dr. Eric Chow, the communicable disease chief for the county, expressed significant concern regarding the pace of the transmission. He noted that the highly infectious nature of measles means that even a small number of cases can quickly escalate if they reach pockets of the population with low vaccination rates.",
+        "The investigation has led officials to identify several potential exposure windows at high-traffic locations. These include the South Satellite terminal at Seattle-Tacoma International Airport, as well as medical facilities such as the Mary Bridge Children’s Emergency Department and MultiCare Indigo Urgent Care in Covington. Anyone present at these sites during the specified times is advised to monitor for symptoms.",
+        "Measles is notorious for its ability to linger; the virus can remain suspended in the air for up to two hours after an infected individual has departed a room. Initial symptoms typically include high fever, cough, and watery eyes, followed by the characteristic red blotchy rash that begins on the face and spreads downward.",
+        "Health officials emphasized that the MMR (measles, mumps, and rubella) vaccine remains the most effective defense against the disease. Two doses of the vaccine provide approximately 97% protection, a statistic that doctors say is vital for maintaining the 'herd immunity' required to protect those who cannot be vaccinated due to age or underlying health conditions.",
+        "As the investigation continues, KING5.com reports that officials are working to contact individuals who may have been exposed directly. However, because the virus is so easily transmitted through the air, the broader public is being asked to remain vigilant for the next 21 days—the maximum incubation period for the virus."
+      ],
+      "comments": []
+    },
+    {
       "id": "world-multiple-dead-as-bomb-cyclone-nor-easter-hammers-east--3ad287",
       "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
       "excerpt": "A nor’easter is rapidly strengthening, and bringing heavy rain, damaging winds and mountain snow to the Northeast.",
@@ -170,6 +255,48 @@
         "The technology and financial sectors were among the hardest hit during the afternoon slide. Investors, wary of the potential for escalating tensions, trimmed their stakes in companies most sensitive to global economic shifts. Conversely, there was a noticeable uptick in interest for gold and U.S. Treasury bonds, which typically attract capital during moments of heightened geopolitical anxiety.",
         "As reported by Reuters, the CBOE Volatility Index (VIX) saw a marked increase as the closing bell approached, signaling a rise in market nervousness. Traders emphasized that while the direct trade implications of the Cuban incident might be contained, the broader psychological impact on the market cannot be ignored, especially given the proximity of the event to the United States.",
         "The session ended with all three major indices firmly in the red, marking a somber conclusion to the week's trading. Analysts suggested to Reuters that the day's performance highlights the fragile nature of the current market environment, where external political shocks can rapidly dismantle gains achieved through domestic economic strength."
+      ],
+      "comments": []
+    },
+    {
+      "id": "culture-david-ellison-praises-harry-potter-s-record-breaking-bfade5",
+      "title": "David Ellison Applauds HBO’s ‘Harry Potter’ for Shattering Viewership Records During Holiday Debut",
+      "excerpt": "Skydance CEO David Ellison is celebrating the historic performance of the new 'Harry Potter' series, which drew record-breaking crowds for its two-episode Christmas Day premiere.",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "Variety · US Live RSS",
+      "sourceUrl": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
+      "publishedAt": "2026-12-29T01:33:00.000Z",
+      "readTime": "2 min read",
+      "views": 7403,
+      "likes": 204,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/65535/55212041271_5ab020a223_b.jpg",
+      "caption": "Photo: n20.ramses via flickr (PDM 1.0)",
+      "tags": [
+        "Harry Potter",
+        "HBO",
+        "David Ellison",
+        "Streaming Records"
+      ],
+      "takeaways": [
+        "HBO's 'Harry Potter' series achieved record-breaking viewership for its first two episodes.",
+        "The highly anticipated adaptation made its global debut on Christmas Day.",
+        "Skydance Chairman and CEO David Ellison publicly praised the show's massive early success.",
+        "The record-setting performance marks a significant win for the franchise's pivot to television."
+      ],
+      "quote": "The wizarding world's transition to a serialized format has proven to be a monumental success, capturing a massive global audience right out of the gate.",
+      "body": [
+        "The wizarding world has officially cast a new spell over the television landscape, drawing in a massive audience for its high-stakes holiday debut. David Ellison, the Chairman and CEO of Skydance, has expressed high praise for the viewership milestones achieved by HBO’s new 'Harry Potter' series, which saw its first two installments arrive on Christmas Day.",
+        "According to reporting from Variety, the initial reception for the serialized adaptation has been nothing short of historic. By launching on one of the biggest television viewing days of the year, the production managed to shatter previous audience records for the network, signaling a triumphant return for the beloved intellectual property.",
+        "Ellison’s public endorsement highlights the industry-wide significance of the project’s early momentum. As the executive leader of Skydance, his recognition of the show's performance underscores the high stakes and even higher rewards associated with reimagining such a globally recognized brand for a contemporary streaming audience.",
+        "While specific viewership tallies are often kept under tight wraps, the 'record-breaking' designation suggests that the 'Harry Potter' premiere outperformed previous heavy hitters in the HBO stable. The decision to drop the first two episodes simultaneously allowed fans to immerse themselves immediately in the updated vision of the legendary universe.",
+        "The series, which aims to provide a more granular and faithful exploration of the original source material than the feature films, appears to have successfully navigated the intense pressure of fan expectations. Variety reports that the Christmas Day launch served as a strategic anchor for the network's holiday programming schedule.",
+        "As the industry watches the rollout of the remaining season, the initial surge in viewership provides a strong foundation for HBO's long-term investment in the franchise. Ellison's commendation reflects a broader sentiment that the magic of Hogwarts remains a potent draw for viewers worldwide."
       ],
       "comments": []
     },
@@ -636,6 +763,48 @@
       "comments": []
     },
     {
+      "id": "health-clinical-validation-of-a-novel-blood-test-to-detect-b-868a51",
+      "title": "High-Precision Blood Test for Alzheimer’s Amyloid Matches Gold Standard Accuracy, JAMA Study Reports",
+      "excerpt": "A groundbreaking blood-based diagnostic tool has demonstrated approximately 90% accuracy in identifying brain amyloid pathology, potentially replacing invasive spinal taps and costly scans.",
+      "category": "Health",
+      "author": "KK News Health Desk",
+      "source": "JAMA · US Live RSS",
+      "sourceUrl": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2858438",
+      "publishedAt": "2026-12-28T16:24:58.000Z",
+      "readTime": "2 min read",
+      "views": 6493,
+      "likes": 174,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/1378/820507047_8f1d24f2a4_b.jpg",
+      "caption": "Photo: littlepomegranate via flickr (BY-ND 2.0)",
+      "tags": [
+        "Alzheimer's Disease",
+        "Medical Diagnostics",
+        "JAMA",
+        "Biomarkers"
+      ],
+      "takeaways": [
+        "The p-tau217-based blood test identifies amyloid plaques with roughly 90% accuracy.",
+        "Results show the test is significantly more reliable than standard clinical diagnoses by primary care doctors.",
+        "The diagnostic performance of the blood test rivals that of PET scans and cerebrospinal fluid analysis.",
+        "This validation could streamline early Alzheimer’s detection and improve access to new disease-modifying therapies."
+      ],
+      "quote": "This advancement signals a transformative shift in neurology, moving from expensive, invasive procedures toward a simplified, highly accurate blood-based screening for cognitive decline.",
+      "body": [
+        "Medical diagnostics for Alzheimer’s disease have reached a significant turning point with the clinical validation of a novel blood test. According to a comprehensive report published in JAMA, researchers have confirmed that a blood-based assay can detect brain amyloid pathology—a primary indicator of Alzheimer’s—with a level of precision that was previously only possible through specialized and invasive medical procedures.",
+        "The study focused on the effectiveness of measuring phosphorylated tau217 (p-tau217) levels in the bloodstream. By analyzing the ratio of these specific protein biomarkers, the test provides an Amyloid Probability Score. This metric allows clinicians to determine the presence of amyloid plaques in the brain, which are the toxic protein clusters associated with the progression of neurodegenerative disease.",
+        "In a rigorous clinical setting, the blood test achieved an accuracy rate of approximately 90%. This performance is particularly striking when compared to the diagnostic success rates of traditional methods. The JAMA reporting indicates that the test far surpassed the accuracy of primary care physicians, who often rely on cognitive assessments and physical exams alone to identify the underlying cause of memory loss.",
+        "The research involved a large group of patients who were already exhibiting early signs of cognitive impairment. When the blood test results were compared against the current 'gold standards'—positron emission tomography (PET) scans and cerebrospinal fluid (CSF) analysis via lumbar puncture—the blood-based results were found to be nearly equivalent in their diagnostic reliability.",
+        "For years, the high cost of PET imaging and the physical discomfort of spinal taps have acted as barriers to timely diagnosis. The validation of this blood test suggests that these hurdles could soon be removed. By implementing such a tool in routine clinical practice, healthcare systems could significantly accelerate the identification of patients who are eligible for recently approved Alzheimer’s treatments that target amyloid buildup.",
+        "While the study marks a major leap forward, the authors noted that the test should be utilized as part of a broader clinical evaluation. As the medical community integrates these biomarkers into standard care, the hope is that earlier and more accessible detection will lead to better management of the disease and more efficient enrollment in clinical trials for future therapies."
+      ],
+      "comments": []
+    },
+    {
       "id": "health-cancer-survival-hits-70-as-expert-spotlights-5-shifts-871a42",
       "title": "U.S. Cancer Survival Hits 70% as City of Hope Expert Previews 2027 Shifts",
       "excerpt": "With U.S. five-year cancer survival reaching 70%, leading oncologists highlight six major medical breakthroughs—from remote robotic surgery to cancer vaccines—set to redefine patient care.",
@@ -679,6 +848,47 @@
         "Dr. Fong pointed out that current vaccine applications primarily target individuals who have already battled cancer, analyzing extracted tumors to stop recurrence, with melanoma and skin cancer seeing the most advanced progress. Longer-term investigations are exploring preventative vaccines for high-risk patients carrying inherited genetic mutations like BRCA2.",
         "Complementing vaccine research is tumor-infiltrating lymphocyte (TIL) therapy, an approach where medical professionals extract cancer-fighting T cells directly from an excised tumor, cultivate billions of copies in a laboratory setting, and reinfuse them into the patient.",
         "For skin cancer sufferers who have exhausted multiple lines of chemotherapy, TIL therapy has shown remarkable efficacy, yielding remission in approximately 60% of cases in what Dr. Fong described as a 'vaccine on speed.' Additionally, researchers are advancing RAS-targeted therapies, which are precision medications engineered to block faulty genes that signal tumors to multiply—a target once deemed 'undruggable' due to toxicity risks for healthy tissue."
+      ],
+      "comments": []
+    },
+    {
+      "id": "science-queensland-pitch-drop-experiment-reaches-its-100th-a-df4c79",
+      "title": "Queensland Pitch Drop Experiment Celebrates Its Landmark Centenary",
+      "excerpt": "The world's longest-running laboratory experiment marks its 100th anniversary, continuing to fascinate scientists and curious minds alike.",
+      "category": "Science",
+      "author": "KK News Science Desk",
+      "source": "The New York Times · US Live RSS",
+      "sourceUrl": "https://www.nytimes.com/2026/12/28/science/queensland-pitch-drop-100-anniversary.html",
+      "publishedAt": "2026-12-28T10:00:54.000Z",
+      "readTime": "2 min read",
+      "views": 4801,
+      "likes": 138,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Pitch_drop_experiment_with_John_Mainstone.jpg",
+      "caption": "Photo: John Mainstone, University of Queensland via wikimedia (BY-SA 3.0)",
+      "tags": [
+        "Science",
+        "Physics",
+        "Queensland",
+        "Centenary"
+      ],
+      "takeaways": [
+        "The Queensland pitch drop experiment has officially reached its 100th anniversary.",
+        "It is recognized as the world's longest-running continuous laboratory experiment.",
+        "The ongoing scientific demonstration tracks the extremely slow flow of pitch.",
+        "The New York Times originally reported on this remarkable scientific milestone."
+      ],
+      "quote": "A century of patient observation highlights the fascinating and slow-moving mysteries of the physical world.",
+      "body": [
+        "Marking a remarkable milestone in the annals of scientific curiosity, the famous pitch drop experiment based in Queensland has officially reached its centenary.",
+        "According to reporting by The New York Times, this enduring demonstration has captured the imagination of researchers, students, and physics enthusiasts across the globe for a full hundred years.",
+        "Designed to illustrate the fluid dynamics and extreme viscosity of pitch—a derivative of tar—the long-term project operates on the principle that substances appearing entirely solid at room temperature can, over vast stretches of time, exhibit liquid properties.",
+        "Throughout its century-long existence, the experiment has required immense patience from its custodians, as the notoriously slow-moving droplets take years to finally detach from the funnel.",
+        "As it enters its second century, the Queensland project remains a potent symbol of persistence in scientific inquiry, reminding observers that some of nature's most intriguing processes demand decades of uninterrupted attention."
       ],
       "comments": []
     },
