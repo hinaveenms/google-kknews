@@ -22,7 +22,9 @@ const DATA_FILE = path.join(DATA_DIR, 'articles.json');
 const RSS_IMG_DIR = path.join(ROOT_DIR, 'assets', 'images', 'rss');
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
-const MAX_PER_FEED = Number(process.env.MAX_PER_FEED || 3);
+const GITHUB_TOKEN = process.env.GITHUB_TOKEN || '';
+const GITHUB_MODEL = process.env.GITHUB_MODEL || 'openai/gpt-4o-mini';
+const MAX_PER_FEED = Number(process.env.MAX_PER_FEED || 2);
 const MAX_TOTAL_ARTICLES = Number(process.env.MAX_TOTAL_ARTICLES || 45);
 const FETCH_TIMEOUT_MS = 10000;
 
@@ -315,12 +317,7 @@ async function extractPublisherContent(url) {
   return result;
 }
 
-/**
- * Rewrite article into a full-length, unique original editorial article using Gemini API (when GEMINI_API_KEY is set).
- */
-async function rewriteWithGemini({ title, source, category, metaDesc, paragraphs, description }) {
-  if (!GEMINI_API_KEY) return null;
-
+function buildRewritePrompt({ title, source, category, metaDesc, paragraphs, description }) {
   const sourceMaterial = [
     `Original Headline: ${title}`,
     `Source: ${source}`,
@@ -333,26 +330,34 @@ async function rewriteWithGemini({ title, source, category, metaDesc, paragraphs
     .filter(Boolean)
     .join('\n');
 
-  const prompt = `You are a senior English newsroom editor for KK News Daily.
+  return `You are a senior English newsroom editor for KK News Daily.
 Transform the full source reporting below into a comprehensive, full-length, completely original news article in crisp journalistic English.
 Rules:
-- RETAIN ALL substantive details, facts, figures, timelines, named entities, and context from the full article—do NOT shrink a full report into a tiny summary.
-- Rewrite every paragraph in fresh, unique phrasing and restructured narrative flow so there is no verbatim duplication of the source prose.
+- RETAIN ALL substantive details, facts, figures, timelines, named entities, and context from the full article—do NOT shrink a full report into a short summary.
+- Rewrite EVERY paragraph from scratch in fresh, unique phrasing and restructured narrative flow so ZERO sentences are copy-pasted verbatim from the source.
 - Do not invent quotes, statistics, or names not present in the source.
 - Attribute reporting naturally to ${source}.
 - Return ONLY valid JSON with this exact schema:
 {
-  "headline": "Fresh engaging editorial headline (max 110 chars)",
-  "excerpt": "Concise 1-2 sentence deck summarizing the story (max 210 chars)",
+  "headline": "Fresh engaging original editorial headline (max 110 chars)",
+  "excerpt": "Concise 1-2 sentence original deck summarizing the story (max 210 chars)",
   "takeaways": ["Key takeaway 1", "Key takeaway 2", "Key takeaway 3", "Key takeaway 4"],
-  "quote": "A concise editorial takeaway line summarizing the significance (1 sentence)",
-  "body": ["Paragraph 1 (lead)", "Paragraph 2", "Paragraph 3", "Paragraph 4", "Paragraph 5", "Paragraph 6+ (retain full article depth across as many paragraphs as needed)"],
+  "quote": "A concise original editorial takeaway line summarizing the significance (1 sentence)",
+  "body": ["Paragraph 1 (fresh lead)", "Paragraph 2", "Paragraph 3", "Paragraph 4", "Paragraph 5", "Paragraph 6+ (retain full depth across as many freshly written paragraphs as needed)"],
   "tags": ["Tag 1", "Tag 2", "Tag 3", "Tag 4"],
   "imagePrompt": "Clean photorealistic editorial news photograph prompt matching this story, 16:9, no text, no watermarks"
 }
 
 SOURCE MATERIAL:
 ${sourceMaterial}`;
+}
+
+/**
+ * Rewrite article into a full-length, unique original editorial article using Gemini API (when GEMINI_API_KEY is set).
+ */
+async function rewriteWithGemini(input) {
+  if (!GEMINI_API_KEY) return null;
+  const prompt = buildRewritePrompt(input);
 
   try {
     const res = await fetchWithTimeout(
@@ -363,12 +368,12 @@ ${sourceMaterial}`;
         body: JSON.stringify({
           contents: [{ parts: [{ text: prompt }] }],
           generationConfig: {
-            temperature: 0.55,
+            temperature: 0.6,
             responseMimeType: 'application/json'
           }
         })
       },
-      25000
+      30000
     );
 
     if (!res.ok) return null;
@@ -377,10 +382,66 @@ ${sourceMaterial}`;
     if (!text) return null;
     const parsed = JSON.parse(text);
     if (parsed && parsed.headline && Array.isArray(parsed.body) && parsed.body.length >= 2) {
-      return parsed;
+      return { ...parsed, provider: 'Gemini 2.5 Flash' };
     }
   } catch (err) {
     console.warn('Gemini rewrite fallback triggered:', err.message);
+  }
+  return null;
+}
+
+/**
+ * Rewrite article using GitHub Models (built-in GITHUB_TOKEN with models: read permission).
+ */
+async function rewriteWithGitHubModels(input) {
+  if (!GITHUB_TOKEN) return null;
+  const prompt = buildRewritePrompt(input);
+
+  try {
+    await sleep(1100);
+    const res = await fetchWithTimeout(
+      'https://models.github.ai/inference/chat/completions',
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/vnd.github+json',
+          Authorization: `Bearer ${GITHUB_TOKEN}`,
+          'X-GitHub-Api-Version': '2022-11-28'
+        },
+        body: JSON.stringify({
+          model: GITHUB_MODEL,
+          temperature: 0.65,
+          max_tokens: 2400,
+          response_format: { type: 'json_object' },
+          messages: [
+            {
+              role: 'system',
+              content: 'You are a senior English newsroom editor who rewrites reported facts into completely original, non-duplicate, full-length journalistic articles. Always return valid JSON only.'
+            },
+            { role: 'user', content: prompt }
+          ]
+        })
+      },
+      35000
+    );
+
+    if (!res.ok) {
+      const errText = await res.text().catch(() => '');
+      console.warn(`GitHub Models HTTP ${res.status}:`, errText.slice(0, 180));
+      return null;
+    }
+
+    const data = await res.json();
+    const raw = data?.choices?.[0]?.message?.content;
+    if (!raw) return null;
+    const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+    const parsed = JSON.parse(cleaned);
+    if (parsed && parsed.headline && Array.isArray(parsed.body) && parsed.body.length >= 2) {
+      return { ...parsed, provider: `GitHub Models (${GITHUB_MODEL})` };
+    }
+  } catch (err) {
+    console.warn('GitHub Models rewrite warning:', err.message);
   }
   return null;
 }
@@ -625,26 +686,20 @@ async function main() {
 
         const extracted = await extractPublisherContent(resolvedUrl);
 
-        // Rewrite via Gemini API when available, else structured original synthesis
-        const aiResult = await rewriteWithGemini({
+        // Rewrite priority: 1) Gemini 2.5 Flash (if GEMINI_API_KEY set) -> 2) GitHub Models (built-in GITHUB_TOKEN) -> 3) Structured fallback
+        const rewriteInput = {
           title: item.title,
           source: item.source,
           category: feed.category,
           metaDesc: extracted.metaDesc,
           paragraphs: extracted.paragraphs,
           description: item.description
-        });
+        };
+        const aiResult =
+          (await rewriteWithGemini(rewriteInput)) ||
+          (await rewriteWithGitHubModels(rewriteInput));
 
-        const editorial =
-          aiResult ||
-          buildEditorialFallback({
-            title: item.title,
-            source: item.source,
-            category: feed.category,
-            metaDesc: extracted.metaDesc,
-            paragraphs: extracted.paragraphs,
-            description: item.description
-          });
+        const editorial = aiResult || buildEditorialFallback(rewriteInput);
 
         // Image priority: 1) Gemini Imagen (if key set) -> 2) Extracted article og:image preview -> 3) Clean local editorial photo
         let imagePath = null;
@@ -680,7 +735,7 @@ async function main() {
           likes: 25 + Math.floor(Math.random() * 180),
           featured: false,
           isLiveRss: true,
-          rewrittenBy: aiResult ? 'Gemini AI' : 'KK News Synthesis',
+          rewrittenBy: aiResult ? aiResult.provider : 'KK News Synthesis',
           imageSourceType,
           layout: 'standard',
           image: imagePath,

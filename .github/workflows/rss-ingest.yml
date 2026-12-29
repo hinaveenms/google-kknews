@@ -9,6 +9,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  models: read
 
 concurrency:
   group: "rss-ingest-and-pages"
@@ -31,7 +32,8 @@ jobs:
       - name: Run Google News US RSS Ingestion
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MAX_PER_FEED: '3'
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MAX_PER_FEED: '2'
           MAX_TOTAL_ARTICLES: '45'
         run: node scripts/ingest-rss.mjs
 

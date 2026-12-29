@@ -165,7 +165,11 @@
 
   function imgTag(src, alt, category, lazy = true) {
     const fallback = categoryFallbackImage(category);
-    return `<img src="${escapeHTML(src || fallback)}" alt="${escapeHTML(alt)}" referrerpolicy="no-referrer" ${lazy ? 'loading="lazy"' : ''} onerror="this.onerror=null;this.src='${fallback}'" />`;
+    let hash = 0;
+    const key = String(alt || '');
+    for (let i = 0; i < key.length; i++) hash = (hash * 31 + key.charCodeAt(i)) >>> 0;
+    const gradeCls = `ed-grade-${hash % 4}`;
+    return `<img src="${escapeHTML(src || fallback)}" alt="${escapeHTML(alt)}" class="${gradeCls}" referrerpolicy="no-referrer" ${lazy ? 'loading="lazy"' : ''} onerror="this.onerror=null;this.src='${fallback}'" />`;
   }
 
   let toastTimer = null;
