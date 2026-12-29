@@ -352,51 +352,96 @@ SOURCE MATERIAL:
 ${sourceMaterial}`;
 }
 
+let cachedGeminiTextModel = null;
+let cachedGeminiImageModels = null;
+
+async function discoverGeminiModels() {
+  if (cachedGeminiTextModel) return;
+  cachedGeminiTextModel = 'gemini-3.5-flash-lite';
+  cachedGeminiImageModels = ['gemini-3.5-flash-image', 'gemini-2.5-flash-image', 'imagen-4.0-generate-001', 'imagen-3.0-generate-002'];
+  if (!GEMINI_API_KEY) return;
+
+  try {
+    const res = await fetchWithTimeout(
+      `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(GEMINI_API_KEY)}`,
+      {},
+      12000
+    );
+    if (!res.ok) return;
+    const data = await res.json();
+    const models = Array.isArray(data.models) ? data.models : [];
+    const genNames = models
+      .filter((m) => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes('generateContent'))
+      .map((m) => String(m.name || '').replace(/^models\//, ''));
+
+    const preferredText = [
+      'gemini-3.5-flash-lite',
+      'gemini-3.5-flash',
+      'gemini-3-flash',
+      'gemini-3-flash-preview',
+      'gemini-2.5-flash-lite',
+      'gemini-2.5-flash'
+    ];
+    const pickedText =
+      preferredText.find((p) => genNames.includes(p)) ||
+      genNames.find((n) => /gemini.*flash/i.test(n) && !/image|tts|audio|live|embedding/i.test(n));
+    if (pickedText) {
+      cachedGeminiTextModel = pickedText;
+      console.log('Selected Gemini text model:', cachedGeminiTextModel);
+    }
+
+    const imgCandidates = genNames.filter((n) => /image/i.test(n) && /gemini/i.test(n));
+    const imagenModels = models
+      .filter((m) => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes('predict'))
+      .map((m) => String(m.name || '').replace(/^models\//, ''))
+      .filter((n) => /imagen/i.test(n));
+    if (imgCandidates.length || imagenModels.length) {
+      cachedGeminiImageModels = [...imgCandidates, ...imagenModels];
+      console.log('Discovered Gemini image models:', cachedGeminiImageModels.join(', '));
+    }
+  } catch (err) {
+    console.warn('Model discovery note:', err.message);
+  }
+}
+
 /**
  * Rewrite article into a full-length, unique original editorial article using Gemini API (when GEMINI_API_KEY is set).
- * Supports both Google Cloud Vertex AI Express keys (AQ.*) and Google AI Studio keys (AIza*).
  */
 async function rewriteWithGemini(input) {
   if (!GEMINI_API_KEY) return null;
+  await discoverGeminiModels();
   const prompt = buildRewritePrompt(input);
-  const isVertexKey = GEMINI_API_KEY.startsWith('AQ.');
+  const candidates = Array.from(new Set([cachedGeminiTextModel, 'gemini-3.5-flash-lite', 'gemini-3-flash-preview', 'gemini-2.5-flash-lite']));
 
-  const endpoints = isVertexKey
-    ? [
-        'https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-2.5-flash:generateContent',
-        'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
-      ]
-    : [
-        'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
-        'https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-2.5-flash:generateContent'
-      ];
-
-  for (const baseUrl of endpoints) {
+  for (const modelName of candidates) {
     try {
-      await sleep(700);
+      await sleep(750);
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), 35000);
       let res;
       try {
-        res = await fetch(`${baseUrl}?key=${encodeURIComponent(GEMINI_API_KEY)}`, {
-          method: 'POST',
-          signal: controller.signal,
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ role: 'user', parts: [{ text: prompt }] }],
-            generationConfig: {
-              temperature: 0.65,
-              responseMimeType: 'application/json'
-            }
-          })
-        });
+        res = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`,
+          {
+            method: 'POST',
+            signal: controller.signal,
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ role: 'user', parts: [{ text: prompt }] }],
+              generationConfig: {
+                temperature: 0.65,
+                responseMimeType: 'application/json'
+              }
+            })
+          }
+        );
       } finally {
         clearTimeout(timer);
       }
 
       if (!res.ok) {
         const errSnippet = (await res.text().catch(() => '')).slice(0, 180);
-        console.warn(`Gemini rewrite (${new URL(baseUrl).hostname}) HTTP ${res.status}:`, errSnippet);
+        console.warn(`Gemini rewrite (${modelName}) HTTP ${res.status}:`, errSnippet);
         continue;
       }
 
@@ -406,10 +451,11 @@ async function rewriteWithGemini(input) {
       const cleaned = text.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
       const parsed = JSON.parse(cleaned);
       if (parsed && parsed.headline && Array.isArray(parsed.body) && parsed.body.length >= 2) {
-        return { ...parsed, provider: 'Gemini 2.5 Flash' };
+        cachedGeminiTextModel = modelName;
+        return { ...parsed, provider: `Gemini (${modelName})` };
       }
     } catch (err) {
-      console.warn(`Gemini rewrite (${new URL(baseUrl).hostname}) warning:`, err.message);
+      console.warn(`Gemini rewrite (${modelName}) warning:`, err.message);
     }
   }
   return null;
@@ -422,71 +468,51 @@ async function rewriteWithGitHubModels(input) {
   if (!GITHUB_TOKEN) return null;
   const prompt = buildRewritePrompt(input);
 
-  const endpoints = [
-    { url: 'https://models.github.ai/inference/chat/completions', model: GITHUB_MODEL },
-    { url: 'https://models.inference.ai.azure.com/chat/completions', model: GITHUB_MODEL.replace(/^openai\//, '') }
-  ];
-
-  for (const ep of endpoints) {
+  try {
+    await sleep(900);
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 30000);
+    let res;
     try {
-      await sleep(1100);
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 35000);
-      let res;
-      try {
-        res = await fetch(ep.url, {
-          method: 'POST',
-          signal: controller.signal,
-          headers: {
-            'Content-Type': 'application/json',
-            Accept: 'application/json',
-            Authorization: `Bearer ${GITHUB_TOKEN}`,
-            'User-Agent': 'google-kknews-rss-ingester/1.0'
-          },
-          body: JSON.stringify({
-            model: ep.model,
-            temperature: 0.65,
-            max_tokens: 2400,
-            response_format: { type: 'json_object' },
-            messages: [
-              {
-                role: 'system',
-                content:
-                  'You are a senior English newsroom editor who rewrites reported facts into completely original, non-duplicate, full-length journalistic articles. Always return valid JSON only.'
-              },
-              { role: 'user', content: prompt }
-            ]
-          })
-        });
-      } finally {
-        clearTimeout(timer);
-      }
-
-      const rawText = await res.text();
-      if (!res.ok) {
-        console.warn(`GitHub Models (${ep.url}) HTTP ${res.status}:`, rawText.slice(0, 180));
-        continue;
-      }
-
-      let data;
-      try {
-        data = JSON.parse(rawText);
-      } catch (_) {
-        console.warn(`GitHub Models (${ep.url}) non-JSON HTTP ${res.status}:`, rawText.slice(0, 160));
-        continue;
-      }
-
-      const raw = data?.choices?.[0]?.message?.content;
-      if (!raw) continue;
-      const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
-      const parsed = JSON.parse(cleaned);
-      if (parsed && parsed.headline && Array.isArray(parsed.body) && parsed.body.length >= 2) {
-        return { ...parsed, provider: `GitHub Models (${ep.model})` };
-      }
-    } catch (err) {
-      console.warn(`GitHub Models (${ep.url}) error:`, err.message);
+      res = await fetch('https://models.github.ai/inference/chat/completions', {
+        method: 'POST',
+        signal: controller.signal,
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+          Authorization: `Bearer ${GITHUB_TOKEN}`,
+          'User-Agent': 'google-kknews-rss-ingester/1.0'
+        },
+        body: JSON.stringify({
+          model: GITHUB_MODEL,
+          temperature: 0.65,
+          max_tokens: 2400,
+          response_format: { type: 'json_object' },
+          messages: [
+            {
+              role: 'system',
+              content:
+                'You are a senior English newsroom editor who rewrites reported facts into completely original, non-duplicate, full-length journalistic articles. Always return valid JSON only.'
+            },
+            { role: 'user', content: prompt }
+          ]
+        })
+      });
+    } finally {
+      clearTimeout(timer);
     }
-  }
+
+    const rawText = await res.text();
+    if (!res.ok) return null;
+    const data = JSON.parse(rawText);
+    const raw = data?.choices?.[0]?.message?.content;
+    if (!raw) return null;
+    const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+    const parsed = JSON.parse(cleaned);
+    if (parsed && parsed.headline && Array.isArray(parsed.body) && parsed.body.length >= 2) {
+      return { ...parsed, provider: `GitHub Models (${GITHUB_MODEL})` };
+    }
+  } catch (_) {}
   return null;
 }
 
@@ -495,75 +521,27 @@ async function rewriteWithGitHubModels(input) {
  */
 async function generateImageWithGemini(prompt, slug) {
   if (!GEMINI_API_KEY || !prompt) return null;
-  const isVertexKey = GEMINI_API_KEY.startsWith('AQ.');
+  await discoverGeminiModels();
 
-  // 1. Try Gemini native image generation (gemini-2.5-flash-image) on Vertex / AI Studio
-  const geminiImgUrls = isVertexKey
-    ? [
-        'https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-2.5-flash-image:generateContent',
-        'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent'
-      ]
-    : [
-        'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent',
-        'https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-2.5-flash-image:generateContent'
-      ];
-
-  for (const baseUrl of geminiImgUrls) {
+  for (const modelName of (cachedGeminiImageModels || []).slice(0, 2)) {
     try {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 35000);
-      let res;
-      try {
-        res = await fetch(`${baseUrl}?key=${encodeURIComponent(GEMINI_API_KEY)}`, {
-          method: 'POST',
-          signal: controller.signal,
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ role: 'user', parts: [{ text: `Generate a 16:9 photorealistic editorial news photograph (no text, no watermarks): ${prompt}` }] }],
-            generationConfig: { responseModalities: ['IMAGE'] }
-          })
-        });
-      } finally {
-        clearTimeout(timer);
-      }
-
-      if (!res.ok) {
-        const errSnippet = (await res.text().catch(() => '')).slice(0, 140);
-        console.warn(`Gemini image (${new URL(baseUrl).hostname}) HTTP ${res.status}:`, errSnippet);
-        continue;
-      }
-
-      const data = await res.json();
-      const parts = data?.candidates?.[0]?.content?.parts || [];
-      const imgPart = parts.find((p) => p?.inlineData?.data);
-      if (imgPart?.inlineData?.data) {
-        const mime = imgPart.inlineData.mimeType || 'image/png';
-        const ext = mime.includes('jpeg') || mime.includes('jpg') ? 'jpg' : 'png';
-        const filename = `${slug}.${ext}`;
-        await fs.writeFile(path.join(RSS_IMG_DIR, filename), Buffer.from(imgPart.inlineData.data, 'base64'));
-        return `assets/images/rss/${filename}`;
-      }
-    } catch (err) {
-      console.warn('Gemini image warning:', err.message);
-    }
-  }
-
-  // 2. Fallback to Imagen 3 predict endpoint on Google AI Studio
-  if (!isVertexKey) {
-    try {
-      const res = await fetchWithTimeout(
-        `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${encodeURIComponent(GEMINI_API_KEY)}`,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            instances: [{ prompt }],
-            parameters: { sampleCount: 1, aspectRatio: '16:9' }
-          })
-        },
-        30000
-      );
-      if (res.ok) {
+      if (/imagen/i.test(modelName)) {
+        const res = await fetchWithTimeout(
+          `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:predict?key=${encodeURIComponent(GEMINI_API_KEY)}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              instances: [{ prompt }],
+              parameters: { sampleCount: 1, aspectRatio: '16:9' }
+            })
+          },
+          30000
+        );
+        if (!res.ok) {
+          console.warn(`Gemini image (${modelName}) HTTP ${res.status}`);
+          continue;
+        }
         const data = await res.json();
         const b64 = data?.predictions?.[0]?.bytesBase64Encoded;
         if (b64) {
@@ -571,10 +549,38 @@ async function generateImageWithGemini(prompt, slug) {
           await fs.writeFile(path.join(RSS_IMG_DIR, filename), Buffer.from(b64, 'base64'));
           return `assets/images/rss/${filename}`;
         }
+      } else {
+        const res = await fetchWithTimeout(
+          `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ role: 'user', parts: [{ text: `Generate a 16:9 photorealistic editorial news photograph (no text, no watermarks): ${prompt}` }] }],
+              generationConfig: { responseModalities: ['IMAGE'] }
+            })
+          },
+          35000
+        );
+        if (!res.ok) {
+          console.warn(`Gemini image (${modelName}) HTTP ${res.status}`);
+          continue;
+        }
+        const data = await res.json();
+        const parts = data?.candidates?.[0]?.content?.parts || [];
+        const imgPart = parts.find((p) => p?.inlineData?.data);
+        if (imgPart?.inlineData?.data) {
+          const mime = imgPart.inlineData.mimeType || 'image/png';
+          const ext = mime.includes('jpeg') || mime.includes('jpg') ? 'jpg' : 'png';
+          const filename = `${slug}.${ext}`;
+          await fs.writeFile(path.join(RSS_IMG_DIR, filename), Buffer.from(imgPart.inlineData.data, 'base64'));
+          return `assets/images/rss/${filename}`;
+        }
       }
-    } catch (_) {}
+    } catch (err) {
+      console.warn(`Gemini image (${modelName}) warning:`, err.message);
+    }
   }
-
   return null;
 }
 
