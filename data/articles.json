@@ -1,9 +1,138 @@
 {
-  "updatedAt": "2026-12-30T03:03:55.962Z",
+  "updatedAt": "2026-12-30T10:32:55.859Z",
   "feedRegion": "US (en-US)",
   "aiMode": "gemini",
-  "totalLiveArticles": 42,
+  "totalLiveArticles": 45,
   "articles": [
+    {
+      "id": "world-us-cuba-strikes-latest-trump-says-washington-will-neve-0c8596",
+      "title": "Trump Defiant on Havana Port Strikes as Rubio Launches High-Stakes Diplomacy with Cuba",
+      "excerpt": "President Trump refuses to apologize for a 32-bomb aerial assault on Havana, citing Iranian drone threats, while Secretary of State Marco Rubio manages the fallout amid international legal concerns.",
+      "category": "World",
+      "author": "KK News World Desk",
+      "source": "The Independent · US Live RSS",
+      "sourceUrl": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-attack-havana-b3109899.html",
+      "publishedAt": "2026-12-30T06:50:00.000Z",
+      "readTime": "3 min read",
+      "views": 4849,
+      "likes": 50,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/633/22602609344_5e92e36601_b.jpg",
+      "caption": "Photo: Gage Skidmore via flickr (BY-SA 2.0)",
+      "tags": [
+        "US-Cuba Relations",
+        "Donald Trump",
+        "Marco Rubio",
+        "Havana Strikes"
+      ],
+      "takeaways": [
+        "U.S. military jets dropped 32 bombs on the Port of Havana following intelligence of an Iranian drone threat.",
+        "President Trump has stated the U.S. will 'never apologize' for using force to protect the American homeland.",
+        "International allies, including the UK and France, have questioned the legal justification for the military action.",
+        "Former Cuban leader Raul Castro, 95, has reportedly stated he would rather die than be captured by U.S. forces."
+      ],
+      "quote": "As the administration asserts its right to preemptive defense against a 90-mile threat, the global community remains deeply fractured over the legality of the Havana strikes.",
+      "body": [
+        "President Donald Trump has taken a hardline stance following a significant military escalation against Cuba, declaring that the United States will offer no apologies for the recent bombardment of the Port of Havana. According to reporting by The Independent, the President confirmed that Secretary of State Marco Rubio is currently involved in 'extremely good talks' with Cuban officials, even as the smoke clears from a mission involving 32 American bombs dropped by military jets on Monday.",
+        "The President's remarks were delivered in Florida during a gathering of the Shield of the Americas coalition. Trump framed the strikes as a non-negotiable act of national defense, emphasizing his administration's willingness to use force whenever American citizens are at risk. This aggressive posture was supported by Mike Waltz, who argued that the intervention was necessary to neutralize a growing offensive military presence located a mere 90 miles from the Florida coast, while labeling the Cuban government a totalitarian regime.",
+        "The intelligence driving this military action reportedly originated from Israeli sources last year. These reports suggested that Iran had successfully delivered drones to the island, which could be utilized for strikes against the United States. Sources familiar with the matter indicated that the intelligence specifically identified Mar-a-Lago, the President’s private residence, as a potential target for these aerial assets.",
+        "Despite the administration's justifications, the international response has been largely critical. During an emergency session at the United Nations, traditional allies like the United Kingdom and France expressed significant reservations. The British government noted that it has yet to see any evidence that would validate the strikes under the framework of international law, signaling a rare diplomatic rift over American military policy in the Caribbean.",
+        "In Havana, President Miguel Díaz-Canel has vehemently denied the allegations, characterizing the U.S. claims regarding offensive weaponry as entirely fabricated and slanderous. The tension has reached a personal level for the island's revolutionary guard; 95-year-old Raul Castro has reportedly informed his inner circle that he has no intention of being taken alive by U.S. forces, instructing family members to ensure he does not face capture in the event of an invasion.",
+        "The diplomatic fallout has drawn in global powers, with China’s foreign ministry spokesperson Mao Ning warning that the 'abuse of force' by the U.S. risks opening a 'Pandora's box' of instability. China has urged a return to dialogue, criticizing what it termed the 'law of the jungle.' Meanwhile, Switzerland has offered to resume its historical role as a diplomatic intermediary, citing its past mandate from 1961 to 2015 as a protecting power for both nations.",
+        "For Secretary of State Marco Rubio, the crisis is a defining moment for both his tenure and his rumored 2028 political ambitions. As a son of Cuban exiles who has long advocated for regime change, Rubio now finds himself at the center of a volatile military and diplomatic theater. While he manages direct communications with Havana, he remains a key figure in the administration’s broader strategy to force political transformation on the Communist-run island."
+      ],
+      "comments": []
+    },
+    {
+      "id": "culture-horoscope-for-wednesday-december-30-2026-da4189",
+      "title": "Cosmic Forecast for December 30, 2026: Navigating a Day of Sharp Critiques and Mental Discipline",
+      "excerpt": "As the moon enters Libra, the Chicago Sun-Times reports a Wednesday defined by critical social interactions, potential financial shifts, and a call for heightened vigilance.",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "Chicago Sun-Times · US Live RSS",
+      "sourceUrl": "https://chicago.suntimes.com/horoscopes/2026/12/30/horoscopes-today-wednesday-december-30-2026",
+      "publishedAt": "2026-12-30T06:01:00.000Z",
+      "readTime": "2 min read",
+      "views": 7234,
+      "likes": 147,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/4081/4876809869_438b8660d0_b.jpg",
+      "caption": "Photo: matt44053 via flickr (BY-SA 2.0)",
+      "tags": [
+        "Astrology",
+        "Horoscope",
+        "Chicago Sun-Times",
+        "LeBron James"
+      ],
+      "takeaways": [
+        "A pervasive critical mood makes this a difficult day for interacting with authority figures.",
+        "Parents and travelers are advised to be cautious due to a mildly accident-prone celestial alignment.",
+        "Despite a pessimistic social outlook, the day is ideal for high-intensity mental work and detailed tasks.",
+        "NBA star LeBron James celebrates his birthday today, marking a year of spiritual growth and teaching."
+      ],
+      "quote": "While the day is clouded by a tendency toward fault-finding, the stars offer a rare window for disciplined intellectual labor and profound self-reflection.",
+      "body": [
+        "The astrological landscape for Wednesday, December 30, 2026, presents a complex mix of intellectual sharpness and social friction. According to reporting from the Chicago Sun-Times, the moon resides in Libra today, and notably, there are no celestial restrictions regarding shopping or major decision-making. However, the general atmosphere is described as critical and demanding, suggesting that individuals should proceed with caution in their interpersonal dealings.",
+        "For those navigating professional hierarchies, the Chicago Sun-Times warns that this is an unfavorable time to approach authority figures. A widespread tendency toward fault-finding may make it difficult to leave a positive impression. While Aries may find themselves at odds with superiors, they might conversely receive a sudden surprise from a partner or spouse. Meanwhile, Taurus is encouraged to sidestep controversial topics to avoid unnecessary negativity, though they may encounter an unexpected professional opportunity involving new technologies.",
+        "Safety and vigilance are paramount today, particularly for parents. The forecast indicates a mildly accident-prone environment for children, requiring Gemini guardians to maintain close supervision. This sign may also face a volatile social calendar, with invitations appearing or dissolving without warning, alongside burgeoning financial concerns. Leo faces similar physical risks and is advised to keep a low profile, especially as they navigate taxing issues in the sectors of publishing, law, medicine, and the media.",
+        "Communication hurdles will be a recurring theme throughout the day. Cancer may find productive dialogue with loved ones nearly impossible, yet they possess a sharp, detail-oriented mind that is best utilized by diving into work. Libra faces a similarly somber mood but can leverage their disciplined focus to complete heavy mental tasks that require high standards and rigorous effort. For Virgo, the day brings challenges to romantic pursuits and potential unpredictability regarding earnings or educational expenses for children.",
+        "The planetary alignment of Mercury in Scorpio, currently at odds with Saturn, contributes to a pessimistic outlook for some. Scorpio may find themselves inclined to see the darker side of situations, while Sagittarius might experience a fleeting sense of isolation or loneliness. The Chicago Sun-Times notes that these feelings are temporary and should not be taken to heart. Capricorn might also face disappointment through interactions with older friends who may offer criticism rather than the expected support.",
+        "The day also marks the birthday of basketball icon LeBron James, born in 1984. Those sharing this birth date are described as practical, resourceful, and possessing significant organizational talent. The upcoming year for these individuals is predicted to be a period of both learning and teaching. It is a recommended time for spiritual renewal and the exploration of personal philosophies that may bring a deeper sense of life's meaning and self-awareness."
+      ],
+      "comments": []
+    },
+    {
+      "id": "world-fidel-castro-s-daughter-living-in-exile-says-cuba-s-go-bc04d5",
+      "title": "Fidel Castro’s Daughter Calls for Regime Change Following U.S. Airstrikes on Cuba",
+      "excerpt": "In an exclusive interview, Alina Fernandez tells CBS News that the Cuban government must be 'pushed out' as it will never voluntarily relinquish power.",
+      "category": "World",
+      "author": "KK News World Desk",
+      "source": "CBS News · US Live RSS",
+      "sourceUrl": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+      "publishedAt": "2026-12-30T00:20:30.000Z",
+      "readTime": "2 min read",
+      "views": 6385,
+      "likes": 134,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Elina_Fernandez.JPG",
+      "caption": "Photo: Ed!(talk)(Hall of Fame) / via wikimedia (BY-SA 3.0)",
+      "tags": [
+        "Alina Fernandez",
+        "Cuba",
+        "Fidel Castro",
+        "U.S. Military Action"
+      ],
+      "takeaways": [
+        "Alina Fernandez believes Cuba is at its closest point to freedom since her father took power 67 years ago.",
+        "The exiled daughter of Fidel Castro argues that the Cuban people cannot overthrow the regime without external pressure.",
+        "U.S. airstrikes targeted Cuban weaponry that President Trump labeled a 'deadly threat,' despite later intelligence nuances.",
+        "Fernandez remains estranged from her family in Havana, including her 95-year-old uncle, former President Raúl Castro."
+      ],
+      "quote": "The Cuban government is not giving up willingly; they need to be pushed out, and the Cubans cannot do that by themselves.",
+      "body": [
+        "As the sun rose over Miami’s Little Havana on Monday, the streets filled with demonstrators reacting to the news of early-morning U.S. airstrikes on Cuba. Among those present was Alina Fernandez, the daughter of the late revolutionary leader Fidel Castro and a long-standing critic of the communist administration her father established.",
+        "In a broadcast exclusive with CBS News, Fernandez described a complex emotional state, citing a 'mix of gut-wrenching feelings and also hope.' She suggested that the current geopolitical friction represents the most significant opportunity for Cuban liberation in the 67 years since her father’s rise to power in 1959.",
+        "Fernandez, who has spent decades in Florida after fleeing the island, was blunt about the necessity of force. She told CBS News that the Havana government has no intention of yielding power through democratic means, noting that they refuse to hold free elections. In her view, the regime must be forcibly removed because the domestic population lacks the resources to do so alone.",
+        "Her personal history with the regime is one of dramatic defiance. In 1993, Fernandez escaped Cuba by posing as a tourist from Spain, utilizing a fake passport, heavy cosmetics, and a wig to evade detection. Since then, she has remained an outspoken voice against the economic deprivation and political repression of her homeland.",
+        "Despite her high-profile lineage, Fernandez maintains no contact with her relatives still in power, including her uncle, 95-year-old former President Raúl Castro. She dismissed the idea of dialogue with her family, telling CBS News that it is 'useless' to try and make them see the reality of the situation, comparing them to people who are willfully blind.",
+        "The military action that sparked the recent celebrations involved U.S. strikes against Cuban assets. President Trump justified the operation by claiming the targeted weapons posed a 'new and deadly threat' to American security. However, he later clarified that intelligence reports did not suggest a strike from Cuba was imminent.",
+        "The international response to the strikes has been sharply divided. While Little Havana celebrated, pro-regime demonstrations broke out within Cuba, and various groups staged worldwide protests against U.S. military intervention. Fernandez argued that many of these external critics fail to grasp the true depth of the suffering endured by those living on the island.",
+        "Concluding her interview with CBS News, Fernandez issued a sober warning regarding the durability of the current leadership. She cautioned that the Cuban government is a formidable entity that should not be underestimated, reiterating her belief that they will fight to maintain their grip on the nation until the very end."
+      ],
+      "comments": []
+    },
     {
       "id": "finance-elizabeth-holmes-pushes-to-vacate-fraud-conviction-a-34c282",
       "title": "Elizabeth Holmes Fights to Overturn Fraud Conviction Over Suppressed Data Claims",
@@ -135,6 +264,48 @@
       "comments": []
     },
     {
+      "id": "health-measles-surges-toward-10-000-us-cases-664232",
+      "title": "US Measles Infections Approach 10,000-Case Milestone Amid National Surge",
+      "excerpt": "Public health officials are monitoring a significant escalation in measles cases across the United States as the total number of infections nears a critical 10,000-case threshold.",
+      "category": "Health",
+      "author": "KK News Health Desk",
+      "source": "AP News · US Live RSS",
+      "sourceUrl": "https://apnews.com/article/measles-mmr-cdc-measles-elimination-d48665df8551fb851984aa677027004a",
+      "publishedAt": "2026-12-29T22:16:00.000Z",
+      "readTime": "2 min read",
+      "views": 2487,
+      "likes": 97,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/5040/5815109845_98d5b02354_b.jpg",
+      "caption": "Photo: DFID - UK Department for International Development via flickr (BY 2.0)",
+      "tags": [
+        "Measles Outbreak",
+        "Public Health",
+        "US News",
+        "Vaccination"
+      ],
+      "takeaways": [
+        "National measles cases are rapidly trending toward the 10,000 mark.",
+        "The surge highlights ongoing challenges in maintaining community-level immunity.",
+        "Health authorities are prioritizing containment and vaccination to slow the spread.",
+        "AP News reports the infection rate is showing a sharp and concerning upward trajectory."
+      ],
+      "quote": "The approach toward 10,000 cases represents a pivotal and concerning moment for the nation's public health landscape.",
+      "body": [
+        "The United States is currently facing a substantial rise in measles infections, with the total number of documented cases nationwide surging toward the 10,000 mark. This significant increase has prompted health authorities to intensify their monitoring efforts as they confront the complexities of a highly transmissible viral outbreak.",
+        "As reported by AP News, the current trajectory of the illness suggests a worrying momentum. The rapid accumulation of new cases underscores existing vulnerabilities in public health defenses and the persistent difficulty of maintaining high vaccination rates across diverse geographic regions.",
+        "Reaching the five-digit case threshold would mark a notable statistical milestone in the country’s recent medical history. Experts indicate that the spread of the virus typically manifests in localized clusters, which eventually coalesce to drive the broader national figures higher.",
+        "In response to the growing numbers, federal and local health departments are prioritizing mitigation strategies. These interventions include expanded diagnostic testing, targeted public awareness initiatives, and a renewed focus on the efficacy of the measles, mumps, and rubella (MMR) vaccine series.",
+        "As the 10,000-case milestone looms, data cited by AP News emphasizes that measles remains among the most contagious diseases known to modern medicine. The virus's ability to remain suspended in the air and survive on surfaces for extended periods makes containment exceptionally difficult once it reaches under-vaccinated communities.",
+        "The current situation serves as a rigorous test for the country's healthcare infrastructure. Officials remain on high alert, working to ensure that the current surge does not evolve into a protracted national crisis, while stressing that high immunization coverage remains the primary defense against the spread."
+      ],
+      "comments": []
+    },
+    {
       "id": "finance-musk-altman-among-ai-bosses-to-face-us-congress-as-d-6d1768",
       "title": "Elon Musk and Sam Altman to Face US Congress in High-Stakes AI Hearing",
       "excerpt": "Top artificial intelligence executives, including Elon Musk and Sam Altman, are slated to appear before US lawmakers as Democratic leaders push for regulatory guardrails.",
@@ -215,6 +386,92 @@
         "Law enforcement agencies have faced mounting questions regarding the exact sequence of events that led to the fatal use of force.",
         "Investigators are continuing to review evidence and gather statements to determine how the confrontation escalated to a shooting.",
         "Further updates from public safety officials are anticipated as the independent inquiry and internal reviews move forward."
+      ],
+      "comments": []
+    },
+    {
+      "id": "culture-nick-cannon-s-6-6-million-tax-lien-surfaces-amid-sta-bc43fe",
+      "title": "Nick Cannon Hit With $6.6 Million Federal Tax Lien Amid Mounting Costs of Supporting 12 Children",
+      "excerpt": "Public records reveal a massive IRS lien against Nick Cannon for unpaid taxes, surfacing just as the entertainer admits his $500,000 monthly family support costs are unsustainable.",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "Los Angeles Times · US Live RSS",
+      "sourceUrl": "https://www.latimes.com/entertainment-arts/tv/story/2026-12-29/nick-cannon-6-million-tax-lien-raising-the-cannons",
+      "publishedAt": "2026-12-29T22:02:24.000Z",
+      "readTime": "2 min read",
+      "views": 3390,
+      "likes": 102,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/4027/5157616174_054154267b_b.jpg",
+      "caption": "Photo: Castles, Capes & Clones via flickr (BY-ND 2.0)",
+      "tags": [
+        "Nick Cannon",
+        "IRS Tax Lien",
+        "Celebrity Finance",
+        "Raising the Cannons"
+      ],
+      "takeaways": [
+        "The IRS filed a $6,600,159 tax lien against Nick Cannon in Los Angeles County on April 30.",
+        "The debt stems from unpaid tax assessments covering the period between 2020 and 2024.",
+        "Cannon recently revealed he spends approximately $500,000 per month on his 12 children.",
+        "The financial strain follows the indictment of Cannon's former manager for allegedly embezzling $2 million."
+      ],
+      "quote": "This multi-million dollar tax debt highlights the growing tension between Cannon’s prolific career and the staggering overhead of his unconventional family structure.",
+      "body": [
+        "Fresh financial challenges have emerged for Nick Cannon, as the multi-hyphenate entertainer faces a massive multi-million dollar federal tax lien. According to public records reported by the Los Angeles Times, the Internal Revenue Service is seeking over $6.6 million in unpaid taxes from the 'Wild N’ Out' creator, adding a new layer of scrutiny to his already publicized personal finances.",
+        "The official filing, which was processed in Los Angeles County on April 30, lists a total debt of $6,600,159. This lien covers a four-year window of unpaid tax assessments ranging from 2020 to 2024. While the news was first brought to light by Page Six, representatives for the 46-year-old actor and host have yet to provide a public response to the Los Angeles Times regarding the matter.",
+        "This significant debt surfaces at a sensitive time for Cannon’s business operations. In May, the Department of Justice revealed charges against Frank Musoke, Cannon’s former account manager, for allegedly siphoning more than $2 million from the star. Musoke currently faces an indictment featuring three counts of tax evasion and five counts of wire fraud related to the alleged embezzlement scheme.",
+        "The timing of these financial revelations coincides with the launch of 'Raising the Cannons,' a Netflix reality series that provides an inside look at how the comedian manages his career alongside his responsibilities to 12 children from six different mothers. The show has reignited public fascination with the logistics and costs associated with his large family tree.",
+        "Cannon’s children include 15-year-old twins Moroccan and Monroe with his former wife, pop icon Mariah Carey. He also shares three children with Brittany Bell—Golden, 9, Rise, 4, and Powerful, 6—and three with Abby De La Rosa—twins Zion and Zillion, 5, and Beautiful, 4. His younger children include 4-year-olds Halo (with Alyssa Scott), Legendary (with Bre Tiesi), and Onyx (with LaNisha Cole). Cannon and Scott also shared a son, Zen, who tragically passed away at five months old in 2021.",
+        "The scale of Cannon's domestic expenses became a viral talking point last week during his appearance on 'Aspire With Emma Grede.' During the interview, he admitted that his monthly outgoings for family support once peaked at $1 million before settling into a still-massive $500,000 per month. Cannon noted that even his teenage son, Moroccan, has questioned the long-term sustainability of such high-level spending.",
+        "In addition to the financial pressure, Cannon expressed concerns regarding his legacy and estate planning in light of his ongoing battle with lupus. He acknowledged that the need to maintain his current rate of spending for the next two decades is driving his relentless work ethic, stating that he is constantly seeking new business ventures to ensure his family remains provided for."
+      ],
+      "comments": []
+    },
+    {
+      "id": "tech-google-removing-camera-coach-from-the-pixel-10-and-11-c-1c968b",
+      "title": "Google Set to Retire 'Camera Coach' Assistant for Pixel 10 and 11 Series in Early 2027",
+      "excerpt": "Google plans to phase out its 'Camera Coach' photography assistant for the upcoming Pixel 10 and Pixel 11 lineups, with a scheduled removal date set for January 2027.",
+      "category": "Tech",
+      "author": "KK News Tech Desk",
+      "source": "9to5Google · US Live RSS",
+      "sourceUrl": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
+      "publishedAt": "2026-12-29T22:00:00.000Z",
+      "readTime": "2 min read",
+      "views": 6400,
+      "likes": 140,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/6062/6029364927_9383dc268d_b.jpg",
+      "caption": "Photo: justusbluemer via flickr (BY 2.0)",
+      "tags": [
+        "Google Pixel",
+        "Pixel 10",
+        "Pixel 11",
+        "Smartphone Camera",
+        "Android News"
+      ],
+      "takeaways": [
+        "Google is ending support for the Camera Coach feature on its future flagship phones.",
+        "The removal is officially slated to take place in January 2027.",
+        "The change specifically impacts the hardware of the Pixel 10 and Pixel 11 generations.",
+        "The shift in software strategy was first identified in reporting by 9to5Google."
+      ],
+      "quote": "The planned sunsetting of Camera Coach suggests a significant pivot in Google's long-term vision for AI-assisted photography on its flagship mobile hardware.",
+      "body": [
+        "Tech giant Google is reportedly preparing to sunset its 'Camera Coach' functionality for its upcoming flagship devices, the Pixel 10 and Pixel 11. According to recent findings by 9to5Google, the feature is scheduled to be stripped from these specific models starting in January 2027.",
+        "The 'Camera Coach' utility, which was originally integrated into the Pixel ecosystem in 2025, was designed to provide real-time guidance to users to improve their photographic compositions. However, its tenure appears to be limited as Google moves toward a different software roadmap for its future hardware.",
+        "While the feature will remain available on supported devices for the time being, the January 2027 cutoff marks a definitive end-of-life date for the assistant on the next two generations of Pixel phones. This move highlights Google's evolving strategy regarding which software enhancements remain permanent fixtures in its mobile operating system.",
+        "Reporting from 9to5Google indicates that this decision specifically targets the Pixel 10 and Pixel 11 series. It remains unclear if a successor to the Camera Coach is in development or if Google believes the underlying AI has reached a point where active coaching is no longer necessary for the average user.",
+        "As the 2027 deadline approaches, users of the upcoming Pixel 10 and 11 can expect the Camera Coach to be a temporary companion. This planned removal serves as a reminder of the transient nature of software-based features in the rapidly advancing smartphone market.",
+        "The timeline provided suggests that while the Pixel 10 and 11 will launch with or receive the feature initially, they are the specific targets for this eventual software reduction. This targeted removal is a rare example of a specific end-date being established for a niche software tool years in advance."
       ],
       "comments": []
     },
@@ -645,6 +902,48 @@
         "The history between Yazdi and Brown is fraught with legal complexity. USA Today notes that the former couple's marriage lasted a mere four months, spanning from November 2023 to December 2023. Their separation was immediately followed by a high-profile legal dispute, in which Brown filed a lawsuit seeking to enforce a non-disclosure agreement (NDA) he claimed Yazdi had violated through her online presence.",
         "During those legal proceedings, Brown’s team pursued a temporary restraining order against Yazdi, asserting that her social media posts were calculated attempts to tarnish his professional reputation. Yazdi has consistently pushed back against these characterizations, framing her digital content as part of a personal journey toward recovery and a refusal to be silenced by restrictive legal contracts.",
         "As the news of the Brown-Scott divorce continues to circulate, Yazdi’s pointed remarks serve as a reminder of the unresolved tensions from Brown’s previous relationship. While the singer has not offered a public rebuttal to Yazdi’s latest comments, the timing of her 'karma' post has ensured that his past and present relationship struggles remain inextricably linked in the public eye."
+      ],
+      "comments": []
+    },
+    {
+      "id": "science-birds-of-a-different-feather-photo-of-the-day-for-de-d77dbe",
+      "title": "Avian Observer: Osprey Watches Over Artemis III Rocket During Kennedy Space Center Rollout",
+      "excerpt": "A striking new NASA photograph captures a local osprey resting in the grass as the massive Artemis III SLS rocket lumbers toward its destination at a snail's pace.",
+      "category": "Science",
+      "author": "KK News Science Desk",
+      "source": "Space · US Live RSS",
+      "sourceUrl": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
+      "publishedAt": "2026-12-29T14:47:07.000Z",
+      "readTime": "2 min read",
+      "views": 2530,
+      "likes": 69,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/65535/52492673149_f348f74bd9_b.jpg",
+      "caption": "Photo: aparlette via flickr (BY 2.0)",
+      "tags": [
+        "NASA",
+        "Artemis III",
+        "Wildlife",
+        "Kennedy Space Center"
+      ],
+      "takeaways": [
+        "NASA photographer Brandon Hancock captured a rare juxtaposition of a resting osprey and the Artemis III SLS rocket.",
+        "The 'short stack' rocket moved via a crawler transporter at a maximum speed of just one mile per hour.",
+        "Kennedy Space Center resides within the Merritt Island National Wildlife Refuge, home to eagles, boars, and alligators.",
+        "The image continues a long-standing tradition of documenting the intersection of Florida's nature and space technology."
+      ],
+      "quote": "The serene presence of an osprey against the backdrop of humanity's lunar ambitions illustrates the unique harmony between the Space Coast's high-tech missions and its wild inhabitants.",
+      "body": [
+        "In a poignant display of the coexistence between cutting-edge aerospace engineering and the natural world, NASA photographer Brandon Hancock recently captured a unique moment at the Kennedy Space Center. The image features a small brown and white osprey perched calmly in the coastal grass, seemingly unfazed as the Artemis III Space Launch System (SLS) 'short stack' rocket dominates the horizon behind it.",
+        "According to reporting from Space, the massive rocket was being relocated via the agency's iconic crawler transporter. While the machinery required to move such a colossal structure is incredibly loud, its movement is anything but fast. Reaching a maximum speed of only one mile per hour, the lumbering pace of the crawler and its mobile launch platform likely rendered it a low-priority concern for the predatory bird.",
+        "This visual contrast is a frequent occurrence at the Florida launch site, which is uniquely situated within the borders of the Merritt Island National Wildlife Refuge. The facility serves as a dual-purpose landscape where the quest for the stars meets a protected sanctuary for indigenous species. Ospreys are a common sight in the area, sharing the grounds with American bald eagles, wild boars, and the region's famous alligators.",
+        "Space notes that the tradition of photographing the nation's space hardware alongside local fauna is a storied practice in the industry. These images serve as a recurring reminder that even as NASA pushes the boundaries of human exploration, the missions begin in a place where nature remains firmly rooted.",
+        "The significance of these moments is often highlighted by space historians like Robert Pearlman, who has spent decades documenting the intersection of spaceflight and culture. As the editor of collectSPACE.com and a recognized authority in the field, Pearlman has frequently explored how the environment of the Space Coast shapes the narrative of American exploration.",
+        "As NASA prepares for the next phase of the Artemis program, these quiet moments on the ground offer a brief pause to appreciate the environment from which these missions depart. The osprey, a silent witness to the slow-motion rollout, represents the enduring spirit of the Florida wilderness that continues to thrive in the shadow of the world's most powerful rockets."
       ],
       "comments": []
     },
@@ -1621,188 +1920,6 @@
         "Designed to illustrate the fluid dynamics and extreme viscosity of pitch—a derivative of tar—the long-term project operates on the principle that substances appearing entirely solid at room temperature can, over vast stretches of time, exhibit liquid properties.",
         "Throughout its century-long existence, the experiment has required immense patience from its custodians, as the notoriously slow-moving droplets take years to finally detach from the funnel.",
         "As it enters its second century, the Queensland project remains a potent symbol of persistence in scientific inquiry, reminding observers that some of nature's most intriguing processes demand decades of uninterrupted attention."
-      ],
-      "comments": []
-    },
-    {
-      "id": "tech-galaxy-s27-ultra-leak-names-five-colors-and-hints-at-a--935e3e",
-      "title": "Samsung Galaxy S27 Ultra Leak Points to February Debut with Five Distinct Color Options",
-      "excerpt": "New reporting indicates that Samsung's upcoming Galaxy S27 Ultra will arrive in early 2027, featuring a diverse five-color palette and a dedicated Unpacked event.",
-      "category": "Tech",
-      "author": "KK News Tech Desk",
-      "source": "Android Authority · US Live RSS",
-      "sourceUrl": "https://www.androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015/",
-      "publishedAt": "2026-12-28T04:41:00.000Z",
-      "readTime": "2 min read",
-      "views": 5032,
-      "likes": 58,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
-      "imageSourceType": "openverse",
-      "layout": "standard",
-      "image": "https://live.staticflickr.com/1453/25985767896_dc461b9f8d_b.jpg",
-      "caption": "Photo: Andri Koolme via flickr (BY 2.0)",
-      "tags": [
-        "Samsung",
-        "Galaxy S27 Ultra",
-        "Smartphone Leaks",
-        "Android Authority"
-      ],
-      "takeaways": [
-        "The Galaxy S27 Ultra is rumored to be available in five different color finishes at launch.",
-        "Samsung is reportedly planning to host its next major Unpacked event in February.",
-        "The early details regarding the flagship's aesthetic and timing were first highlighted by Android Authority.",
-        "This leak suggests a consistent release cycle for Samsung’s premier non-folding smartphone line."
-      ],
-      "quote": "The early emergence of Galaxy S27 Ultra details suggests Samsung is prioritizing a diverse aesthetic to maintain its lead in the premium smartphone market.",
-      "body": [
-        "Samsung’s strategic roadmap for its premier mobile hardware is beginning to take shape, with new leaks offering a preliminary look at the anticipated Galaxy S27 Ultra. According to a report by Android Authority, the technology giant is preparing to introduce its next-generation powerhouse in five unique color options, signaling a commitment to providing broad aesthetic variety for its most demanding users.",
-        "In addition to the visual details, the leak provides a specific timeline for the device’s official introduction. Samsung is reportedly targeting a February window for its signature Unpacked event. This timing aligns with the company's established tradition of launching its S-series flagships early in the year to capture market momentum.",
-        "While the specific marketing names for the five finishes have yet to be confirmed, the move to offer a wider palette suggests that Samsung is looking to differentiate the Ultra model through both hardware capability and personal style. These finishes are expected to complement the high-end materials that have become a hallmark of the Ultra brand.",
-        "The February launch schedule indicates that Samsung intends to remain on its standard development cycle, ensuring that the S27 Ultra arrives as a direct competitor to other early-year flagship releases. By securing a February date, the company continues to dominate the tech conversation during the first quarter of the year.",
-        "As the S27 Ultra represents the pinnacle of Samsung's traditional smartphone technology, these early insights into color and timing are vital for consumers planning their next upgrade. The report from Android Authority underscores a strategy that blends cutting-edge performance with a sophisticated design language intended to stand out in a saturated market.",
-        "With the Unpacked event likely just months away, further details regarding the S27 Ultra’s internal specifications and camera technology are expected to surface, though the current focus remains on the device's external identity and its imminent arrival on the global stage."
-      ],
-      "comments": []
-    },
-    {
-      "id": "health-common-medications-could-quietly-trigger-a-stroke-cau-4aa1a1",
-      "title": "Common Meds Linked to Stroke-Causing Heart Condition in Major Study",
-      "excerpt": "A vast new study from Taiwan involving over 10.5 million adults links long-term use of widespread anticholinergic drugs to an elevated risk of atrial fibrillation, according to Yahoo Health.",
-      "category": "Health",
-      "author": "KK News Health Desk",
-      "source": "Yahoo Health · US Live RSS",
-      "sourceUrl": "https://health.yahoo.com/conditions/cardiovascular/atrial-fibrillation/articles/common-medications-could-quietly-trigger-171010574.html",
-      "publishedAt": "2026-12-27T17:10:10.000Z",
-      "readTime": "3 min read",
-      "views": 3508,
-      "likes": 155,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
-      "imageSourceType": "wikimedia-open",
-      "layout": "standard",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Stethoscope-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "caption": "Photo: this version: Sonarpulse . origenal: Huji via Wikimedia Commons (Public domain)",
-      "tags": [
-        "Health",
-        "Atrial Fibrillation",
-        "Cardiology",
-        "Pharmaceuticals"
-      ],
-      "takeaways": [
-        "Over 10.5 million adults aged 40 and older were tracked for an average of about eight years.",
-        "Individuals with very high long-term use of anticholinergic drugs faced a 65% higher risk of atrial fibrillation.",
-        "Experts emphasize the study shows an association, not definitive direct causation.",
-        "Patients are strongly advised not to stop taking prescribed medications abruptly without consulting a doctor."
-      ],
-      "quote": "The concern is mainly heavy, cumulative use, not an occasional allergy pill.",
-      "body": [
-        "Extended and heavy consumption of various widely available pharmaceutical products might be connected to an elevated probability of developing irregular heart rhythms, according to recent findings highlighted by Yahoo Health.",
-        "Published in the Canadian Medical Association Journal, the research followed a cohort exceeding 10.5 million individuals aged 40 and older across a mean duration of roughly eight years.",
-        "The investigation centered specifically on medications possessing anticholinergic properties, which are frequently prescribed to manage allergies, motion sickness, overactive bladders, asthma, depression, and Parkinson's disease.",
-        "When measured against participants exhibiting minimal exposure, individuals categorized with medium, high, and very high cumulative long-term utilization experienced respective risk increases of 6%, 23%, and 65% for developing atrial fibrillation.",
-        "Investigators based in Taiwan noted that the modest 6% rise remained statistically insignificant for major alarm, unlike the pronounced escalations observed among heavy long-term consumers.",
-        "Furthermore, female participants within the highest usage tier demonstrated a marginally elevated risk compared to their male counterparts, though authors underscored that further investigation is essential to pinpoint the underlying mechanisms.",
-        "Medical professionals warn that failing to address this cardiac irregularity can trigger severe health complications.",
-        "Co-author Dr. Sheng-Feng Sung emphasized in a media release that atrial fibrillation extends far beyond a simple erratic heartbeat, noting it permits blood to accumulate inside the chambers and generate clots that can migrate to the brain and provoke debilitating or fatal strokes.",
-        "Dr. Antony Chu, a cardiac electrophysiologist and clinical assistant professor at Brown University who remained independent of the research, told Fox News Digital that the data presents legitimate concerns while clarifying it does not establish definitive causation.",
-        "Chu explained that these pharmaceutical agents inhibit acetylcholine, the neurotransmitter utilized by the vagus nerve to decelerate heart rates, potentially accelerating the pulse and disrupting equilibrium between physiological accelerators and brakes.",
-        "Nevertheless, Chu cautioned that the biological pathways remain ambiguous, noting that vagal activity can independently provoke atrial fibrillation, meaning suppression could produce mixed effects while underlying health conditions might also influence the association.",
-        "Both Sung and Chu cautioned patients against panicking or unilaterally halting their pharmaceutical regimens.",
-        "Chu stressed the danger of unprescribed cessation, noting that abruptly quitting certain treatments can induce physiological harm while reassuring the public that risks stem predominantly from heavy, cumulative reliance rather than sporadic usage.",
-        "As a precaution, Chu recommended that individuals compile comprehensive records of all substances consumed—including over-the-counter allergy treatments and sleep aids—for review by physicians or pharmacists who can evaluate potential dosage reductions or alternative therapies.",
-        "Medical experts additionally encouraged the public to monitor for warning indicators such as rapid or erratic pulses, persistent fatigue, or unexplained shortness of breath.",
-        "Anyone encountering acute warning signs including chest pain, syncope, or traditional stroke manifestations like facial drooping or speech difficulties must immediately contact emergency services.",
-        "Study authors repeatedly emphasized that the observed outcomes reflect correlations rather than direct proof of pharmaceutical induction.",
-        "Chu further highlighted that heavy users tended to be older and presented with poorer baseline health alongside undergoing nearly five times as many cardiac evaluations, increasing opportunities for diagnostic detection.",
-        "Additionally, researchers cautioned that patterns derived from Taiwan's healthcare infrastructure might not directly translate to international populations governed by distinct prescribing protocols."
-      ],
-      "comments": []
-    },
-    {
-      "id": "science-ai-helps-discover-possible-dwarf-planet-ushering-in--10ed21",
-      "title": "AI-Driven Breakthrough: Doctoral Student Discovers New Dwarf Planet Candidate Using Claude",
-      "excerpt": "Astrophysics researcher Nolan Koblischke leveraged Anthropic's AI to uncover a celestial body beyond Neptune, marking a pivotal shift in how scientists scour the cosmos for hidden worlds.",
-      "category": "Science",
-      "author": "KK News Science Desk",
-      "source": "CNN · US Live RSS",
-      "sourceUrl": "https://www.cnn.com/2026/12/24/science/ai-astronomy-dwarf-planet-discovery",
-      "publishedAt": "2026-12-24T15:00:20.000Z",
-      "readTime": "3 min read",
-      "views": 2998,
-      "likes": 190,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
-      "imageSourceType": "openverse",
-      "layout": "standard",
-      "image": "https://live.staticflickr.com/4699/26415521908_f8fe8a8f8b_b.jpg",
-      "caption": "Photo: NASAKennedy via nasa (BY-SA 2.0)",
-      "tags": [
-        "Astronomy",
-        "Artificial Intelligence",
-        "Space Exploration",
-        "Dwarf Planets"
-      ],
-      "takeaways": [
-        "University of Toronto student Nolan Koblischke discovered dwarf planet candidate 2010 WD81 while using the Claude AI model.",
-        "The newly identified object is estimated to be approximately one-third the size of Pluto and resides in the outer solar system.",
-        "Renowned astronomer Mike Brown suggests that AI-assisted methods will become the standard for all future planetary discoveries.",
-        "Parallel research from MIT independently confirmed the object's existence using different AI-integrated analytical techniques."
-      ],
-      "quote": "The transition to AI-assisted astronomy represents a liberation for researchers, moving the focus from tedious data processing to high-level scientific interpretation.",
-      "body": [
-        "When Nolan Koblischke, an astrophysics doctoral student at the University of Toronto, prompted Anthropic’s Claude AI to search for the elusive 'Planet Nine,' he wasn't expecting an immediate breakthrough. As reported by CNN, the experiment yielded results within hours. While the AI did not locate the hypothetical ninth planet, it successfully identified a previously overlooked dwarf planet candidate after five hours of autonomous computation and self-generated coding.",
-        "Koblischke, who typically focuses on galaxy research, expressed initial disbelief when the AI highlighted a significantly bright object in astronomical archives. Upon closer inspection, he realized the model had pinpointed a body roughly one-third the size of Pluto. The discovery, made in November, has since been submitted to the International Astronomical Union’s Minor Planet Center, receiving the provisional designation 2010 WD81.",
-        "The AI model, Claude Fable 5.2, achieved this by scanning publicly available data from NASA’s Transiting Exoplanet Survey Satellite (TESS). Although TESS is primarily designed to hunt for planets orbiting other stars, the AI successfully sifted through the noise to find a solar system object. Researchers later confirmed the find by tracing the object back through telescope imagery dating as far back as 2010, proving it had been hiding in plain sight for over a decade.",
-        "This discovery highlights a growing trend in the field where AI agents are capable of wading through massive data archives at speeds impossible for human researchers or traditional software. According to CNN, the find is likely the 21st largest among the solar system’s known dwarf planet candidates. Currently, only five dwarf planets—Ceres, Pluto, Haumea, Makemake, and Eris—are officially recognized, with no new additions to that list since 2008.",
-        "Caltech professor Mike Brown, famously known as the 'Pluto killer' for his role in reclassifying the solar system, told CNN that AI is fundamentally changing his workflow. Brown maintains a list of 1,517 potential dwarf planet candidates, ranging from Pluto’s 2,375-kilometer diameter down to objects just 200 kilometers wide. He noted that tasks which previously took years to refine can now be executed with a few keystrokes, allowing astronomers to spend more time understanding the universe rather than writing search code.",
-        "The validity of Koblischke’s find was bolstered by a separate team at the Massachusetts Institute of Technology. Led by postdoctoral researcher Te Han, the MIT group independently identified 2010 WD81 among 11 new objects orbiting beyond Neptune. While the MIT team used AI as a tool to assist their analysis rather than letting the model lead the search, Han emphasized that AI has drastically reduced the time required for literature reviews and data processing.",
-        "As AI tools continue to evolve, the scientific community anticipates a surge in discoveries within the Kuiper Belt and beyond. The ability of models to synthesize vast amounts of information—turning months of reading and coding into an hour of computation—suggests that the next era of astronomy will be defined by the partnership between human curiosity and machine efficiency."
-      ],
-      "comments": []
-    },
-    {
-      "id": "health-the-cdc-says-it-will-reverse-the-spread-of-measles-he-4d8700",
-      "title": "CDC Unveils Strategic Roadmap to Eradicate Resurgent Measles Outbreaks Across the U.S.",
-      "excerpt": "Federal health officials are launching a multi-pronged initiative to bolster vaccination rates and modernize public health responses as measles cases reach concerning levels.",
-      "category": "Health",
-      "author": "KK News Health Desk",
-      "source": "The Washington Post · US Live RSS",
-      "sourceUrl": "https://www.washingtonpost.com/health/2026/12/22/cdc-outlines-strategic-plan-reverse-spread-measles/",
-      "publishedAt": "2026-12-22T16:19:24.000Z",
-      "readTime": "2 min read",
-      "views": 7458,
-      "likes": 137,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
-      "imageSourceType": "openverse",
-      "layout": "standard",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/CDC_HDR_I.jpg",
-      "caption": "Photo: Nrbelex at nl.en.wikipedia via wikimedia (BY-SA 2.5)",
-      "tags": [
-        "CDC",
-        "Measles",
-        "Public Health",
-        "Vaccination"
-      ],
-      "takeaways": [
-        "The CDC's new strategy focuses on reversing the recent uptick in domestic measles transmissions.",
-        "Public health officials aim to restore the 95% vaccination threshold necessary for community immunity.",
-        "The plan involves localized interventions in high-risk communities and improved data tracking.",
-        "Measles remains a significant threat despite being declared eliminated in the United States over two decades ago."
-      ],
-      "quote": "This proactive federal pivot represents a critical attempt to safeguard public health against a preventable disease that has found new life in pockets of low immunization.",
-      "body": [
-        "In a decisive move to reclaim the nation’s status as a leader in preventable disease control, the Centers for Disease Control and Prevention (CDC) has detailed a comprehensive new framework designed to halt the domestic spread of measles. This initiative, as reported by The Washington Post, comes as the agency grapples with a series of outbreaks that threaten to undermine decades of progress in pediatric health.",
-        "The strategy is primarily focused on reinforcing the 'herd immunity' firewall, which requires at least a 95% vaccination rate among school-aged children. According to the reporting, recent years have seen a dip in these figures, creating vulnerable clusters where the highly contagious virus can easily take root. The CDC’s plan seeks to bridge these gaps through targeted outreach and by simplifying access to the MMR (measles, mumps, and rubella) vaccine.",
-        "A significant pillar of the CDC’s approach involves modernizing the way public health data is collected and shared. By enhancing real-time surveillance, officials hope to identify emerging hotspots before they evolve into full-scale crises. The Washington Post notes that this technological upgrade is intended to provide local health departments with the tools needed for rapid-response contact tracing and containment.",
-        "Beyond logistics, the agency is tackling the complex issue of vaccine hesitancy. The new roadmap emphasizes the importance of culturally sensitive communication, partnering with trusted local leaders and healthcare providers to address parental concerns. This shift acknowledges that top-down mandates often face resistance and that building community trust is essential for long-term success.",
-        "The urgency of this federal response is underscored by the history of the disease in America. While measles was officially declared eliminated in the U.S. in 2000, international travel and declining local immunization rates have led to a resurgence. The CDC’s current objective is not just to manage individual cases but to restore the robust immunity levels that once made domestic transmission a rarity.",
-        "As part of the broader rollout, federal health experts are also looking to strengthen the infrastructure of the Vaccines for Children program. By ensuring that financial barriers do not prevent families from accessing preventative care, the CDC aims to protect the most at-risk populations. The success of this ambitious plan will ultimately depend on the coordination between federal oversight and local execution."
       ],
       "comments": []
     }
