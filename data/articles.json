@@ -1,9 +1,97 @@
 {
-  "updatedAt": "2026-12-29T22:49:24.948Z",
+  "updatedAt": "2026-12-30T03:03:55.962Z",
   "feedRegion": "US (en-US)",
   "aiMode": "gemini",
-  "totalLiveArticles": 36,
+  "totalLiveArticles": 42,
   "articles": [
+    {
+      "id": "finance-elizabeth-holmes-pushes-to-vacate-fraud-conviction-a-34c282",
+      "title": "Elizabeth Holmes Fights to Overturn Fraud Conviction Over Suppressed Data Claims",
+      "excerpt": "Federal prosecutors and defense attorneys clashed in a California courtroom as Theranos founder Elizabeth Holmes pushes to vacate her 2022 fraud conviction.",
+      "category": "Finance",
+      "author": "KK News Finance Desk",
+      "source": "CBS News · US Live RSS",
+      "sourceUrl": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
+      "publishedAt": "2026-12-29T23:43:04.000Z",
+      "readTime": "3 min read",
+      "views": 6292,
+      "likes": 138,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/2947/15481000942_8da6bf3bc8_b.jpg",
+      "caption": "Photo: CommerceGov via flickr (BY-ND 2.0)",
+      "tags": [
+        "Elizabeth Holmes",
+        "Theranos",
+        "Fraud Conviction",
+        "Legal News"
+      ],
+      "takeaways": [
+        "Federal prosecutors argue Elizabeth Holmes' latest attempt to vacate her fraud conviction is untimely and merely relitigates her original trial.",
+        "Holmes' legal team claims newly obtained access to 18 terabytes of Theranos data proves their blood-testing technology could produce accurate results.",
+        "U.S. District Judge Edward J. Davila made no rulings during Tuesday's status conference and set another hearing for Feb. 9.",
+        "Former Theranos president Ramesh 'Sunny' Balwani may also seek to join or mirror Holmes' motion, potentially delaying future proceedings."
+      ],
+      "quote": "The courtroom battle underscores ongoing legal disputes over massive troves of newly uncovered laboratory data and government suppression claims.",
+      "body": [
+        "The ongoing legal saga surrounding disgraced Silicon Valley entrepreneur Elizabeth Holmes returned to a California courtroom on Tuesday, where federal prosecutors forcefully urged a judge to reject her latest bid to overturn her fraud conviction, according to reporting by CBS News.",
+        "U.S. District Judge Edward J. Davila refrained from issuing any rulings during the brief status conference. Holmes, who is currently serving an approximately 11-year prison sentence in Texas following her 2022 conviction for duping investors with false claims regarding her blood-testing startup, was not present in the courtroom. However, her partner, Billy Evans, was spotted in the gallery carrying a black T-shirt bearing the slogan 'Free Elizabeth Holmes.'",
+        "In fresh court filings submitted this month, Holmes' defense attorneys asserted they secured access to 28 million files comprising nearly 18 terabytes of Theranos laboratory data. They maintain that these documents demonstrate the company's proprietary blood-testing equipment was indeed capable of generating accurate results. Furthermore, the defense contends that this crucial information was successfully preserved by an outside entity, challenging earlier government assertions that vital records had been permanently lost or destroyed.",
+        "Meanwhile, Ramesh 'Sunny' Balwani, the former president of Theranos who was convicted in a separate trial and sentenced to nearly 13 years behind bars, might soon enter the fray. Balwani's legal counsel indicated during Tuesday's proceedings that he could either join Holmes' motion or file a parallel challenge, a move that would likely extend the timeline of upcoming legal arguments.",
+        "Tuesday's session served as an early indicator of the arguments federal authorities plan to deploy should Judge Davila permit the challenge to move forward. Assistant U.S. Attorney Kelly Volkar maintained in court that Holmes' accusations represent a recycled version of previous arguments, emphasizing to the bench that both defendants were definitively convicted at trial.",
+        "Daniel Fetterman, representing Holmes, countered that the government had infringed upon his client's due process rights during her trial held roughly a half-decade ago, pushing for an expedited schedule for a formal evidentiary hearing. Fetterman noted that the defense team only gained access to the 18 terabytes of data last January, arguing the files directly undermine core government assertions about Theranos' technology while expressing concern over the preservation of files held by a firm named Fortress.",
+        "Volkar pushed back against the defense's timeline, arguing that Holmes' lawyers should have uncovered the information much earlier and reiterating that the disgraced founder is attempting to relitigate issues settled during the late 2021 and early 2022 trial. Following the proceedings, Billy Evans told reporters outside the courthouse that he viewed Judge Davila's measured approach as a positive indicator, arguing that authorities cannot accuse Holmes of misrepresenting her inventions while simultaneously claiming the data required to verify their accuracy was destroyed.",
+        "Holmes established Theranos in 2003 at the age of 19 after dropping out of Stanford University, promising to completely revolutionize diagnostic medicine with a miniature device capable of scanning for hundreds of illnesses using only a few drops of capillary blood from a finger prick. At its peak in 2014, the startup achieved a staggering valuation of $9 billion before its dramatic collapse. Previous appeals by Holmes to challenge her conviction have proved unsuccessful, including a ruling last year by a federal appeals court in San Francisco finding no reversible legal errors during her investor fraud trial."
+      ],
+      "comments": []
+    },
+    {
+      "id": "culture-law-roach-reveals-shockingly-low-amount-zendaya-pays-55ffed",
+      "title": "Law Roach Reveals the Surprising Amount Zendaya Pays Him for Looks",
+      "excerpt": "Celebrity stylist Law Roach opened up about his long-standing partnership with Zendaya, revealing why he has not sent her an invoice in a decade.",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "E! News · US Live RSS",
+      "sourceUrl": "https://www.eonline.com/news/1439164/zendaya-paid-law-roach-s350-per-red-carpet-look-since-2011-now-pays-zero",
+      "publishedAt": "2026-12-29T23:25:00.000Z",
+      "readTime": "2 min read",
+      "views": 4274,
+      "likes": 195,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/7063/6957801651_2af76554a5_b.jpg",
+      "caption": "Photo: 'it was 3 a.m.' via flickr (BY 2.0)",
+      "tags": [
+        "Law Roach",
+        "Zendaya",
+        "Fashion",
+        "Red Carpet"
+      ],
+      "takeaways": [
+        "Law Roach started styling Zendaya in 2011 for an initial rate of $350 per look.",
+        "The stylist revealed he has not invoiced the actress in roughly eight to ten years.",
+        "Zendaya has consistently ensured Roach's financial, emotional, and spiritual well-being.",
+        "Lucrative joint brand partnerships make charging for individual red carpet appearances unnecessary."
+      ],
+      "quote": "Zendaya and Law Roach's decade-long collaboration proves that a true creative partnership goes far beyond traditional Hollywood invoicing.",
+      "body": [
+        "According to E! News, when it comes to high-profile clients who deliver massive professional returns, Zendaya remains the ultimate muse for celebrity stylist Law Roach.",
+        "Despite crafting headline-dominating red carpet ensembles for the Dune star across major press tours—ranging from blockbuster Marvel films to science-fiction epics—Roach maintains a financial arrangement with her that defies standard industry practices.",
+        "Appearing on Complex's 360 podcast on Dec. 29, Roach recounted that when their professional relationship began in 2011, his fee was fixed at $350 per look. Remarkably, he never increased that rate as her career skyrocketed, consistently invoicing her the exact same nominal amount.",
+        "However, the 48-year-old fashion architect clarified that money exchange is no longer part of their dynamic, noting that the actress has likely not received an actual invoice from him in nearly a decade.",
+        "Explaining the unconventional financial arrangement, the RuPaul's Drag Race judge emphasized that Zendaya has always been genuinely invested in his personal career growth and long-term success.",
+        "The Project Runway star credited the 30-year-old actress with opening major doors within the fashion industry, leading to lucrative collaborative partnerships with top-tier luxury labels like Louis Vuitton and athletic brand On.",
+        "Because those shared corporate ventures generate substantial revenue, Roach considers billing her for individual red carpet appearances entirely redundant. He praised her dedicated efforts to ensure he is continuously looked after financially, emotionally, and spiritually, questioning why he would ever demand standard payment under those conditions.",
+        "Looking ahead, Roach expressed great excitement for continuing their authentic alliance through 2027, highlighting an upcoming press tour for Shrek, which happens to be one of the cinematic favorites of the multi-hyphenate star."
+      ],
+      "comments": []
+    },
     {
       "id": "world-live-updates-us-faces-criticism-at-un-over-cuba-strike-bef9b6",
       "title": "US Faces Heavy Criticism at UN Security Council Over Strike on Cuba",
@@ -304,6 +392,47 @@
       "comments": []
     },
     {
+      "id": "tech-wooting-announces-100he-full-size-gaming-keyboard-comin-92d571",
+      "title": "Wooting Reveals 100HE Full-Size Gaming Keyboard Slated for 2027",
+      "excerpt": "Wooting has announced plans for the 100HE full-size gaming keyboard, signaling a return to traditional layouts following the 80HE and updated 60HE V2.",
+      "category": "Tech",
+      "author": "KK News Tech Desk",
+      "source": "TechPowerUp · US Live RSS",
+      "sourceUrl": "https://www.techpowerup.com/356221/wooting-announces-100he-full-size-gaming-keyboard-coming-in-2027",
+      "publishedAt": "2026-12-29T17:22:12.000Z",
+      "readTime": "2 min read",
+      "views": 1486,
+      "likes": 178,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/4828/31006251357_5508f788f3_b.jpg",
+      "caption": "Photo: Nebulant via flickr (BY 2.0)",
+      "tags": [
+        "Wooting",
+        "Gaming Keyboard",
+        "Hardware",
+        "TechPowerUp"
+      ],
+      "takeaways": [
+        "Wooting announced the upcoming 100HE full-size gaming keyboard across social media channels.",
+        "The release is scheduled for 2027, according to the announcement reported by TechPowerUp.",
+        "This move follows Wooting's recent focus on smaller form factors like the 60HE and the 80HE.",
+        "The brand previously revisited its 60HE layout with a V2 version before this full-size announcement."
+      ],
+      "quote": "Wooting's announcement of the 100HE highlights the company's expanding hardware roadmap as it caters to fans of full-sized mechanical keyboards.",
+      "body": [
+        "TechPowerUp reports that Wooting is expanding its peripheral lineup once again, officially announcing the upcoming 100HE full-size gaming keyboard via social media and community updates.",
+        "The introduction of the 80HE in 2024 represented a significant shift back toward larger form factors for the manufacturer, which had spent considerable time prioritizing the compact 60HE layout.",
+        "Following that expansion, the company continued to refine its hardware offerings by introducing a V2 update for the popular 60HE model.",
+        "Now, the brand is pushing even further into traditional layouts with the planned 100HE, which is officially scheduled to launch in 2027.",
+        "Further details regarding the technical specifications, switch variants, and pricing for the 100HE have not yet been fully disclosed by the manufacturer."
+      ],
+      "comments": []
+    },
+    {
       "id": "finance-elizabeth-holmes-lawyers-ask-judge-to-throw-out-frau-97dc81",
       "title": "Elizabeth Holmes Legal Team Petitions Judge to Toss Fraud Conviction",
       "excerpt": "Attorneys representing Theranos founder Elizabeth Holmes have formally requested a federal judge to overturn her landmark criminal fraud conviction.",
@@ -516,6 +645,48 @@
         "The history between Yazdi and Brown is fraught with legal complexity. USA Today notes that the former couple's marriage lasted a mere four months, spanning from November 2023 to December 2023. Their separation was immediately followed by a high-profile legal dispute, in which Brown filed a lawsuit seeking to enforce a non-disclosure agreement (NDA) he claimed Yazdi had violated through her online presence.",
         "During those legal proceedings, Brown’s team pursued a temporary restraining order against Yazdi, asserting that her social media posts were calculated attempts to tarnish his professional reputation. Yazdi has consistently pushed back against these characterizations, framing her digital content as part of a personal journey toward recovery and a refusal to be silenced by restrictive legal contracts.",
         "As the news of the Brown-Scott divorce continues to circulate, Yazdi’s pointed remarks serve as a reminder of the unresolved tensions from Brown’s previous relationship. While the singer has not offered a public rebuttal to Yazdi’s latest comments, the timing of her 'karma' post has ensured that his past and present relationship struggles remain inextricably linked in the public eye."
+      ],
+      "comments": []
+    },
+    {
+      "id": "tech-a-new-app-tries-to-redefine-your-relationship-with-phon-07de20",
+      "title": "Catch App Seeks to Eliminate Phone Call Anxiety and Revive Real Talks",
+      "excerpt": "A fresh dialer application developed by a Clicks cofounder helps users signal availability to close contacts, aiming to make phone conversations frictionless again.",
+      "category": "Tech",
+      "author": "KK News Tech Desk",
+      "source": "The Verge · US Live RSS",
+      "sourceUrl": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "readTime": "2 min read",
+      "views": 4364,
+      "likes": 119,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/HK_Kln_Tong_HKPC_Building_%E4%B8%AD%E5%B0%8F%E4%BC%81%E4%B8%80%E7%AB%99%E9%80%9A_SME_One_centre_exhibits_smartphones_application_Mar-2014_Samsung_n_Nokia_n_Blackberry_PCCW_HKT.JPG",
+      "caption": "Photo: Orangcertmeoasi via wikimedia (BY-SA 3.0)",
+      "tags": [
+        "Tech",
+        "Mobile Apps",
+        "Telecommunications",
+        "Startups"
+      ],
+      "takeaways": [
+        "Catch is a new mobile dialer app available in beta for both iOS and Android platforms.",
+        "The application lets users broadcast when they are free to talk, such as during a walk or a drive.",
+        "Features include manual or automatic status updates, group calling, and mutual catch-up requests.",
+        "Cofounder Kevin Michaluk stresses that the core features of the free app will remain free."
+      ],
+      "quote": "By signaling availability and removing the guesswork of interruptions, Catch aims to turn downtime into meaningful spoken conversations rather than endless screen scrolling.",
+      "body": [
+        "According to reporting by The Verge, a new mobile application called Catch is setting out to address a very modern dilemma: the widespread reluctance to make traditional phone calls. Developed by one of the cofounders of Clicks, the application functions as a dialer designed to help users carve out time to genuinely connect with the important people in their lives.",
+        "The core premise revolves around identifying small pockets of daily downtime, such as a commute or a stroll, when a user might welcome a conversation. By utilizing the app, individuals can signal their openness to voice communication to a curated group of contacts. Similar to a modern spin on an old-school AOL Instant Messenger away message, users can attach brief context notes—like being on a long drive or taking a quick walk—so friends and family know it is a good moment to ring.",
+        "Availability can be toggled manually or automated using the user's personal calendar and daily activity patterns. Beyond simple status updates, the software boasts a robust feature set that includes group calling functionality, the ability to request a catch-up session with specific contacts, and a smart automation that triggers a call instantly when two mutual parties become available at the same time.",
+        "The ultimate goal, as highlighted in reporting by The Verge, is to streamline the initiation of phone calls and eliminate friction. The developers hope to reclaim hours typically lost to social media scrolling or podcast consumption, channeling that time back into human connection. Cofounder Kevin Michaluk explained that knowing someone welcomes a call and won't be bothered transforms the experience entirely.",
+        "Addressing the well-documented cultural aversion to voice calls that has grown over the past twenty years, Michaluk argues that people do not actually dislike talking on the phone; rather, they fear interrupting others at inconvenient times. By providing real-time context and clear signals of availability, Catch hopes to reverse societal trends toward screen isolation. Michaluk emphasized that the product's true value lies in the resulting conversation, not in keeping users glued to an interface.",
+        "Currently, Catch is accessible in beta form on both iOS and Android operating systems. As a free-to-download utility, Michaluk has assured users that its foundational features will stay completely free moving forward."
       ],
       "comments": []
     },
@@ -1236,6 +1407,48 @@
       "comments": []
     },
     {
+      "id": "health-ozempic-wegovy-linked-to-rare-vision-loss-what-a-stud-8f6882",
+      "title": "Popular Weight-Loss Drugs Ozempic and Wegovy Linked to Rare Eye Condition",
+      "excerpt": "A recent study indicates that semaglutide medications like Ozempic and Wegovy may be associated with an elevated risk of a rare form of blindness.",
+      "category": "Health",
+      "author": "KK News Health Desk",
+      "source": "LehighValleyLive.com · US Live RSS",
+      "sourceUrl": "https://www.lehighvalleylive.com/news/2026/12/weight-loss-drugs-linked-to-rare-health-risk-what-a-new-study-reveals.html",
+      "publishedAt": "2026-12-28T18:57:00.000Z",
+      "readTime": "2 min read",
+      "views": 6174,
+      "likes": 144,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/65535/53089269588_201ec1a993_b.jpg",
+      "caption": "Photo: chemist4u via flickr (BY 2.0)",
+      "tags": [
+        "Ozempic",
+        "Wegovy",
+        "Health News",
+        "Semaglutide"
+      ],
+      "takeaways": [
+        "Semaglutide medications have been linked to NAION, a rare and serious vision-loss condition.",
+        "The study was conducted by researchers at Massachusetts Eye and Ear.",
+        "Patients prescribed Ozempic or Wegovy experienced higher rates of the optic nerve disorder.",
+        "Medical experts emphasize that further investigation is necessary to confirm causation."
+      ],
+      "quote": "While these medications offer significant health benefits for many, patients and physicians must remain vigilant about potential rare ocular side effects.",
+      "body": [
+        "According to reporting by LehighValleyLive.com, widely prescribed medications for diabetes and weight management, including Ozempic and Wegovy, have been connected to a rare and potentially blinding eye condition.",
+        "Researchers at Massachusetts Eye and Ear published findings indicating that semaglutide, the active ingredient in both blockbuster drugs, correlates with an increased likelihood of developing non-arteritic anterior ischemic optic neuropathy, commonly referred to as NAION.",
+        "This medical condition involves reduced or interrupted blood flow to the optic nerve, which can lead to sudden, painless vision loss in one eye.",
+        "While NAION is generally considered rare in the broader population, the study observed a statistically significant rise in diagnoses among individuals taking semaglutide for diabetes or weight control compared to those utilizing alternative therapies.",
+        "Healthcare professionals are urging patients currently taking these injectable medications not to panic or abruptly discontinue their treatments without consulting their prescribing physicians, as managing underlying conditions remains critical.",
+        "Further clinical research is already underway to better understand the precise biological mechanisms behind this potential complication and to establish whether a direct causal relationship exists between semaglutide and optic nerve damage."
+      ],
+      "comments": []
+    },
+    {
       "id": "health-clinical-validation-of-a-novel-blood-test-to-detect-b-868a51",
       "title": "High-Precision Blood Test for Alzheimer’s Amyloid Matches Gold Standard Accuracy, JAMA Study Reports",
       "excerpt": "A groundbreaking blood-based diagnostic tool has demonstrated approximately 90% accuracy in identifying brain amyloid pathology, potentially replacing invasive spinal taps and costly scans.",
@@ -1321,6 +1534,52 @@
         "Dr. Fong pointed out that current vaccine applications primarily target individuals who have already battled cancer, analyzing extracted tumors to stop recurrence, with melanoma and skin cancer seeing the most advanced progress. Longer-term investigations are exploring preventative vaccines for high-risk patients carrying inherited genetic mutations like BRCA2.",
         "Complementing vaccine research is tumor-infiltrating lymphocyte (TIL) therapy, an approach where medical professionals extract cancer-fighting T cells directly from an excised tumor, cultivate billions of copies in a laboratory setting, and reinfuse them into the patient.",
         "For skin cancer sufferers who have exhausted multiple lines of chemotherapy, TIL therapy has shown remarkable efficacy, yielding remission in approximately 60% of cases in what Dr. Fong described as a 'vaccine on speed.' Additionally, researchers are advancing RAS-targeted therapies, which are precision medications engineered to block faulty genes that signal tumors to multiply—a target once deemed 'undruggable' due to toxicity risks for healthy tissue."
+      ],
+      "comments": []
+    },
+    {
+      "id": "science-the-last-of-us-fungus-zombie-ant-corpses-really-do-l-0393e6",
+      "title": "Real-Life 'Zombie-Ant' Fungal Corpses Endure Far Longer Than Thought",
+      "excerpt": "A new scientific study reveals that the real-world fungi inspiring HBO's 'The Last of Us' leave behind ant corpses that persist on vegetation for nearly a year in tropical ecosystems.",
+      "category": "Science",
+      "author": "KK News Science Desk",
+      "source": "Phys.org · US Live RSS",
+      "sourceUrl": "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html",
+      "publishedAt": "2026-12-28T12:00:01.000Z",
+      "readTime": "2 min read",
+      "views": 3736,
+      "likes": 135,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ophiocordyceps_unilateralis_-_Denis_Zabin_-_407452035.jpeg",
+      "caption": "Photo: Denis Zabin via wikimedia (BY 4.0)",
+      "tags": [
+        "Ophiocordyceps",
+        "Mycology",
+        "Entomology",
+        "The Last of Us"
+      ],
+      "takeaways": [
+        "Fungus-infected ant cadavers remained on rainforest foliage for at least 10 months in Malaysian Borneo.",
+        "Ant corpses outlasted those of other arthropods like beetles, flies, and spiders in the damp tropical environment.",
+        "Infected remains situated higher above the forest floor demonstrated greater longevity than those closer to the ground.",
+        "The persistence of these cadavers suggests that one-time insect counts are misleading indicators of actual infection rates."
+      ],
+      "quote": "Our work indicates that seeing lots of infected cadavers could mean that they stay for a long time in the environment, rather than showing that there is a high rate of infection.",
+      "body": [
+        "As audiences await the 2027 return of HBO's hit post-apocalyptic drama series, fresh scientific research into the real-world inspiration behind the show's fictional zombifying pathogen reveals that infected ant remains persist on vegetation far longer than previously anticipated.",
+        "Field surveys conducted across the tropical forests of Malaysian Borneo established that individual ants claimed by the Ophiocordyceps unilateralis fungus linger for a minimum of 10 months. According to Phys.org, this remarkable durability significantly outstrips that of other creepy-crawlies victimized by comparable fungal parasites.",
+        "These findings were published in the journal PeerJ by an international research collective led by ecologist Dr. Tom Fayle of Queen Mary University of London. In hot and humid tropical habitats, numerous insects face grim prospects as various specialized fungi target specific hosts.",
+        "Among the most notorious are the zombie-ant fungi belonging to the genus Ophiocordyceps. These organisms hijack worker ants, compelling them to scale nearby vegetation and lock their jaws into a death grip before perishing. A stalk-like fruiting body subsequently erupts from the ant's head to discharge spores and perpetuate the cycle.",
+        "To gauge how long these infected remains cling to leaves and whether they gather in clusters or scatter randomly, researchers executed seven repeated censuses over a 10-month timeframe. They scanned plants up to 2.2 meters high within three distinct 25-square-meter plots.",
+        "Ants accounted for over 60 percent of the identified infected specimens. The remaining figures comprised beetles, flies, true bugs, and spiders. Lead author and entomologist Qian Qun Koid of the Czech Academy of Sciences expressed astonishment at the sheer abundance of infected invertebrates hugging the undersides of living leaves.",
+        "Despite the rapid decay typically characteristic of warm, damp tropical environments, the dead hosts remained remarkably fixed in place. Koid noted that ants outlasted other invertebrates, a phenomenon potentially driven by the signature death grip, while higher elevation above the forest floor shielded cadavers from competing ground fungi.",
+        "Co-author Dr. Kalsum M. Yusah of the Royal Botanic Gardens, Kew, highlighted that infected remains of both ants and other invertebrates frequently materialized in clusters. Such high-density assemblages are commonly dubbed 'graveyards' by researchers globally, though isolated specimens also turned up.",
+        "While the exact mechanisms steering graveyard formation remain uncertain, hypotheses suggest the fungus steers hosts toward optimal microclimates or facilitates local spore transmission. Fayle emphasized that understanding this persistence reshapes how scientists interpret single-snapshot field counts of insect-killing fungi.",
+        "Looking forward, the research team is actively investigating how ecosystem disruptions like logging and agricultural conversion impact the delicate balance between these parasitic fungi and their hosts, which may play a vital role in preventing single invertebrate species from dominating rainforest ecosystems."
       ],
       "comments": []
     },
