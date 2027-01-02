@@ -1,9 +1,174 @@
 {
-  "updatedAt": "2027-01-02T01:38:23.565Z",
+  "updatedAt": "2027-01-02T08:25:48.296Z",
   "feedRegion": "US (en-US)",
   "aiMode": "gemini",
   "totalLiveArticles": 45,
   "articles": [
+    {
+      "id": "world-new-us-israeli-attacks-target-iran-s-top-leaders-and-s-f11174",
+      "title": "US and Israel Launch Fresh Strikes Targeting Top Iranian Officials and Sites",
+      "excerpt": "A joint military campaign by the US and Israel hits high-level targets in Iran, prompting retaliatory counter-strikes and raising regional tensions.",
+      "category": "World",
+      "author": "KK News World Desk",
+      "source": "CNN · US Live RSS",
+      "sourceUrl": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+      "publishedAt": "2027-01-02T08:06:00.000Z",
+      "readTime": "2 min read",
+      "views": 7228,
+      "likes": 74,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Mojtaba_Khamenei_and_Ali_Larijani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "Photo: khamenei.ir via wikimedia (BY 4.0)",
+      "tags": [
+        "Middle East Conflict",
+        "US Foreign Policy",
+        "Iran",
+        "Israel"
+      ],
+      "takeaways": [
+        "The US and Israel initiated a fresh wave of military strikes against Iran in a multi-day operation.",
+        "President Donald Trump stated he was 'not looking for a deal' amid the escalating conflict.",
+        "Strikes reportedly targeted a meeting of high-ranking officials, including Supreme Leader Mojtaba Khamenei.",
+        "State-affiliated media confirmed the death of key regime hardliner Saeed Jalili during the operations."
+      ],
+      "quote": "The renewed military campaign marks a sharp escalation as Washington and Jerusalem target the highest echelons of Iranian leadership.",
+      "body": [
+        "According to reporting by CNN, the United States and Israel have initiated a fresh wave of military strikes against Iran, abruptly reigniting a conflict that faces deep unpopularity among the American public.",
+        "This military action represents the opening phase of an anticipated multi-day operation. President Donald Trump addressed the situation directly, asserting that he was 'not looking for a deal' with Tehran.",
+        "Initial reporting from the president indicated that the bombardment focused specifically on a high-level gathering of senior officials, which included Supreme Leader Mojtaba Khamenei.",
+        "In the wake of the attacks, state-affiliated media outlets in Iran confirmed that prominent regime hardliner Saeed Jalili was killed during the operations.",
+        "The Iranian government responded by stating it was executing 'heavy and devastating' retaliation directed at American and Israeli targets in the region. Meanwhile, the Israeli military acknowledged tracking multiple incoming missile launches originating from Iranian territory.",
+        "Regarding the intelligence driving the escalation, sources indicated to CNN that the US believes Iran is developing chemical weapons intended for use against American and Israeli targets. However, US intelligence officials noted that no imminent threat had been identified prior to the strikes."
+      ],
+      "comments": []
+    },
+    {
+      "id": "world-a-box-truck-explosion-in-new-york-city-injures-eight-p-ae882b",
+      "title": "Box Truck Explosion in NYC Leaves Eight Injured Near Times Square",
+      "excerpt": "An explosion involving a box truck in Midtown Manhattan has injured eight people, prompting an emergency response near a busy commercial district.",
+      "category": "World",
+      "author": "KK News World Desk",
+      "source": "The Washington Post · US Live RSS",
+      "sourceUrl": "https://www.washingtonpost.com/nation/2027/01/01/box-truck-explosion-new-york-city-injures-several-people/",
+      "publishedAt": "2027-01-02T04:16:19.000Z",
+      "readTime": "2 min read",
+      "views": 3679,
+      "likes": 47,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/2661/4133849741_1c6d3ec1b6_b.jpg",
+      "caption": "Photo: See-ming Lee (SML) via flickr (BY-SA 2.0)",
+      "tags": [
+        "New York City",
+        "Explosion",
+        "Accidents",
+        "Emergency Response"
+      ],
+      "takeaways": [
+        "An explosion occurred involving a box truck in New York City.",
+        "A total of eight individuals sustained injuries in the incident.",
+        "Emergency responders rushed to the scene in Midtown Manhattan.",
+        "The Washington Post provided the initial reporting on the event."
+      ],
+      "quote": "The sudden box truck explosion in Midtown Manhattan highlights the unpredictable nature of urban safety threats and the swift response of emergency services.",
+      "body": [
+        "According to reporting by The Washington Post, an unexpected box truck explosion rocked a busy area of New York City, resulting in injuries to eight people.",
+        "The incident triggered an immediate mobilization of local emergency services, police officers, and medical personnel who rushed to secure the perimeter and render aid to the wounded.",
+        "Authorities worked quickly to evaluate the extent of the damage and ensure public safety in the surrounding neighborhood following the blast.",
+        "Investigations into the exact cause of the box truck explosion remain ongoing as officials gather evidence and interview witnesses at the scene."
+      ],
+      "comments": []
+    },
+    {
+      "id": "finance-bitcoin-price-news-btc-falls-4-on-fresh-wave-of-atta-86fd12",
+      "title": "Bitcoin Drops 4% Amid Fresh Middle East Tensions and Iran Attacks",
+      "excerpt": "Cryptocurrency markets experienced a sharp downturn as Bitcoin retreated by 4% following a newly reported wave of military strikes targeting Iran.",
+      "category": "Finance",
+      "author": "KK News Finance Desk",
+      "source": "CoinDesk · US Live RSS",
+      "sourceUrl": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "publishedAt": "2027-01-02T02:45:00.000Z",
+      "readTime": "2 min read",
+      "views": 7346,
+      "likes": 91,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/1803/41633838460_bc821ed828_b.jpg",
+      "caption": "Photo: BeatingBetting via flickr (BY 2.0)",
+      "tags": [
+        "Bitcoin",
+        "Cryptocurrency",
+        "Iran",
+        "CoinDesk"
+      ],
+      "takeaways": [
+        "Bitcoin fell roughly 4% in response to escalating military conflicts involving Iran.",
+        "The broader cryptocurrency market mirrored the sell-off sparked by geopolitical unrest.",
+        "CoinDesk reported the sudden price retraction amid heightened macroeconomic anxiety.",
+        "Risk assets continue to demonstrate acute sensitivity to Middle East developments."
+      ],
+      "quote": "Geopolitical shocks in the Middle East continue to send immediate shockwaves through digital asset markets, reminding investors of crypto's high correlation with macroeconomic risk.",
+      "body": [
+        "Cryptocurrency markets faced a sudden downward correction as Bitcoin slumped by approximately 4%, triggered by a newly launched wave of military attacks directed at Iran.",
+        "According to reporting from CoinDesk, the premier digital asset by market capitalization surrendered vital support levels swiftly after news broke regarding the escalating Middle East hostilities.",
+        "The sharp contraction underscores the ongoing vulnerability of risk-on assets, including cryptocurrencies, whenever geopolitical stability in key regions is suddenly threatened.",
+        "Market participants quickly pivoted away from speculative holdings, causing widespread liquidations across major exchanges as uncertainty gripped global financial centers.",
+        "Financial analysts noted that digital currencies have increasingly behaved like traditional risk assets during periods of acute geopolitical stress, reacting negatively to sudden threats of military escalation.",
+        "As developments continue to unfold in the Middle East, traders remain on high alert for further volatility across both traditional stock indices and digital asset exchanges."
+      ],
+      "comments": []
+    },
+    {
+      "id": "culture-jessica-alba-to-pay-ex-husband-cash-warren-half-of-h-e03d9d",
+      "title": "Jessica Alba to Share Half of Acting Pension With Cash Warren for Life After Divorce",
+      "excerpt": "According to Entertainment Weekly, Jessica Alba has agreed to distribute half of her acting pension to her former husband Cash Warren for life following their divorce settlement.",
+      "category": "Culture",
+      "author": "KK News Culture Desk",
+      "source": "Entertainment Weekly · US Live RSS",
+      "sourceUrl": "https://ew.com/jessica-alba-to-pay-ex-husband-cash-warren-half-of-her-acting-pension-for-life-following-divorce-12438685",
+      "publishedAt": "2027-01-02T01:28:49.000Z",
+      "readTime": "2 min read",
+      "views": 6321,
+      "likes": 80,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/3534/3209135882_097f3da854_b.jpg",
+      "caption": "Photo: mark sebastian via flickr (BY-SA 2.0)",
+      "tags": [
+        "Jessica Alba",
+        "Cash Warren",
+        "Celebrity Divorce",
+        "Entertainment News"
+      ],
+      "takeaways": [
+        "Jessica Alba and Cash Warren have finalized their divorce agreements regarding shared assets.",
+        "Alba is required to distribute 50 percent of her acting pension to Warren for the duration of his life.",
+        "Entertainment Weekly reported the extensive settlement details following the legal proceedings.",
+        "The former couple shares a history together that has now culminated in this lifetime pension split."
+      ],
+      "quote": "The financial dissolution between Jessica Alba and Cash Warren highlights the complex asset-splitting agreements common in high-profile celebrity divorces.",
+      "body": [
+        "In developments reported by Entertainment Weekly, Jessica Alba has reached a final divorce settlement with her former husband, Cash Warren, which includes a notable lifetime financial provision.",
+        "Under the terms of the agreement, the entrepreneur and actress will surrender half of her acting pension to Warren for the rest of his life.",
+        "The arrangement marks a significant component of their overall property and asset division following the end of their marriage.",
+        "As detailed by Entertainment Weekly, the lifetime pension split ensures that Warren will continue to receive a continuous share of the earnings generated from Alba's career in the entertainment industry.",
+        "Legal documents outlining the settlement demonstrate how the former couple chose to navigate their shared financial portfolio as they formally parted ways."
+      ],
+      "comments": []
+    },
     {
       "id": "world-u-s-israel-launch-renewed-airstrikes-on-iran-targeting-6de498",
       "title": "U.S. and Israel Launch New Strikes on Iran as Leaders Clash Over Strategy",
@@ -130,6 +295,54 @@
         "Once the jet was stationary, the crew initiated an immediate evacuation to ensure the safety of everyone on board. Passengers were seen sliding down the emergency chutes and gathering on the tarmac, a scene captured by several witnesses and shared across social media. The airport's rescue and firefighting teams remained on high alert throughout the process to mitigate any risk of fire from the friction-heated fuselage.",
         "In a statement addressing the event, JetBlue confirmed that the flight had experienced an issue with its landing gear. The airline emphasized that its primary focus remained the safety of its customers and crew, confirming that no significant injuries were reported during the landing or the subsequent evacuation. The passengers were later transported to the terminal to be reunited with their luggage.",
         "The Federal Aviation Administration is expected to launch an inquiry into the mechanical failure to determine why the landing gear failed to deploy. The incident caused temporary operational delays at Fort Lauderdale-Hollywood International Airport as maintenance crews worked to remove the aircraft from the runway and inspect the pavement for structural damage."
+      ],
+      "comments": []
+    },
+    {
+      "id": "health-2-year-old-girl-dies-days-before-christmas-after-comi-262940",
+      "title": "Kansas City 2-Year-Old Girl Dies From Rare Virus Days Before Christmas",
+      "excerpt": "Yahoo reports on the heartbreaking passing of two-year-old Addyson Philpot, who succumbed to a rare and severe reaction to a common respiratory virus.",
+      "category": "Health",
+      "author": "KK News Health Desk",
+      "source": "Yahoo · US Live RSS",
+      "sourceUrl": "https://www.yahoo.com/news/us/articles/2-old-girl-dies-days-001500142.html",
+      "publishedAt": "2027-01-02T00:15:00.000Z",
+      "readTime": "2 min read",
+      "views": 5481,
+      "likes": 175,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/CMH_Broadway_corner.JPG",
+      "caption": "Photo: Nightryder84 via wikimedia (BY-SA 3.0)",
+      "tags": [
+        "Health",
+        "Kansas City",
+        "Human Parainfluenza Virus",
+        "Childrens Mercy Hospital"
+      ],
+      "takeaways": [
+        "Two-year-old Addyson Philpot initially appeared to be suffering from a standard cold and ear infection after returning home from daycare on December 14.",
+        "Her condition rapidly deteriorated days later while staying with her grandmother, resulting in mottled skin, trouble sitting up, and severe seizures.",
+        "Medical professionals at Children's Mercy Hospital in Kansas City discovered she was suffering from significant brain swelling triggered by Human Parainfluenza Virus.",
+        "Friends and community members have organized a GoFundMe campaign to support the grieving family through their unimaginable loss."
+      ],
+      "quote": "What initially presented as a routine childhood cold tragically escalated into a catastrophic medical emergency caused by a rare bodily overreaction to a common virus.",
+      "body": [
+        "According to reporting by Yahoo, what a grieving Kansas City mother initially assumed was a routine winter cold turned into a parent's worst nightmare just days before Christmas.",
+        "Tori Philpot first noticed her two-year-old daughter, Addyson, acting unusually fussy and clingy after returning home from daycare on December 14. When the toddler subsequently developed a fever, her mother sought medical evaluation.",
+        "A local physician diagnosed Addyson with an ear infection and prescribed antibiotics. However, just three days later, the situation took a drastic turn while the little girl was staying with her grandmother.",
+        "Her grandmother observed that Addyson's skin appeared mottled and that she struggled to maintain an upright posture after waking from an afternoon nap. Soon after, the child suffered a seizure, prompting an immediate call for emergency medical assistance.",
+        "A second seizure struck just as emergency responders loaded Addyson into the ambulance. She was rushed to Children's Mercy Hospital in Kansas City, where attending physicians identified extensive and alarming brain swelling.",
+        "Medical tests ultimately revealed that the swelling stemmed from the Human Parainfluenza Virus (HPVI). While the Centers for Disease Control and Prevention classifies HPVI as a group of common respiratory pathogens typically responsible for mild, cold-like ailments, it can occasionally trigger severe complications.",
+        "Physicians explained to Philpot that Addyson's system mounted an extreme, atypical overreaction to the virus. Medical staff likened the presentation to flu encephalitis, despite the toddler not having contracted influenza.",
+        "With doctors confirming there was no hope for recovery, the heartbroken family gathered in the hospital to celebrate one final, bittersweet Christmas together before Addyson passed away on December 20.",
+        "Reflecting on the agonizing decision to withdraw life support, Philpot acknowledged to KCTV that it was a choice no parent should ever have to face, though medical professionals advised it was the kindest path for her daughter.",
+        "In the wake of this devastating loss, loved ones are remembering Addyson as a joyful and inquisitive child who found delight in everyday pleasures.",
+        "Her obituary paints a vibrant picture of a girl who loved playing outdoors with her big brother, blowing bubbles, building with blocks, sketching, riding in boats, and listening to her favorite music and the movie Frozen.",
+        "To help alleviate the family's sudden financial burdens, friends have launched an online fundraising campaign. The GoFundMe page describes Addyson as a spunky and humorous toddler whose world was upended in the blink of an eye, leaving her relatives to navigate indescribable grief."
       ],
       "comments": []
     },
@@ -303,6 +516,48 @@
         "As women transition through and past menopause, hormonal shifts can accelerate both the loss of muscle mass and changes in tissue composition. Fat infiltration within the muscle fibers can degrade overall efficiency, meaning that two individuals might have the same muscle volume yet experience vastly different levels of physical strength and metabolic health.",
         "Medical and fitness experts note that traditional assessments often focus heavily on sheer mass while ignoring how well the muscle actually performs. Evaluating strength-to-mass ratios provides a clearer picture of an individual's physical resilience, vulnerability to falls, and risk of metabolic disorders.",
         "To combat age-related declines in muscle quality, specialists recommend structured resistance training combined with adequate protein intake. These interventions do not merely build bulk; they actively enhance the functional capacity of existing muscle fibers, improving overall metabolic function and daily independence for older women."
+      ],
+      "comments": []
+    },
+    {
+      "id": "tech-asus-no-longer-advises-users-to-retire-older-laptops-af-21f82a",
+      "title": "ASUS Backtracks on Advice to Discard Older Laptops Over Security Flaws",
+      "excerpt": "ASUS has revised its security guidance, walking back a previous recommendation for users to retire older unpatched laptops.",
+      "category": "Tech",
+      "author": "KK News Tech Desk",
+      "source": "VideoCardz.com · US Live RSS",
+      "sourceUrl": "https://videocardz.com/newz/asus-no-longer-advises-users-to-retire-older-laptops-after-disclosing-unpatched-security-vulnerability",
+      "publishedAt": "2027-01-01T17:28:07.000Z",
+      "readTime": "2 min read",
+      "views": 1963,
+      "likes": 31,
+      "featured": false,
+      "isLiveRss": true,
+      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
+      "imageSourceType": "openverse",
+      "layout": "standard",
+      "image": "https://live.staticflickr.com/2307/2193891309_516400c479_b.jpg",
+      "caption": "Photo: cogdogblog via flickr (CC0 1.0)",
+      "tags": [
+        "ASUS",
+        "Laptops",
+        "Cybersecurity",
+        "Hardware"
+      ],
+      "takeaways": [
+        "ASUS previously advised users to discard older laptops due to unpatched security vulnerabilities.",
+        "The initial advisory affected older legacy models that no longer receive firmware updates.",
+        "Following public concern and backlash, the company updated its statement.",
+        "VideoCardz.com originally reported on the shifting security communication."
+      ],
+      "quote": "The reversal highlights the challenges tech manufacturers face when managing the lifecycle and security expectations of legacy hardware.",
+      "body": [
+        "According to reporting by VideoCardz.com, hardware manufacturer ASUS has altered its public guidance regarding older laptops that face unpatched security risks, stepping back from an earlier suggestion that owners should simply retire these aging devices.",
+        "The controversy began when the company addressed vulnerabilities present in legacy machines that have reached the end of their official support lifecycles. Because these older models no longer receive BIOS updates or security patches from manufacturers, they remain exposed to modern cyber threats.",
+        "Initially, the guidance provided to customers facing these unpatched flaws suggested that upgrading to newer hardware was the most viable course of action, effectively telling consumers to scrap their functional machines.",
+        "However, this recommendation sparked considerable discussion within the tech community regarding electronic waste, consumer rights, and the financial burden of replacing hardware that otherwise continues to perform everyday tasks adequately.",
+        "In response to the reception, ASUS updated its messaging to remove the retirement recommendation, adopting a more measured approach to acknowledging the risks associated with unpatched legacy hardware without explicitly telling users to discard their PCs.",
+        "The incident underscores the broader industry-wide dilemma of how technology companies handle device obsolescence, balancing the reality of finite software support windows against consumer expectations for product longevity and security transparency."
       ],
       "comments": []
     },
@@ -1692,270 +1947,6 @@
         "Space noted that the Artemis workforce thoroughly earned the festivities following a landmark year defined by significant operational milestones.",
         "During 2026, the program achieved humanity's first return to the vicinity of the moon in 53 years, alongside successfully transporting hardware components for the upcoming mission to the launch pad ahead of an early-2027 fueling test.",
         "As reported by Space, the broader momentum driving the initiative toward a crewed lunar landing by 2028 remains firmly on track."
-      ],
-      "comments": []
-    },
-    {
-      "id": "tech-the-oliver-mackenzie-collection-2026-top-5-games-of-the-f026aa",
-      "title": "Oliver Mackenzie's Top 5 Games of 2026: A Watershed Year in Tech",
-      "excerpt": "Digital Foundry breaks down the premier video game releases of 2026, balancing personal joy with technical marvels from Halo to GTA 6.",
-      "category": "Tech",
-      "author": "KK News Tech Desk",
-      "source": "Digital Foundry · US Live RSS",
-      "sourceUrl": "https://www.digitalfoundry.net/features/the-oliver-mackenzie-collection-2026-top-5-games-of-the-year",
-      "publishedAt": "2026-12-31T15:00:00.000Z",
-      "readTime": "3 min read",
-      "views": 2749,
-      "likes": 43,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
-      "imageSourceType": "openverse",
-      "layout": "standard",
-      "image": "https://live.staticflickr.com/7128/7012995463_00a05d3e35_b.jpg",
-      "caption": "Photo: Ryan Somma via flickr (BY 2.0)",
-      "tags": [
-        "Gaming",
-        "Digital Foundry",
-        "GTA 6",
-        "Halo",
-        "Tech"
-      ],
-      "takeaways": [
-        "Halo: Campaign Evolved brings Unreal Engine 5 visuals and modern mechanics to the classic shooter.",
-        "Star Wars: Galactic Racer successfully revives mid-budget arcade racing with anti-gravity and Burnout-style action.",
-        "Forza Horizon 6 brings the franchise to Japan with advanced ray tracing and a fresh structured career path.",
-        "Grand Theft Auto 6 delivers cutting-edge real-time rendering and deep immersion despite a locked 30fps cap on consoles."
-      ],
-      "quote": "Digital Foundry's 2026 retrospective reveals a powerhouse year where top-tier titles finally match the visual heights once promised by early tech demos.",
-      "body": [
-        "Reflecting on a bustling 2026 for the gaming industry, Digital Foundry's Oliver Mackenzie has curated his definitive top five titles of the year. Rather than focusing solely on raw technical benchmarks, these selections weigh graphical excellence equally against pure personal enjoyment.",
-        "Because standard review cycles often require rushing through demanding sectors to analyze graphical minutiae, Oliver took the time to replay Halo: Campaign Evolved on Heroic alongside its bonus missions. While it mirrors the original game closely, it integrates contemporary refinements like waypoint markers, weapon zooming, an expanded arsenal, equipment-based power-ups, and redesigned encounters. Although homogenizing these elements dilutes some of the original's charm and the new stages feel slightly uninspired, its moody Unreal Engine 5 presentation stands among the industry's finest. The unfortunate backdrop here is that Halo Studios never realized an original project prior to its near-closure, passing those reins over to Activision's Methodical Games.",
-        "With high-budget arcade racing largely limited to Forza Horizon and Mario Kart, Star Wars: Galactic Racer emerges as a welcome mid-budget revival crafted in Unreal Engine 5 by a compact team of roughly 75 developers. Fusing blistering anti-gravity racing with Burnout-style takedowns, the game incorporates ray-traced global illumination alongside pre-calculated global illumination for lower-end hardware, keeping Star Wars assets crisp during high-speed sequences. While Oliver appreciated the focused, individual missions, he found the roguelike narrative framework less compelling than standard checkpoint challenges, though continuous patches and major content drops signal a promising future.",
-        "Forza Horizon 6 remains faithful to the series' established blueprint, marrying Forza Motorsport's car roster and handling model with an expansive, event-filled open world. It introduces base customization, a more defined career ladder, and a picturesque Japanese setting, though Tokyo's wide roadways can feel slightly incongruous, and the mountainous terrain makes off-road and Trailblazer events more restrictive than prior outings in Australia, England, or Mexico. Graphically, it pushes boundaries with advanced ray-tracing features on high-end PCs, even if consecutive playthroughs across Horizons 3 through 5 can invoke mild déjà vu.",
-        "On the Nintendo Switch 2, Ocarina of Time shines as an exquisite modern visual overhaul operating at a smooth 60fps through a blend of legacy and novel rendering techniques. Expanded geometry, dense textures, and reworked environments—from the Lost Woods to individual temples—give legendary moments like adult Link's emergence profound emotional weight, complemented by reactive elements like parting water and deforming grass. Gameplay has been streamlined via a dedicated jump button, a quest log, enlarged Castle Town layouts, and subtle temple readability adjustments, offering a refreshing simplicity compared to the systemic complexity of Tears of the Kingdom.",
-        "In stark contrast to Ocarina of Time's 60fps agility, Grand Theft Auto 6 opts for demanding, cutting-edge real-time rendering locked at 30fps. Rockstar successfully carries forward Red Dead Redemption 2's immersive framework—including NPC systems, honor mechanics, slow-motion aiming, and dual-protagonist relationship dynamics—while trimming away cumbersome maintenance chores. Boasting hundreds of accessible interiors, flexible heists, thrilling police evasions, top-tier aesthetics, a massive licensed soundtrack, and the series' best driving physics, the title triumphs despite a delayed PC rollout, a rushed fifth act, and inconsistent player agency tied to an autonomous AI partner.",
-        "Looking beyond the top five, 2026 delivered an exceptionally robust lineup, with honorable mentions extending to Gears of War: E-Day and Wolverine. Anticipation for 2027 is already building around titles like Persona 4 Revival, Kirby and the World Beyond, Final Fantasy 7 Revelation, God of War, Spyro: A Realm Beyond, Wreckfest 2, and Intergalactic, even as hardware horizons stay conservative with next-generation consoles and consumer GPUs likely delayed to 2028 or beyond. Ultimately, games in 2026 have proven capable of matching the shocking technical fidelity first demonstrated by The Matrix demo back in 2021."
-      ],
-      "comments": []
-    },
-    {
-      "id": "culture-clint-eastwood-s-death-certificate-reveals-surprisin-b71184",
-      "title": "Clint Eastwood’s Final Arrangements Revealed: Legendary Director’s Ashes Entrusted to Longtime Adviser",
-      "excerpt": "New details from Clint Eastwood’s death certificate reveal the Hollywood icon was cremated shortly after passing at his Carmel ranch, with his remains entrusted to his business manager.",
-      "category": "Culture",
-      "author": "KK News Culture Desk",
-      "source": "The Independent · US Live RSS",
-      "sourceUrl": "https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-certificate-ashes-b3110696.html",
-      "publishedAt": "2026-12-31T14:44:00.000Z",
-      "readTime": "3 min read",
-      "views": 4128,
-      "likes": 64,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
-      "imageSourceType": "openverse",
-      "layout": "standard",
-      "image": "https://live.staticflickr.com/2875/9129293693_1da1921ccb_b.jpg",
-      "caption": "Photo: Turkeyturtlelego7 via flickr (BY 2.0)",
-      "tags": [
-        "Clint Eastwood",
-        "Hollywood Legend",
-        "Carmel-by-the-Sea",
-        "Film History"
-      ],
-      "takeaways": [
-        "Clint Eastwood passed away at age 96 on December 22 due to unspecified natural causes.",
-        "His remains were cremated on December 23 and entrusted to his longtime manager, Howard Bernstein.",
-        "Eastwood had a deep connection to Carmel, California, where he once served as mayor.",
-        "He is survived by eight children, many of whom followed his footsteps into the arts and entertainment."
-      ],
-      "quote": "The quiet finality of Eastwood’s arrangements mirrors the private, community-focused life he cultivated away from the Hollywood spotlight in his beloved Carmel.",
-      "body": [
-        "New details regarding the final arrangements for cinema titan Clint Eastwood have emerged following his passing at the age of 96. According to official documentation obtained by TMZ and reported by The Independent, the four-time Academy Award winner was cremated just one day after his death at his California estate.",
-        "The death certificate reveals that Eastwood’s remains were handed over to Howard Bernstein, who served as the actor’s long-term financial advisor and business manager. Bernstein also held power of attorney regarding Eastwood’s healthcare, reflecting a deep professional and personal trust. The document lists the official cause of death as \"unspecified natural causes.\"",
-        "Eastwood died peacefully on December 22 at his expansive ranch in Carmel, a coastal community where he had established deep roots over the course of six decades. His history with the Monterey Peninsula began in the 1960s during his tenure on the western series Rawhide, where he played Rowdy Yates. He eventually transitioned from resident to civic leader, serving a term as the mayor of Carmel after a dispute with the local council over property renovations spurred him to enter politics.",
-        "His financial footprint in the region was significant. Records from Mansion Global indicate that Eastwood utilized trusts managed by Bernstein to hold various Monterey County properties. This included a notable Pebble Beach residence that the director placed on the market for $9.75 million in 2017. Eastwood previously told Architectural Digest that Carmel provided him with a necessary perspective shift away from the demands of the film industry.",
-        "The actor’s death marks the conclusion of a legendary seven-decade career. From his iconic \"Man with No Name\" role in Sergio Leone’s Spaghetti Western trilogy—including A Fistful of Dollars and The Good, the Bad and the Ugly—to his Oscar-winning directorial efforts like Unforgiven and Million Dollar Baby, Eastwood remained a creative force well into his 90s. His final project, the courtroom drama Juror #2, was released when he was 94.",
-        "The icon is survived by a large family, including eight children and nine grandchildren. His children include 72-year-old Laurie Murray Eastwood, Kimber (62), Kyle (58), Alison (54), Scott (40), Kathryn (38), Francesca (33), and his youngest, Morgan (30). Several of his offspring followed him into show business, such as Scott, who appeared in Fast X, and Kyle, a jazz musician who contributed to his father's film scores.",
-        "In a poignant tribute shared on December 27, Morgan Eastwood reflected on her father's love for jazz, privacy, and simple daily rhythms. She recalled fond memories of watching him work across the globe, listening to him play the piano, and staying up late to watch Saturday Night Live together. She noted that despite being frequently reminded of his age during her childhood, her father possessed a vitality that rivaled any other parent."
-      ],
-      "comments": []
-    },
-    {
-      "id": "science-travel-through-cosmic-time-with-the-best-astronomy-i-5ce6ed",
-      "title": "A Journey Through Cosmic Time: The Most Spectacular Astronomy Images of 2026",
-      "excerpt": "Space looks back at the defining astronomical captures of 2026, featuring groundbreaking views from the James Webb, Hubble, and the newly launched Nancy Grace Roman Space Telescopes.",
-      "category": "Science",
-      "author": "KK News Science Desk",
-      "source": "Space · US Live RSS",
-      "sourceUrl": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "readTime": "2 min read",
-      "views": 2300,
-      "likes": 153,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
-      "imageSourceType": "openverse",
-      "layout": "standard",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/NGC_1433_-_Nancy_Grace_Roman_Space_Telescope_-_Six-tile_mosaic_%282026%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "caption": "Photo: StickingLynx via wikimedia (BY-SA 4.0)",
-      "tags": [
-        "Astronomy",
-        "Space Telescope",
-        "NASA",
-        "James Webb Space Telescope"
-      ],
-      "takeaways": [
-        "NASA's Nancy Grace Roman Space Telescope delivered breathtaking initial imagery of the Carina Nebula.",
-        "The James Webb Space Telescope peered 4.4 billion years back in time to capture the assembling galaxy cluster MACS JO553.4-3342.",
-        "Artemis 2 astronauts provided a unique, blurry atmospheric perspective from the Orion capsule during their historic lunar flyby.",
-        "The Dark Energy Camera captured the ghostly Betta Fish Nebula, shedding light on the mysteries of cosmic expansion."
-      ],
-      "quote": "The stellar imagery of 2026 reflects a monumental leap in our technical capacity to peer deeper into the universe's past and future.",
-      "body": [
-        "As humanity prepares to turn the page toward 2027, Space is reflecting on a remarkable year of astronomical discovery by reviewing the most arresting and scientifically significant space images captured month by month throughout 2026.",
-        "Among the standout highlights of the year is a stunning portrait of the Carina Nebula, snapped by NASA's Nancy Grace Roman Space Telescope. Unveiled to the public on December 7 as the first of an inaugural seven-image rollout, this visual masterpiece showcases unprecedented detail. While official science operations are slated to begin in January, this initial sneak peek underscores the immense potential of the Roman mission.",
-        "Another notable capture features the ghostly Betta Fish Nebula, situated roughly 6,800 light-years away. Documented by the Dark Energy Camera mounted on the National Science Foundation's Víctor M. Blanco 4-meter Telescope in Chile, the eerie cerulean cloud aids researchers investigating dark energy—the mysterious force driving the accelerated expansion of the universe.",
-        "The venerable Hubble Space Telescope also contributed iconic views, including the glowing edge of spiral galaxy NGC 1827 using its Advanced Camera for Surveys, which emphasizes the galactic boundary speckled with stars and dust lanes. Hubble additionally delivered a breathtaking look at the Trifid Nebula, a sprawling stellar nursery resembling a massive sea slug.",
-        "NASA's James Webb Space Telescope continued to redefine our understanding of the cosmos. In July, JWST gazed 4.4 billion years into the past to image the forming galaxy cluster MACS JO553.4-3342 in near-infrared. JWST also focused on 3I/ATLAS, examining chemical signatures of the third interstellar object to traverse our solar system, and captured the star-forming cloud IC 348 located 1,000 light-years from Earth.",
-        "The year's photographic milestones extended beyond robotic observatories. Space.com reporter Josh Dinner famously captured a SpaceX rocket carrying the Nancy Grace Roman telescope as it transited directly in front of the sun on August 30, marking the dawn of a new era in space exploration.",
-        "Human spaceflight added a deeply personal lens to the cosmic archive. Artemis 2 astronauts aboard the Orion capsule captured a swirling, atmospheric snapshot en route to the moon. As the first crewed lunar mission since the conclusion of Apollo in 1972, Artemis 2 provided invaluable data and unique perspectives in preparation for upcoming crewed lunar landings.",
-        "Rounding out the year's visual triumphs, the Subaru Telescope on Maunakea in Hawai'i imaged the intermediate spiral galaxy NGC 941. Situated roughly 55 million light-years away, the spinning-wheel appearance of this cosmic structure fittingly bookends a historic year in astronomical imaging."
-      ],
-      "comments": []
-    },
-    {
-      "id": "health-commentary-as-measles-cases-continue-to-surge-federal-f62060",
-      "title": "CDC Measles Strategy Under Fire as National Outbreak Reaches 36-Year Peak",
-      "excerpt": "Public health experts are slamming a new federal action plan to combat measles as 'vacuous' while the U.S. faces its deadliest outbreak in decades under a depleted CDC.",
-      "category": "Health",
-      "author": "KK News Health Desk",
-      "source": "Los Angeles Times · US Live RSS",
-      "sourceUrl": "https://www.latimes.com/business/story/2026-12-31/as-measles-cases-keep-surging-federal-public-health-officials-are-sitting-on-their-hands",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "readTime": "4 min read",
-      "views": 6080,
-      "likes": 147,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3-flash-preview)",
-      "imageSourceType": "openverse",
-      "layout": "standard",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/CDC_HDR_I.jpg",
-      "caption": "Photo: Nrbelex at nl.en.wikipedia via wikimedia (BY-SA 2.5)",
-      "tags": [
-        "Measles Epidemic",
-        "Public Health Crisis",
-        "CDC",
-        "RFK Jr",
-        "Vaccination Policy"
-      ],
-      "takeaways": [
-        "The U.S. officially lost its measles-eliminated status in mid-November after a 26-year run.",
-        "Current case counts have surged past 10,000, resulting in at least 23 deaths across 45 states.",
-        "HHS Secretary RFK Jr. has overseen a 30% reduction in CDC staffing and proposed a 50% budget cut.",
-        "Critics argue the CDC's new roadmap lacks specific funding, metrics, and a sense of immediate urgency."
-      ],
-      "quote": "The federal government's roadmap to reclaim measles elimination status has been described by critics as a generic, metric-free document that fails to address a catastrophic health crisis.",
-      "body": [
-        "A wave of skepticism has hit the public health sector following the release of a new Centers for Disease Control and Prevention (CDC) action plan intended to restore America’s status as a measles-free nation. As reported by the Los Angeles Times, the document arrived on December 22, just weeks after the United States officially lost its 26-year designation as a country that had eliminated the disease. However, those who have scrutinized the proposal describe it as a hollow effort that lacks the logistical and financial teeth necessary to curb a growing epidemic.",
-        "The plan, released under the leadership of CDC Director Erica Schwartz, provides few specifics regarding outreach initiatives, funding allocations, or aggressive vaccination drives. Schwartz, who took the helm in August, indicated that a more comprehensive strategy would not be available until February. This timeline has drawn sharp criticism from experts who point out that the nationwide crisis has been escalating for over a year. Schwartz further noted that regaining elimination status could take seven years, a duration she admitted is far from ideal.",
-        "Amesh Adalja, an infectious disease specialist at the Johns Hopkins Center for Health Security, characterized the federal response as lacking essential components of a serious health campaign. Speaking to the Associated Press, Adalja noted the absence of concrete targets, defined budgets, firm deadlines, and clear leadership. He suggested the current document resembles a generic template rather than a targeted intervention for a disease that is now present in 45 states, New York City, and the District of Columbia.",
-        "The scale of the current outbreak is historic. CDC figures recently tracked 9,934 cases and 23 fatalities, while the International Vaccine Access Center at Johns Hopkins University placed the count even higher at 10,160 cases as of late December. These numbers represent the most significant measles surge in 36 years. The spike in mortality is particularly jarring, given that the U.S. recorded no measles deaths between 2016 and 2022, and only three in 2023.",
-        "The economic repercussions are equally staggering. Beyond the physical toll on families, the Los Angeles Times reports that the burden of healthcare costs and lost productivity is expected to reach into the billions of dollars. Despite this, the policy direction under Health and Human Services Secretary Robert F. Kennedy Jr. has remained focused on questioning the safety of the MMR vaccine, a preventative measure with a long-established safety record.",
-        "Kennedy, who founded the anti-vaccine organization Children’s Health Defense before his 2025 appointment, has a documented history of downplaying the severity of measles. In his writings, he has characterized the disease as 'rarely life-threatening' and the vaccine as 'largely unnecessary,' while suggesting that outbreaks are 'fabricated' to benefit the pharmaceutical industry. This rhetoric has translated into political friction, such as when Kennedy accused Pennsylvania Governor Josh Shapiro of weaponizing fear after the state reported its first measles deaths in 35 years. Pennsylvania now faces over 2,000 cases and seven deaths.",
-        "The capacity of the CDC to respond to this crisis has been significantly diminished by recent administrative changes. The agency has seen its workforce slashed by 3,800 employees—a 30% reduction—and faces a proposed 50% budget cut for the 2026 fiscal year. Additionally, the elimination of $12 billion in state program grants has left local health departments struggling to maintain basic surveillance and response capabilities.",
-        "Even the agency’s official messaging has shifted. The CDC website now hosts long-discredited claims regarding a link between vaccines and autism, despite global studies involving 1.2 million children that have found no such connection. This fundamental shift in the agency's mission, combined with the loss of resources, has left experts questioning whether the CDC can effectively implement its own recovery plan, which calls for building 'community trust' and 'improving access to vaccination' while simultaneously cutting the funds required to do so."
-      ],
-      "comments": []
-    },
-    {
-      "id": "finance-stock-futures-fall-as-traders-limp-into-final-tradin-66cb20",
-      "title": "U.S. Stock Futures Decline as Wall Street Faces Third Consecutive Losing Session",
-      "excerpt": "Wall Street futures dropped ahead of the final trading day of 2026, pressured by a recent 'death cross' pattern, tech sell-offs, and surging oil prices.",
-      "category": "Finance",
-      "author": "KK News Finance Desk",
-      "source": "CNBC · US Live RSS",
-      "sourceUrl": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-      "publishedAt": "2026-12-31T09:39:53.000Z",
-      "readTime": "3 min read",
-      "views": 3955,
-      "likes": 188,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
-      "imageSourceType": "openverse",
-      "layout": "standard",
-      "image": "https://live.staticflickr.com/3480/5821465439_1e5a055aa6_b.jpg",
-      "caption": "Photo: Jorge Lascar via flickr (BY 2.0)",
-      "tags": [
-        "Stock Market",
-        "Wall Street",
-        "Oil Prices",
-        "Copper Tariffs"
-      ],
-      "takeaways": [
-        "Stock futures fell Thursday, pointing toward a third straight losing session for Wall Street heading into the final trading day of 2026.",
-        "Oil prices surged up to 6% following reports that the White House is weighing new major military strikes on Iran.",
-        "Copper mining shares rallied globally after President Donald Trump announced a 15% tariff on refined copper imports, rising to 30% in 2028.",
-        "Despite current volatility and technical headwinds like a S&P 500 'death cross', major averages remain on track for yearly gains."
-      ],
-      "quote": "Despite late-year turbulence and technical warning signs, major stock indexes are on course to close out 2026 with solid annual gains.",
-      "body": [
-        "According to CNBC reporting, U.S. stock futures declined on Thursday morning as Wall Street navigated its third consecutive losing session right ahead of the final trading session of the year. S&P 500 futures and Nasdaq-100 futures both ticked downward by 0.4%, while Dow Jones Industrial Average futures slipped 241 points, or 0.5%.",
-        "These downward pressures followed a dismal regular session where the S&P 500 and Nasdaq Composite both fell 0.8%, and the Dow slid nearly 1%. Technology and tech-adjacent equities led the retreat, with Elon Musk-led SpaceX pulling back 2% alongside drops of more than 2% for Nvidia and Meta Platforms.",
-        "The market sell-off arrived directly on the heels of a technical 'death cross' pattern formed by the S&P 500, wherein its 50-day moving average dropped beneath its 200-day counterpart. Adam Turnquist, chief cross-asset strategist at LPL Financial, noted to CNBC that historical price action immediately following this pattern tends to be choppy, with the S&P 500 trading lower 45% of the time within six months, though it averages a 6.6% gain over a 12-month horizon going back to 1950.",
-        "Amid the equity retreat, CNBC reported that oil prices spiked as much as 6% after The New York Times revealed the White House is evaluating a fresh wave of major strikes on Iran amid a diplomatic standstill regarding the 10-month war. Front-month Brent crude futures jumped 5.9% to $89.31 per barrel, while U.S. West Texas Intermediate futures climbed 5.9% to $80.88 a barrel by early Thursday morning. The Pentagon declined to comment when reached by CNBC.",
-        "Simultaneously, mining equities surged globally after President Donald Trump slapped a 15% tariff on refined copper imports, scheduled to take effect January 1 before increasing to 30% by January 1, 2028. London Metals Exchange three-month copper prices rallied up to 9% before trading 2.6% higher at $12,321.50 per metric ton, while U.S. copper futures jumped 11%. Domestic miners like Freeport-McMoRan surged over 13% pre-market, alongside notable gains for Teck Resources, Southern Copper, Glencore, Antofagasta, BHP, and Rio Tinto.",
-        "Looking at the broader macroeconomic picture, major U.S. averages are still on track for annual gains despite the weekly turbulence. The S&P 500 and Nasdaq are up 7.1% and 6.4% for the year, respectively, while the Dow has climbed nearly 4%. However, the Dow and Nasdaq remain 8.7% and 10.8% below their record highs set earlier in 2026, weighed down by skepticism over artificial intelligence spending sustainability and fears of future Federal Reserve rate hikes.",
-        "Remaining optimistic, Carson Group's Ryan Detrick told CNBC's 'Closing Bell' that the current landscape represents an 'inflationary growth environment.' He emphasized that while inflation stays elevated, robust economic growth cements the ongoing bull market. Meanwhile, European markets traded lower with the Stoxx 600 down 0.2%, though European indexes remain poised for yearly gains of roughly 12% for the Stoxx 600, 9% for the DAX, 10% for the FTSE 100, and 2% for France's CAC 40.",
-        "In Asia, markets in Japan and South Korea spearheaded regional gains to close out 2026, jumping more than 20% over a volatile annual cycle defined by erratic tech stock swings. South Korea's Kospi surged nearly 23% over the course of the year, oscillating between bull and bear territories amid shifting anxieties over artificial intelligence expenditures, leaving the index more than 40% below its June highs after an extraordinary 76% surge in 2025."
-      ],
-      "comments": []
-    },
-    {
-      "id": "science-all-the-eclipses-supermoons-meteor-showers-and-plane-fea012",
-      "title": "A Grand Celestial Showcase Awaits Sky-Watchers Across the Globe in 2027",
-      "excerpt": "According to CNN, the year 2027 will deliver an array of astronomical events, featuring two solar eclipses, three lunar eclipses, multiple supermoons, and vibrant meteor displays.",
-      "category": "Science",
-      "author": "KK News Science Desk",
-      "source": "CNN · US Live RSS",
-      "sourceUrl": "https://www.cnn.com/2026/12/31/science/celestial-events-supermoons-meteor-showers-2027",
-      "publishedAt": "2026-12-31T09:00:21.000Z",
-      "readTime": "3 min read",
-      "views": 3320,
-      "likes": 168,
-      "featured": false,
-      "isLiveRss": true,
-      "rewrittenBy": "Gemini (gemini-3.5-flash-lite)",
-      "imageSourceType": "openverse",
-      "layout": "standard",
-      "image": "https://live.staticflickr.com/7631/16685163029_6dfb3268db_b.jpg",
-      "caption": "Photo: uk_heritage via flickr (BY 2.0)",
-      "tags": [
-        "Astronomy",
-        "Solar Eclipse",
-        "Meteor Shower",
-        "Supermoon"
-      ],
-      "takeaways": [
-        "The 2027 calendar features two solar eclipses, three lunar eclipses, and two supermoons.",
-        "A major total solar eclipse on August 2 will carve a narrow path over southern Spain, North Africa, Saudi Arabia, and Yemen.",
-        "January's wolf moon serves as the year's closest supermoon, shining at a distance of 222,230 miles from Earth.",
-        "The Geminids on December 14 are projected to be the year's strongest meteor shower despite moonlight interference."
-      ],
-      "quote": "Sky-watchers are set for an unforgettable astronomical buffet in 2027, highlighted by rare total solar eclipses, dramatic supermoons, and exceptional meteor displays.",
-      "body": [
-        "Reporting by CNN highlights that astronomical enthusiasts can anticipate a rich tapestry of celestial events throughout 2027, featuring a dynamic lineup of meteor showers, vivid full moons, and dramatic eclipses.",
-        "The year's celestial calendar opens with the Quadrantid meteor shower, which the American Meteor Society notes will peak around 10:30 p.m. ET Sunday. Famed for a brief but intense burst of activity averaging 25 meteors per hour, the display will benefit from particularly dark skies. Bill Cooke, head of NASA’s Meteoroid Environment Office at the Marshall Space Flight Center in Huntsville, Alabama, explained that a waning crescent moon with roughly 16% illumination will minimize lunar glare, though escaping city lights remains essential due to the faintness of many meteors.",
-        "Alongside the Quadrantids, EarthSky notes that Venus will make a prominent early-year appearance, shining brightly near a thin crescent moon before sunrise on Sunday and Monday. Following January's kickoff, enthusiasts will await April for the next major meteor shower.",
-        "The year will also feature remarkable lunar milestones. The initial full moon of 2027 will be January's wolf moon, which stands as the closest and largest of the year, followed by February's snow moon as the second supermoon. According to The Old Farmer’s Almanac, while the average Earth-moon distance spans roughly 238,900 miles, the January wolf moon will draw closer to 222,230 miles at perigee, rendering it visually larger and brighter.",
-        "For meteor fans, the American Meteor Society outlines peak nights across the coming months, while Robert Lunsford, secretary-general of the International Meteor Organization, identifies the Geminids on December 14 as the premier bet for 2027. Lunsford notes that despite coinciding with a full moon, the shower's recent strength and high volume of bright fireballs should cut through the lunar illumination. Meanwhile, NASA's Cooke anticipates that Earth will cross through a denser cloud of Perseid debris on August 12, elevating typical rates by 20%, though a waxing gibbous moon will restrict optimal dark-sky viewing to a narrow window just before dawn.",
-        "NASA confirms that 2027 will present two striking solar eclipses. On February 6, an annular solar eclipse will generate a classic ring of fire as the moon passes centrally before the sun while appearing slightly too diminutive to completely obscure the solar disk. The visibility track for this ring will span about 175 miles across parts of South America and Africa. Later, on August 2, a total solar eclipse will sweep across a 160-mile path encompassing southern Spain, North Africa, Saudi Arabia, and Yemen, while a partial phase reaches parts of Europe, Africa, the Middle East, Southeast Asia, Canada, and northern Maine. Viewers are strongly advised to utilize certified eclipse glasses to prevent ocular damage.",
-        "Furthermore, NASA reports three penumbral lunar eclipses for 2027, where the moon drifts through the outer fringe of Earth's shadow to produce a subtle dimming effect. The first will unfold on February 20-21 across the Americas, Europe, Africa, Asia, Australia, and Antarctica. A second, extremely shallow penumbral eclipse on July 18 will be virtually imperceptible, while the third on August 16-17 will sweep across the Americas, Antarctica, West Africa, New Zealand, parts of Western Europe, Australia, eastern Russia, and Southeast Asia.",
-        "Beyond lunar and solar phenomena, EarthSky points out that planetary neighbors will orchestrate notable alignments. February will thrust Jupiter and Mars into the spotlight as both planets reach opposition just eight days apart—Jupiter on February 10-11 and Mars on February 19. Saturn will subsequently pair with a thin crescent moon low in the western sky on March 9, with Venus following suit near a thin crescent moon in the eastern sky on April 4."
       ],
       "comments": []
     }
